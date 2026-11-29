@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-11-28",
- "desde": "2026-08-30",
+ "actualizado": "2026-11-29",
+ "desde": "2026-08-31",
  "nota": "Fenómenos meteorológicos y climáticos anómalos con al menos un muerto, 1.000 afectados o evacuados, una emergencia declarada, una alerta naranja o roja de GDACS, un récord confirmado o una intensidad física muy inusual o extrema respecto de lo normal del lugar. No se asume relación con El Niño. Áreas y trayectorias aproximadas.",
  "comparacion": {
   "ventana": "25 de agosto a 23 de noviembre",
@@ -4378,84 +4378,6 @@
    }
   },
   {
-   "id": "afr-n01",
-   "tipo": "incendio",
-   "titulo": "Incendios forestales en el noreste de Argelia: 12 muertos",
-   "lugar": "Jijel, Béjaïa, Tizi Ouzou y otras wilayas del centro y el este",
-   "pais": "Argelia",
-   "inicio": "2026-08-26",
-   "fin": "2026-08-30",
-   "geom": {
-    "t": "area",
-    "c": [
-     5.9,
-     36.6
-    ],
-    "r": 220
-   },
-   "impacto": null,
-   "muertes": 12,
-   "afectados": null,
-   "evacuados": null,
-   "texto": "Desde la madrugada del 26 de agosto se declararon incendios de vegetación simultáneos en al menos 13 wilayas del centro y el este. El ministro del Interior informó 12 muertos (cinco en Jijel, cuatro en Béjaïa y tres en Tizi Ouzou) y 54 heridos, y el gobierno decretó tres días de duelo nacional.",
-   "danos": {
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": 1,
-    "texto": "Unos 400 animales murieron en Bordj Tahar (Jijel); se cortaron tramos de las rutas RN9 y RN43."
-   },
-   "efectos": {
-    "corto": [
-     {
-      "cat": "salud",
-      "t": "54 hospitalizados por quemaduras, seis graves; más de 40 atendidos por inhalación de humo en Boghni (Tizi Ouzou)"
-     },
-     {
-      "cat": "transporte",
-      "t": "Cortes en la RN9 (Kherrata–Taskriout y Tizi N'Bechar–Kherrata) y en la RN43 (Jijel–El Milia)"
-     },
-     {
-      "cat": "agro",
-      "t": "Unos 400 animales muertos en Bordj Tahar (Jijel)"
-     }
-    ],
-    "mediano": [],
-    "largo": []
-   },
-   "criterio": "muertes",
-   "fuentes": [
-    {
-     "t": "Algérie Eco, 27-ago-2026",
-     "u": "https://algerie-eco.com/2026/08/27/algerie-au-moins-12-morts-dans-les-incendies/"
-    },
-    {
-     "t": "Euronews, 28-ago-2026",
-     "u": "https://fr.euronews.com/2026/08/28/incendies-meurtriers-dans-le-nord-est-de-lalgerie-deuil-national-decrete"
-    },
-    {
-     "t": "Maghreb Emergent, 28-ago-2026",
-     "u": "https://maghrebemergent.news/fr/incendies-en-algerie-a-peine-indemnisees-pour-juillet-les-memes-wilayas-a-nouveau-ravagees/"
-    },
-    {
-     "t": "Algérie360, 27-ago-2026",
-     "u": "https://www.algerie360.com/feux-de-foret-malgre-45-foyers-maitrises-ces-14-wilayas-luttent-toujours-contre-les-flammes/"
-    },
-    {
-     "t": "LIFE ONG, 1-sep-2026",
-     "u": "https://life-ong.org/en-us/actualites/incendies-algerie"
-    }
-   ],
-   "origen": "noticias",
-   "gdacs": [],
-   "intensidad": {
-    "nivel": null,
-    "medida": "",
-    "ref": "",
-    "fuente": null
-   }
-  },
-  {
    "id": "afr-n02",
    "tipo": "calor",
    "titulo": "Agosto récord de calor en Túnez",
@@ -5939,64 +5861,6 @@
     "medida": "83 mm, y cerca de 100 mm en zonas altas, en menos de 40 minutos",
     "ref": "Copeco; no se publicó comparación con lo normal",
     "fuente": 1
-   }
-  },
-  {
-   "id": "cam-n07",
-   "tipo": "inundacion",
-   "titulo": "Crecida súbita del río Barú",
-   "lugar": "Río Barú, Pérez Zeledón (San José)",
-   "pais": "Costa Rica",
-   "inicio": "2026-08-30",
-   "fin": "2026-08-30",
-   "geom": {
-    "t": "punto",
-    "c": [
-     -83.78,
-     9.28
-    ]
-   },
-   "impacto": null,
-   "muertes": 1,
-   "afectados": null,
-   "evacuados": null,
-   "texto": "Una crecida súbita del río Barú sorprendió a un grupo de unas 40 personas en excursión. Murió el guía; Bomberos llevó a más de 20 personas a zona segura y la Cruz Roja atendió a 35.",
-   "danos": {
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null,
-    "texto": ""
-   },
-   "efectos": {
-    "corto": [],
-    "mediano": [],
-    "largo": []
-   },
-   "criterio": "muertes",
-   "fuentes": [
-    {
-     "t": "The Tico Times, 2026-08-31",
-     "u": "https://ticotimes.net/2026/08/31/costa-rica-rio-baru-flash-flood-guide-dies"
-    },
-    {
-     "t": "GDACS, alerta verde",
-     "u": "https://www.gdacs.org/report.aspx?eventid=1104135&eventtype=FL"
-    }
-   ],
-   "origen": "ambos",
-   "gdacs": [
-    {
-     "t": "FL",
-     "id": 1104135,
-     "a": "verde"
-    }
-   ],
-   "intensidad": {
-    "nivel": null,
-    "medida": "",
-    "ref": "",
-    "fuente": null
    }
   },
   {
@@ -12139,12 +12003,12 @@
    "muertes": null,
    "afectados": null,
    "evacuados": null,
-   "texto": "El río Tumbes superó el umbral naranja en la estación El Tigre (811,93 m³/s el 24 de noviembre) y el Ministerio de Desarrollo Agrario habló de un caudal inédito en un siglo; hubo evacuaciones en Puerto Perú por el río Zarumilla. En Piura, declarada en emergencia, cayeron 134 mm en Tambogrande y 118 mm en Las Lomas. El 26 y 27 de noviembre, unas 12 horas de lluvia inundaron el centro de Piura, con unas 2.000 familias afectadas según el balance preliminar de Defensa Civil y pacientes del hospital José Cayetano Heredia trasladados.",
+   "texto": "El río Tumbes superó el umbral naranja en la estación El Tigre (811,93 m³/s el 24 de noviembre) y el Ministerio de Desarrollo Agrario habló de un caudal inédito en un siglo; hubo evacuaciones en Puerto Perú por el río Zarumilla. En Piura, declarada en emergencia, cayeron 134 mm en Tambogrande y 118 mm en Las Lomas. El 26 y 27 de noviembre, unas 12 horas de lluvia inundaron el centro de Piura, con unas 2.000 familias afectadas según el balance preliminar de Defensa Civil y pacientes del hospital José Cayetano Heredia trasladados. En Piura cayeron 143 mm en 24 horas, un récord, y el 28 de noviembre había unas 400 personas rescatadas de casas inundadas y una docena todavía atrapadas; el río Tumbes cubrió parte de la Panamericana.",
    "intensidad": {
-    "nivel": 2,
-    "medida": "Río Tumbes: 811,93 m³/s en El Tigre (umbral naranja 800)",
-    "ref": "Caudal descrito por el Midagri como inédito en un siglo",
-    "fuente": 0
+    "nivel": 3,
+    "medida": "143 mm en 24 horas en Piura",
+    "ref": "Récord informado para la ciudad",
+    "fuente": 2
    },
    "danos": {
     "usd": null,
@@ -12163,7 +12027,7 @@
     "mediano": [],
     "largo": []
    },
-   "criterio": "emergencia",
+   "criterio": "record",
    "fuentes": [
     {
      "t": "Infobae Perú, 25-nov-2026",
@@ -12176,6 +12040,241 @@
     {
      "t": "Al Jazeera (AFP y Anadolu), 28-nov-2026",
      "u": "https://www.aljazeera.com/news/2026/11/28/el-nino-linked-deluges-flood-cities-in-peru-ecuador"
+    }
+   ]
+  },
+  {
+   "fin": "2026-09-01",
+   "impacto": null,
+   "muertes": 586,
+   "afectados": null,
+   "evacuados": null,
+   "gdacs": [
+    {
+     "t": "FL",
+     "id": 1104124,
+     "a": "roja"
+    }
+   ],
+   "danos": {
+    "usd": null,
+    "rango": null,
+    "tipo": null,
+    "fuente": 1,
+    "texto": "Asentamientos, mercados, caminos, puentes e infraestructura hidroeléctrica arrasados; en Nuwakot, unas 11.000 ha y 45 km de caminos dañados."
+   },
+   "efectos": {
+    "corto": [
+     {
+      "cat": "vivienda",
+      "t": "Más de 1.000 personas en cinco refugios temporales en Nuwakot."
+     },
+     {
+      "cat": "salud",
+      "t": "Al menos 20.000 hogares podrían necesitar ayuda alimentaria y más de 50.000 personas agua y saneamiento."
+     }
+    ],
+    "mediano": [
+     {
+      "cat": "servicios",
+      "t": "23 escuelas necesitan reparación."
+     }
+    ],
+    "largo": []
+   },
+   "intensidad": {
+    "nivel": 2,
+    "medida": "El Trishuli subió hasta 9 m en 30 minutos en Galchchi y 7 m en Malekhu",
+    "ref": "Mediciones de ICIMOD; varias estaciones fueron arrasadas",
+    "fuente": 0
+   },
+   "id": "asi-ag1",
+   "tipo": "inundacion",
+   "titulo": "Crecida súbita del Trishuli en Rasuwa y Nuwakot",
+   "lugar": "Rasuwa y Nuwakot (Bagmati)",
+   "pais": "Nepal, China",
+   "inicio": "2026-08-26",
+   "origen": "ambos",
+   "geom": {
+    "t": "area",
+    "c": [
+     85.3,
+     28.1
+    ],
+    "r": 80
+   },
+   "texto": "El 26 de agosto una crecida súbita bajó por el Bhote Koshi y el Trishuli desde la zona de frontera con el Tíbet; los informes preliminares la atribuyen a una avalancha de hielo y roca que pudo formar un dique temporal. Al 29 de agosto Nepal confirmaba 579 muertos y 1.924 desaparecidos (517 extranjeros), y el Tíbet al menos 7 muertos y 554 desaparecidos.",
+   "criterio": "alerta_gdacs",
+   "fuentes": [
+    {
+     "t": "OMM, 27-ago-2026",
+     "u": "https://wmo.int/media/news/flood-tragedy-nepal-highlights-cross-border-and-cascading-risks"
+    },
+    {
+     "t": "The Nation (Tailandia), 29-ago-2026",
+     "u": "https://www.nationthailand.com/news/40070411"
+    },
+    {
+     "t": "GDACS, alerta roja",
+     "u": "https://www.gdacs.org/report.aspx?eventid=1104124&eventtype=FL"
+    }
+   ]
+  },
+  {
+   "fin": "2026-11-26",
+   "impacto": null,
+   "muertes": 1,
+   "afectados": null,
+   "evacuados": null,
+   "gdacs": [
+    {
+     "t": "FL",
+     "id": 1104286,
+     "a": "verde"
+    }
+   ],
+   "danos": {
+    "usd": null,
+    "rango": null,
+    "tipo": null,
+    "fuente": null,
+    "texto": "Según la recopilación automática de GDACS, edificios dañados en Parys y en Payneville."
+   },
+   "efectos": {
+    "corto": [],
+    "mediano": [],
+    "largo": []
+   },
+   "intensidad": {
+    "nivel": null,
+    "medida": "",
+    "ref": "",
+    "fuente": null
+   },
+   "id": "afr-ag1",
+   "tipo": "inundacion",
+   "titulo": "Inundaciones en Gauteng y Mpumalanga",
+   "lugar": "Gauteng y Mpumalanga",
+   "pais": "Sudáfrica",
+   "inicio": "2026-11-15",
+   "origen": "gdacs",
+   "geom": {
+    "t": "area",
+    "c": [
+     28.8,
+     -26.3
+    ],
+    "r": 120
+   },
+   "texto": "GDACS registra inundaciones entre el 15 y el 26 de noviembre con un muerto en eMzinoni (Bethal, Mpumalanga), 15 personas rescatadas en Payneville (Springs) y una en Fourways (Johannesburgo).",
+   "criterio": "muertes",
+   "fuentes": [
+    {
+     "t": "GDACS, alerta verde",
+     "u": "https://www.gdacs.org/report.aspx?eventid=1104286&eventtype=FL"
+    }
+   ]
+  },
+  {
+   "fin": "2026-11-27",
+   "impacto": null,
+   "muertes": null,
+   "afectados": null,
+   "evacuados": null,
+   "gdacs": [],
+   "danos": {
+    "usd": null,
+    "rango": null,
+    "tipo": null,
+    "fuente": null,
+    "texto": "Calles inundadas, árboles caídos y cortes de luz."
+   },
+   "efectos": {
+    "corto": [
+     {
+      "cat": "servicios",
+      "t": "Más de 160.000 hogares sin luz el 28 de noviembre, un tercio en Pensilvania."
+     }
+    ],
+    "mediano": [],
+    "largo": []
+   },
+   "intensidad": {
+    "nivel": 3,
+    "medida": "Marea de 9,41 pies en Cape May",
+    "ref": "Máxima registrada en ese mareógrafo; varias estaciones de Nueva Jersey y la bahía de Chesapeake marcaron récords",
+    "fuente": 0
+   },
+   "id": "nam-ag1",
+   "tipo": "marejada",
+   "titulo": "Temporal de Acción de Gracias: mareas récord en Nueva Jersey",
+   "lugar": "Costa este, de Carolina del Norte a Massachusetts",
+   "pais": "Estados Unidos",
+   "inicio": "2026-11-25",
+   "origen": "noticias",
+   "geom": {
+    "t": "area",
+    "c": [
+     -74.8,
+     38.9
+    ],
+    "r": 350
+   },
+   "texto": "El 26 de noviembre un temporal llevó la marea a 9,41 pies (2,87 m) en Cape May, la más alta registrada, y a 8,28 pies en Atlantic City, la mayor desde 2012; hubo ráfagas de 80 a 110 km/h y hasta 9 pulgadas (229 mm) de lluvia en Emerald Isle. El sábado 28 seguían más de 160.000 hogares sin luz y Virginia declaró el estado de emergencia.",
+   "criterio": "record",
+   "fuentes": [
+    {
+     "t": "ABC News, 28-nov-2026",
+     "u": "https://abcnews.com/US/millions-clean-after-massive-thanksgiving-storms-flood-streets/story?id=138484179"
+    }
+   ]
+  },
+  {
+   "fin": "2026-11-29",
+   "impacto": null,
+   "muertes": null,
+   "afectados": null,
+   "evacuados": null,
+   "gdacs": [],
+   "danos": {
+    "usd": null,
+    "rango": null,
+    "tipo": null,
+    "fuente": null,
+    "texto": "Sin daños informados."
+   },
+   "efectos": {
+    "corto": [],
+    "mediano": [],
+    "largo": []
+   },
+   "intensidad": {
+    "nivel": 2,
+    "medida": "66 mm en menos de 12 horas en Thargomindah",
+    "ref": "Más del doble del promedio de noviembre; la mayor de ese mes en 35 años",
+    "fuente": 0
+   },
+   "id": "oce-ag1",
+   "tipo": "lluvia",
+   "titulo": "Lluvia de noviembre récord en 35 años en Thargomindah",
+   "lugar": "Sudoeste de Queensland y Wimmera (Victoria)",
+   "pais": "Australia",
+   "inicio": "2026-11-27",
+   "origen": "noticias",
+   "geom": {
+    "t": "area",
+    "c": [
+     143.8,
+     -28.0
+    ],
+    "r": 250
+   },
+   "texto": "En Thargomindah cayeron 66 mm en menos de 12 horas, más del doble del promedio mensual y la mayor lluvia de noviembre en 35 años; en Warracknabeal (Victoria) llovieron más de 50 mm en una hora. Hubo avisos de crecidas menores en más de una docena de cuencas de Victoria y 10 del sur de Queensland, y la primavera cerró entre las más lluviosas registradas.",
+   "criterio": "intensidad",
+   "fuentes": [
+    {
+     "t": "ABC (Australia), 28-nov-2026",
+     "u": "https://www.abc.net.au/news/2026-11-28/australia-wild-weekend-weather-caps-off-wettest-el-nino-spring/107435544"
     }
    ]
   }
