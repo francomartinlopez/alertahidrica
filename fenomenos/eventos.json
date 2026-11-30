@@ -1,23 +1,23 @@
 {
- "actualizado": "2026-11-29",
- "desde": "2026-08-31",
+ "actualizado": "2026-11-30",
+ "desde": "2026-09-01",
  "nota": "Fenómenos meteorológicos y climáticos anómalos con al menos un muerto, 1.000 afectados o evacuados, una emergencia declarada, una alerta naranja o roja de GDACS, un récord confirmado o una intensidad física muy inusual o extrema respecto de lo normal del lugar. No se asume relación con El Niño. Áreas y trayectorias aproximadas.",
  "comparacion": {
-  "ventana": "25 de agosto a 23 de noviembre",
+  "ventana": "1 de septiembre a 30 de noviembre",
   "fuente": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH",
   "nota": "Alertas naranja y roja de GDACS que se superponen con la ventana de cada año. GDACS cubre ciclones e inundaciones desde antes de 2012, sequías desde 2018 con cambios de método e incendios desde 2021, así que las barras no son del todo comparables entre años. Las alertas de GDACS combinan la fuerza del fenómeno con la población expuesta y su vulnerabilidad, así que también miden impacto posible, no solo intensidad.",
   "anios": [
    {
     "a": 2012,
-    "TC": 6,
-    "FL": 8,
+    "TC": 5,
+    "FL": 6,
     "DR": 0,
     "WF": 0,
-    "rojas": 4
+    "rojas": 3
    },
    {
     "a": 2013,
-    "TC": 9,
+    "TC": 10,
     "FL": 7,
     "DR": 0,
     "WF": 0,
@@ -33,7 +33,7 @@
    },
    {
     "a": 2015,
-    "TC": 8,
+    "TC": 6,
     "FL": 3,
     "DR": 0,
     "WF": 0,
@@ -41,7 +41,7 @@
    },
    {
     "a": 2016,
-    "TC": 10,
+    "TC": 11,
     "FL": 6,
     "DR": 0,
     "WF": 0,
@@ -59,41 +59,41 @@
     "a": 2018,
     "TC": 10,
     "FL": 2,
-    "DR": 17,
+    "DR": 16,
     "WF": 0,
     "rojas": 7
    },
    {
     "a": 2019,
-    "TC": 9,
-    "FL": 6,
-    "DR": 10,
+    "TC": 0,
+    "FL": 0,
+    "DR": 0,
     "WF": 0,
-    "rojas": 6
+    "rojas": 0
    },
    {
     "a": 2020,
-    "TC": 15,
-    "FL": 5,
-    "DR": 5,
+    "TC": 0,
+    "FL": 0,
+    "DR": 0,
     "WF": 0,
-    "rojas": 10
+    "rojas": 0
    },
    {
     "a": 2021,
-    "TC": 9,
-    "FL": 8,
+    "TC": 7,
+    "FL": 7,
     "DR": 0,
     "WF": 0,
-    "rojas": 3
+    "rojas": 2
    },
    {
     "a": 2022,
-    "TC": 13,
-    "FL": 8,
-    "DR": 1,
+    "TC": 0,
+    "FL": 0,
+    "DR": 0,
     "WF": 0,
-    "rojas": 7
+    "rojas": 0
    },
    {
     "a": 2023,
@@ -105,10 +105,10 @@
    },
    {
     "a": 2024,
-    "TC": 17,
+    "TC": 18,
     "FL": 8,
     "DR": 2,
-    "WF": 4,
+    "WF": 3,
     "rojas": 8
    },
    {
@@ -117,15 +117,15 @@
     "FL": 11,
     "DR": 3,
     "WF": 0,
-    "rojas": 8
+    "rojas": 7
    },
    {
     "a": 2026,
-    "TC": 8,
-    "FL": 4,
-    "DR": 5,
-    "WF": 1,
-    "rojas": 5
+    "TC": 0,
+    "FL": 0,
+    "DR": 0,
+    "WF": 0,
+    "rojas": 0
    }
   ]
  },
@@ -142,7 +142,7 @@
     "90": "capas/anom_temp_90.png"
    }
   },
-  "hasta": "2026-11-26",
+  "hasta": "2026-11-28",
   "nota": "Datos: NOAA CPC (análisis diario con estaciones, grilla de 0,5°, solo sobre tierra). Normal: 1991-2020. En zonas con pocas estaciones, como gran parte de África, el dato es menos confiable."
  },
  "revisados": {
@@ -1585,131 +1585,6 @@
    }
   },
   {
-   "id": "asi-015",
-   "tipo": "calor",
-   "titulo": "Calor extremo en Japón",
-   "lugar": "Tōkai y centro de Japón",
-   "pais": "Japón",
-   "inicio": "2026-07-15",
-   "fin": "2026-08-31",
-   "geom": {
-    "t": "area",
-    "c": [
-     137,
-     35.3
-    ],
-    "r": 450
-   },
-   "texto": "Al 2 de agosto ya había 27 registros de 40 °C o más, la segunda marca tras 2025. La región de Tōkai superó los 40 °C cinco días seguidos hasta el 25 de julio.",
-   "efectos": {
-    "corto": [
-     {
-      "cat": "salud",
-      "t": "La Agencia Meteorológica pidió extremar precauciones contra el golpe de calor."
-     }
-    ],
-    "mediano": [],
-    "largo": []
-   },
-   "criterio": "record",
-   "fuentes": [
-    {
-     "t": "Nippon.com (JMA), ago",
-     "u": "https://www.nippon.com/en/japan-data/h02863/"
-    },
-    {
-     "t": "Nippon.com (datos de la JMA), 11-sep-2026",
-     "u": "https://www.nippon.com/en/japan-data/h02891/"
-    }
-   ],
-   "impacto": null,
-   "muertes": null,
-   "afectados": null,
-   "evacuados": null,
-   "danos": {
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null,
-    "texto": ""
-   },
-   "origen": "noticias",
-   "gdacs": [],
-   "intensidad": {
-    "nivel": 2,
-    "medida": "36 estaciones con 40 °C o más al 31 de agosto",
-    "ref": "la mayor cantidad desde 2010; verano (jun-ago) 1,02 °C sobre lo normal, el quinto más cálido desde 1898",
-    "fuente": 1
-   }
-  },
-  {
-   "id": "eur-001",
-   "tipo": "calor",
-   "titulo": "Olas de calor en Europa: más de 30.000 muertes en exceso",
-   "lugar": "Europa occidental y central",
-   "pais": "Alemania, Francia, España, Reino Unido y otros",
-   "inicio": "2026-06-20",
-   "fin": "2026-08-31",
-   "geom": {
-    "t": "area",
-    "c": [
-     5,
-     47
-    ],
-    "r": 1300
-   },
-   "muertes": 30000,
-   "texto": "EuroMomo estima más de 32.000 muertes en exceso entre mediados de julio y mediados de agosto: 14.000 en Alemania (hasta el 9 de agosto) y unas 4.500 en España. Francia tuvo el verano más cálido desde 1900: 3,6 °C sobre lo normal, con una ola de 23 días y 40% menos lluvia.",
-   "danos": {
-    "texto": "Sin estimación agregada. Gallagher Re reporta pérdidas agrícolas, cortes de transporte y un fuerte aumento de reclamos al seguro por sequía, sobre todo en Francia.",
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null
-   },
-   "efectos": {
-    "corto": [
-     {
-      "cat": "salud",
-      "t": "Cifras provisorias de mortalidad en exceso que seguían subiendo."
-     }
-    ],
-    "mediano": [
-     {
-      "cat": "agro",
-      "t": "Verano más cálido registrado en Francia y el Reino Unido, con pérdidas en el campo y reclamos por sequía."
-     }
-    ],
-    "largo": []
-   },
-   "criterio": "muertes",
-   "fuentes": [
-    {
-     "t": "Kuwait Times (AFP), 22 ago",
-     "u": "https://kuwaittimes.com/article/48507/world/europe/heatwave-hit-europe-logs-over-30000-summer-deaths/"
-    },
-    {
-     "t": "Al Jazeera, 3 sep",
-     "u": "https://www.aljazeera.com/news/2026/9/3/france-records-hottest-summer-ever-in-2026"
-    },
-    {
-     "t": "Artemis (Gallagher Re), 21 oct",
-     "u": "https://www.artemis.bm/news/gallagher-re-estimates-global-insured-cat-losses-at-92bn-for-9m26-lowest-since-2019/"
-    }
-   ],
-   "impacto": null,
-   "afectados": null,
-   "evacuados": null,
-   "origen": "noticias",
-   "gdacs": [],
-   "intensidad": {
-    "nivel": 3,
-    "medida": "3,6 °C sobre lo normal en Francia",
-    "ref": "el verano más cálido en Francia desde 1900 (dato del texto existente)",
-    "fuente": null
-   }
-  },
-  {
    "id": "afr-001",
    "tipo": "inundacion",
    "titulo": "Inundaciones en Nigeria: 245 muertos",
@@ -1841,122 +1716,6 @@
     "nivel": null,
     "medida": "descenso de 2 m del nivel del agua en la salida del lago Murray al río Herbert (Papúa Nueva Guinea)",
     "ref": "sin comparación publicada con lo normal; el servicio de Vanuatu (VMGD) informa lluvia por debajo de lo normal en el norte a 3 y 12 meses, sin cifras",
-    "fuente": 1
-   }
-  },
-  {
-   "id": "nam-001",
-   "tipo": "calor",
-   "titulo": "Verano récord en Estados Unidos",
-   "lugar": "Estados Unidos contiguo (récords en el Oeste y el Suroeste)",
-   "pais": "EE.UU.",
-   "inicio": "2026-06-01",
-   "fin": "2026-08-31",
-   "geom": {
-    "t": "area",
-    "c": [
-     -102,
-     38
-    ],
-    "r": 1600
-   },
-   "texto": "Fue el verano más cálido en 132 años de registros: 23,6 °C de promedio, 0,2 °C más que 1936 y 2021. Colorado, Nuevo México y Utah tuvieron su verano récord y California, Nevada, Nuevo México y Colorado su agosto récord.",
-   "danos": {
-    "texto": "Sin estimación específica. Gallagher Re menciona incendios, pérdidas agrícolas y cortes de transporte asociados al calor y la sequía.",
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null
-   },
-   "efectos": {
-    "mediano": [
-     {
-      "cat": "agro",
-      "t": "A inicios de septiembre la sequía cubría el 59,1% del país, 10 puntos más que a inicios de agosto."
-     }
-    ],
-    "corto": [],
-    "largo": []
-   },
-   "criterio": "record",
-   "fuentes": [
-    {
-     "t": "CBS News (NOAA), 9 sep",
-     "u": "https://www.cbsnews.com/news/us-hottest-summer-on-record-2026-noaa/"
-    },
-    {
-     "t": "Artemis (Gallagher Re), 21 oct",
-     "u": "https://www.artemis.bm/news/gallagher-re-estimates-global-insured-cat-losses-at-92bn-for-9m26-lowest-since-2019/"
-    }
-   ],
-   "impacto": null,
-   "muertes": null,
-   "afectados": null,
-   "evacuados": null,
-   "origen": "noticias",
-   "gdacs": [],
-   "intensidad": {
-    "nivel": 3,
-    "medida": "23,6 °C de promedio en junio-agosto, unos 1,9 °C sobre el promedio del siglo XX",
-    "ref": "verano más cálido en 132 años de registros; supera por 0,2 °C a 1936 y 2021",
-    "fuente": 0
-   }
-  },
-  {
-   "id": "nam-003",
-   "tipo": "incendio",
-   "titulo": "El mayor incendio registrado en Ontario",
-   "lugar": "Namaygoosisagagun (Collins First Nation), Ontario",
-   "pais": "Canadá",
-   "inicio": "2026-07-01",
-   "fin": "2026-08-31",
-   "geom": {
-    "t": "area",
-    "c": [
-     -89.6,
-     49.9
-    ],
-    "r": 35
-   },
-   "texto": "Varios incendios se unieron en uno de más de 3.500 km², el mayor registrado en Ontario. Arrasó gran parte de la comunidad de Collins. La temporada canadiense llevaba más de 4 millones de ha a mediados de agosto, la cuarta peor. Es el incendio Thunder Bay 36; los incendios obligaron a evacuar 14 comunidades de Ontario.",
-   "efectos": {
-    "corto": [
-     {
-      "cat": "vivienda",
-      "t": "8.616 personas de comunidades de Primeras Naciones evacuadas en el año."
-     }
-    ],
-    "mediano": [],
-    "largo": []
-   },
-   "criterio": "record",
-   "fuentes": [
-    {
-     "t": "CP24, 18 ago",
-     "u": "https://www.cp24.com/news/canada/2026/08/18/wildfire-season-tracking-to-be-4th-worst-on-record/"
-    },
-    {
-     "t": "Lethbridge Herald (The Canadian Press), 11 ago 2026",
-     "u": "https://lethbridgeherald.com/?p=1278665"
-    }
-   ],
-   "impacto": null,
-   "muertes": null,
-   "afectados": null,
-   "evacuados": null,
-   "danos": {
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null,
-    "texto": ""
-   },
-   "origen": "noticias",
-   "gdacs": [],
-   "intensidad": {
-    "nivel": 3,
-    "medida": "unos 3.500 km² (350.000 ha) en su pico",
-    "ref": "el mayor incendio registrado en Ontario, casi el doble de otro gran incendio de los últimos años",
     "fuente": 1
    }
   },
@@ -4378,59 +4137,6 @@
    }
   },
   {
-   "id": "afr-n02",
-   "tipo": "calor",
-   "titulo": "Agosto récord de calor en Túnez",
-   "lugar": "Todo el país",
-   "pais": "Túnez",
-   "inicio": "2026-08-01",
-   "fin": "2026-08-31",
-   "geom": {
-    "t": "area",
-    "c": [
-     9.6,
-     34.6
-    ],
-    "r": 300
-   },
-   "impacto": null,
-   "muertes": null,
-   "afectados": null,
-   "evacuados": null,
-   "texto": "El Instituto Nacional de Meteorología informó que agosto de 2026 tuvo una temperatura media de 32,3 °C, 3,4 °C por encima de lo normal (28,9 °C), y fue el agosto más cálido desde 1950. Julio había sido el segundo más cálido de la serie, con la misma anomalía.",
-   "danos": {
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null,
-    "texto": ""
-   },
-   "efectos": {
-    "corto": [],
-    "mediano": [],
-    "largo": []
-   },
-   "criterio": "record",
-   "fuentes": [
-    {
-     "t": "Mosaïque FM, 13-sep-2026",
-     "u": "https://www.mosaiquefm.net/mobile/ar/الأخبار-العالمية/1530067/الرصد-الجوي-أوت-2026-الأكثر-حرارة-في-تونس-منذ-1950"
-    },
-    {
-     "t": "Tuniscope, 13-sep-2026",
-     "u": "https://www.tuniscope.com/article/439827/actu-arabe/arabe/chaleur-081016465455"
-    }
-   ],
-   "origen": "noticias",
-   "gdacs": [],
-   "intensidad": {
-    "nivel": 3,
-    "medida": "media mensual de 32,3 °C (+3,4 °C)",
-    "ref": "el agosto más cálido en Túnez desde 1950, según el Instituto Nacional de Meteorología",
-    "fuente": 0
-   }
-  },
-  {
    "id": "afr-n04",
    "tipo": "inundacion",
    "titulo": "Desborde del río Dayi en Hohoe",
@@ -4912,67 +4618,6 @@
    }
   },
   {
-   "id": "nam-n02",
-   "tipo": "inundacion",
-   "titulo": "Crecida repentina en el Gran Cañón: 2 muertos y unos 80 rescatados",
-   "lugar": "Arroyo Bright Angel y Phantom Ranch, Parque Nacional del Gran Cañón, Arizona",
-   "pais": "EE.UU.",
-   "inicio": "2026-08-29",
-   "fin": "2026-08-31",
-   "geom": {
-    "t": "punto",
-    "c": [
-     -112.095,
-     36.105
-    ]
-   },
-   "impacto": null,
-   "muertes": 2,
-   "afectados": null,
-   "evacuados": 80,
-   "texto": "El 29 de agosto, una crecida repentina del arroyo Bright Angel arrastró a excursionistas en el fondo del cañón. Murieron dos personas, una quedó desaparecida y unas 80 fueron rescatadas, 37 de ellas en helicóptero al día siguiente. El agua dañó cerca del 40% del único acueducto del parque.",
-   "danos": {
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null,
-    "texto": "Cerca del 40% del acueducto Transcanyon dañado y puentes peatonales destruidos."
-   },
-   "efectos": {
-    "corto": [
-     {
-      "cat": "servicios",
-      "t": "Restricciones de agua de emergencia para unos 1.600 residentes de Grand Canyon Village."
-     },
-     {
-      "cat": "economia",
-      "t": "Hoteles y lodges del parque cerrados para turistas, sin fecha de reapertura."
-     }
-    ],
-    "mediano": [],
-    "largo": []
-   },
-   "criterio": "muertes",
-   "fuentes": [
-    {
-     "t": "Scripps News (AP), 1 sep 2026",
-     "u": "https://www.scrippsnews.com/us-news/rescuers-saved-some-80-people-in-grand-canyon-floods-that-left-2-dead-and-1-missing-officials-say"
-    },
-    {
-     "t": "OPS/OMS, 31 ago 2026",
-     "u": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-31-august-2026"
-    }
-   ],
-   "origen": "noticias",
-   "gdacs": [],
-   "intensidad": {
-    "nivel": 1,
-    "medida": "hasta 25 mm en unos 30 minutos",
-    "ref": "crecida repentina mayor del arroyo Bright Angel según el Servicio de Parques Nacionales",
-    "fuente": 1
-   }
-  },
-  {
    "id": "nam-n09",
    "tipo": "incendio",
    "titulo": "Incendio Norte: 16.000 evacuados en San Clemente",
@@ -5169,54 +4814,6 @@
     "nivel": 3,
     "medida": "sequía extrema (D3) en Maine; caudales y agua subterránea en mínimos récord",
     "ref": "mínimos récord de caudal en Maine",
-    "fuente": 0
-   }
-  },
-  {
-   "id": "nam-n15",
-   "tipo": "lluvia",
-   "titulo": "Agosto más lluvioso registrado en Charleston, Virginia Occidental",
-   "lugar": "Charleston, Virginia Occidental",
-   "pais": "EE.UU.",
-   "inicio": "2026-08-01",
-   "fin": "2026-08-31",
-   "geom": {
-    "t": "punto",
-    "c": [
-     -81.63,
-     38.35
-    ]
-   },
-   "impacto": null,
-   "muertes": null,
-   "afectados": null,
-   "evacuados": null,
-   "texto": "Charleston tuvo el agosto más lluvioso de su registro y su tercer mes más lluvioso de todos los tiempos, con 291% de la lluvia normal.",
-   "danos": {
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null,
-    "texto": ""
-   },
-   "efectos": {
-    "corto": [],
-    "mediano": [],
-    "largo": []
-   },
-   "criterio": "record",
-   "fuentes": [
-    {
-     "t": "Northeast Regional Climate Center (NOAA), 1 sep 2026",
-     "u": "https://www.nrcc.cornell.edu/services/blog/2026/09/01/"
-    }
-   ],
-   "origen": "noticias",
-   "gdacs": [],
-   "intensidad": {
-    "nivel": 3,
-    "medida": "291% de la lluvia normal de agosto",
-    "ref": "agosto más lluvioso registrado y tercer mes más lluvioso de su historia",
     "fuente": 0
    }
   },
@@ -5924,68 +5521,6 @@
     "medida": "",
     "ref": "",
     "fuente": null
-   }
-  },
-  {
-   "id": "oce-n01",
-   "tipo": "calor",
-   "titulo": "Invierno récord en el sudeste de Australia",
-   "lugar": "Nueva Gales del Sur, Victoria y Tasmania",
-   "pais": "Australia",
-   "inicio": "2026-06-01",
-   "fin": "2026-08-31",
-   "geom": {
-    "t": "area",
-    "c": [
-     147.0,
-     -35.5
-    ],
-    "r": 700
-   },
-   "impacto": null,
-   "muertes": null,
-   "afectados": null,
-   "evacuados": null,
-   "texto": "Nueva Gales del Sur, Victoria y Tasmania tuvieron el invierno (junio-agosto) más cálido desde que hay registros, según la Oficina de Meteorología. Sídney, Melbourne y Canberra también registraron su invierno más cálido. Tasmania tuvo además la máxima media de agosto más alta de su serie.",
-   "danos": {
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null,
-    "texto": ""
-   },
-   "efectos": {
-    "corto": [
-     {
-      "cat": "economia",
-      "t": "Los centros de esquí Selwyn y Mt Baw Baw cerraron la temporada el 22 de agosto; Buller, Falls Creek y Hotham cerraron sus medios de elevación el 6 de septiembre. El pico de nieve en Spencers Creek (94,5 cm) fue el segundo más bajo desde 1955."
-     }
-    ],
-    "mediano": [],
-    "largo": []
-   },
-   "criterio": "record",
-   "fuentes": [
-    {
-     "t": "Bureau of Meteorology, resumen estacional invierno 2026 (sep-2026)",
-     "u": "https://www.bom.gov.au/clim_data/IDCKGC2AR0/202608.summary.shtml"
-    },
-    {
-     "t": "Elders Weather / Weatherzone, 31-ago-2026",
-     "u": "https://eldersweather.com.au/news/top-3-warmest-winter-on-record-for-sydney-melbourne-brisbane-canberra-adelaide-and-hobart/1891534"
-    },
-    {
-     "t": "Mountainwatch, 29-sep-2026",
-     "u": "https://www.mountainwatch.com/?p=45890"
-    }
-   ],
-   "origen": "noticias",
-   "gdacs": [],
-   "intensidad": {
-    "nivel": 3,
-    "medida": "+1,81 °C (NSW), +1,40 °C (Victoria) y +1,44 °C (Tasmania) en la temperatura media invernal",
-    "ref": "inviernos más cálidos registrados en los tres estados (serie desde 1910); en Sídney, el más cálido desde 1859",
-    "fuente": 0
    }
   },
   {
@@ -7184,55 +6719,6 @@
     "nivel": 2,
     "medida": "14.374 ha (35.520 acres)",
     "ref": "entre 10.000 y 49.999 ha",
-    "fuente": 0
-   }
-  },
-  {
-   "id": "eur-m03",
-   "tipo": "calor",
-   "titulo": "El verano más cálido en Italia desde 1950",
-   "lugar": "Todo el país",
-   "pais": "Italia",
-   "inicio": "2026-06-01",
-   "fin": "2026-08-31",
-   "geom": {
-    "t": "area",
-    "c": [
-     12.5,
-     42.5
-    ],
-    "r": 600
-   },
-   "impacto": null,
-   "muertes": null,
-   "afectados": null,
-   "evacuados": null,
-   "texto": "Según el CNR-Ibe, el verano de 2026 fue el más cálido en Italia desde 1950, con una media nacional de 24,3 °C. Agosto promedió 25,6 °C, 3,5 °C por encima de la media 1991-2020, y superó el récord anterior de 24,6 °C de 2024.",
-   "danos": {
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null,
-    "texto": ""
-   },
-   "efectos": {
-    "corto": [],
-    "mediano": [],
-    "largo": []
-   },
-   "criterio": "record",
-   "fuentes": [
-    {
-     "t": "AGI, 7-sep-2026",
-     "u": "https://www.agi.it/cronaca/news/2026-09-07/clima-cnr-estate-calda-38923549/"
-    }
-   ],
-   "origen": "noticias",
-   "gdacs": [],
-   "intensidad": {
-    "nivel": 3,
-    "medida": "agosto: 25,6 °C de media nacional, +3,5 °C sobre 1991-2020",
-    "ref": "verano y agosto más cálidos desde 1950 (CNR-Ibe, datos ERA5-Land)",
     "fuente": 0
    }
   },
@@ -11876,8 +11362,8 @@
   {
    "id": "sam-af1",
    "tipo": "inundacion",
-   "titulo": "Lluvias e inundaciones en el estado de Paraná: seis muertos",
-   "lugar": "Sudoeste de Paraná (Francisco Beltrão, Pato Branco), Campo Largo y Mato Rico",
+   "titulo": "Lluvias y temporales en el sur de Brasil: ocho muertos",
+   "lugar": "Sudoeste de Paraná (Francisco Beltrão, Pato Branco), Campo Largo y Mato Rico y São Paulo",
    "pais": "Brasil",
    "inicio": "2026-11-23",
    "fin": null,
@@ -11892,10 +11378,10 @@
     "r": 150
    },
    "impacto": null,
-   "muertes": 6,
-   "afectados": 10000,
+   "muertes": 8,
+   "afectados": 11000,
    "evacuados": null,
-   "texto": "Lluvias intensas desde el 23 de noviembre dejaron seis muertos y unas 10.000 personas afectadas en unos 40 municipios del estado de Paraná, según la Defensa Civil estatal. En Francisco Beltrão cayeron 106,8 mm y en Pato Branco 87,6 mm; el Inmet mantuvo la alerta por tormentas.",
+   "texto": "Lluvias intensas desde el 23 de noviembre dejaron seis muertos y unas 10.000 personas afectadas en unos 40 municipios del estado de Paraná, según la Defensa Civil estatal. En Francisco Beltrão cayeron 106,8 mm y en Pato Branco 87,6 mm; el Inmet mantuvo la alerta por tormentas. Al 28 de noviembre, la prensa regional sumaba al menos ocho muertos por los temporales: seis en el estado de Paraná y dos en São Paulo, con unos 11.000 damnificados en Paraná.",
    "intensidad": {
     "nivel": null,
     "medida": "106,8 mm en Francisco Beltrão",
@@ -11924,6 +11410,10 @@
     {
      "t": "The Rio Times, 25-nov-2026",
      "u": "https://www.riotimesonline.com/parana-storms-kill-four-hit-10000-brazil-2026"
+    },
+    {
+     "t": "Prensa Mercosur, 28-nov-2026",
+     "u": "https://prensamercosur.org/2026/11/28/brasil-el-nino-no-da-tregua-en-brasil-un-temporal-devasto-ciudades-del-sur-del-pais-y-dejo-al-menos-ocho-muertos/"
     }
    ]
   },
@@ -12000,10 +11490,10 @@
     "r": 150
    },
    "impacto": null,
-   "muertes": null,
+   "muertes": 1,
    "afectados": null,
    "evacuados": null,
-   "texto": "El río Tumbes superó el umbral naranja en la estación El Tigre (811,93 m³/s el 24 de noviembre) y el Ministerio de Desarrollo Agrario habló de un caudal inédito en un siglo; hubo evacuaciones en Puerto Perú por el río Zarumilla. En Piura, declarada en emergencia, cayeron 134 mm en Tambogrande y 118 mm en Las Lomas. El 26 y 27 de noviembre, unas 12 horas de lluvia inundaron el centro de Piura, con unas 2.000 familias afectadas según el balance preliminar de Defensa Civil y pacientes del hospital José Cayetano Heredia trasladados. En Piura cayeron 143 mm en 24 horas, un récord, y el 28 de noviembre había unas 400 personas rescatadas de casas inundadas y una docena todavía atrapadas; el río Tumbes cubrió parte de la Panamericana.",
+   "texto": "El río Tumbes superó el umbral naranja en la estación El Tigre (811,93 m³/s el 24 de noviembre) y el Ministerio de Desarrollo Agrario habló de un caudal inédito en un siglo; hubo evacuaciones en Puerto Perú por el río Zarumilla. En Piura, declarada en emergencia, cayeron 134 mm en Tambogrande y 118 mm en Las Lomas. El 26 y 27 de noviembre, unas 12 horas de lluvia inundaron el centro de Piura, con unas 2.000 familias afectadas según el balance preliminar de Defensa Civil y pacientes del hospital José Cayetano Heredia trasladados. En Piura cayeron 143 mm en 24 horas, un récord, y el 28 de noviembre había unas 400 personas rescatadas de casas inundadas y una docena todavía atrapadas; el río Tumbes cubrió parte de la Panamericana. El 28 de noviembre murió una mujer en Piura. Al 30 de noviembre, Indeci contaba unas 2.000 familias afectadas en Piura y, en Tumbes, 324 damnificados y 625 afectados, con 893 distritos del país en estado de emergencia.",
    "intensidad": {
     "nivel": 3,
     "medida": "143 mm en 24 horas en Piura",
@@ -12040,6 +11530,14 @@
     {
      "t": "Al Jazeera (AFP y Anadolu), 28-nov-2026",
      "u": "https://www.aljazeera.com/news/2026/11/28/el-nino-linked-deluges-flood-cities-in-peru-ecuador"
+    },
+    {
+     "t": "Infobae Perú, 28-nov-2026",
+     "u": "https://www.infobae.com/peru/2026/11/28/emergencia-por-lluvias-extremas-en-vivo-nuevas-precipitaciones-azotan-piura-y-tumbes-y-senamhi-recomienda-evitar-acercarse-a-las-riberas-en-estas-zonas/"
+    },
+    {
+     "t": "Infobae Perú, 30-nov-2026",
+     "u": "https://www.infobae.com/peru/2026/11/30/el-papa-leon-xiv-expresa-solidaridad-con-las-familias-afectadas-por-las-inundaciones-en-el-norte-de-peru/"
     }
    ]
   },
@@ -12275,6 +11773,65 @@
     {
      "t": "ABC (Australia), 28-nov-2026",
      "u": "https://www.abc.net.au/news/2026-11-28/australia-wild-weekend-weather-caps-off-wettest-el-nino-spring/107435544"
+    }
+   ]
+  },
+  {
+   "id": "afr-ah1",
+   "tipo": "inundacion",
+   "titulo": "Lluvias e inundaciones en Trípoli: cuatro muertos",
+   "lugar": "Abu Salim, Trípoli",
+   "pais": "Libia",
+   "inicio": "2026-11-27",
+   "fin": null,
+   "origen": "gdacs",
+   "gdacs": [
+    {
+     "t": "FL",
+     "id": 1104307,
+     "a": "verde"
+    }
+   ],
+   "geom": {
+    "t": "punto",
+    "c": [
+     13.2,
+     32.85
+    ]
+   },
+   "impacto": null,
+   "muertes": 4,
+   "afectados": null,
+   "evacuados": null,
+   "texto": "GDACS registra cuatro muertos en Abu Salim, Trípoli, por las lluvias e inundaciones del 27 al 29 de noviembre, con evacuaciones y edificios dañados en la capital libia.",
+   "intensidad": {
+    "nivel": null,
+    "medida": "Sin dato físico publicado",
+    "ref": "Sin comparación publicada",
+    "fuente": null
+   },
+   "danos": {
+    "usd": null,
+    "rango": null,
+    "tipo": null,
+    "fuente": null,
+    "texto": "Edificios dañados en Trípoli (cifra no informada; recopilación automática de prensa de GDACS)."
+   },
+   "efectos": {
+    "corto": [
+     {
+      "cat": "vivienda",
+      "t": "Evacuaciones y edificios dañados en Trípoli."
+     }
+    ],
+    "mediano": [],
+    "largo": []
+   },
+   "criterio": "muertes",
+   "fuentes": [
+    {
+     "t": "GDACS, 29-nov-2026",
+     "u": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104307"
     }
    ]
   }
