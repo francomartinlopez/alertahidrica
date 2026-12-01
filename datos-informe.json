@@ -1,7 +1,7 @@
 {
  "web": "Alerta Hídrica",
  "version": "1.3",
- "generado": "2026-11-30T07:12:42-03:00",
+ "generado": "2026-12-01T07:14:09-03:00",
  "indicadores": [
   {
    "id": "estado-enso",
@@ -745,14 +745,14 @@
   {
    "id": "altura-rio-santo-tome",
    "nombre": "Altura del río Uruguay en Santo Tomé",
-   "valor": 11.16,
+   "valor": 10.74,
    "unidad": "m",
    "variacion": {
-    "valor": 0.61,
+    "valor": -0.42,
     "unidad": "m",
-    "contra": "medición anterior (2026-11-27)"
+    "contra": "medición anterior (2026-11-28)"
    },
-   "fecha_dato": "2026-11-28",
+   "fecha_dato": "2026-11-30",
    "fuente_original": "Prefectura Naval Argentina e INA",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -772,14 +772,14 @@
   {
    "id": "altura-rio-paso-de-los-libres",
    "nombre": "Altura del río Uruguay en Paso de los Libres",
-   "valor": 7.24,
+   "valor": 7.53,
    "unidad": "m",
    "variacion": {
-    "valor": 0.49,
+    "valor": 0.29,
     "unidad": "m",
-    "contra": "medición anterior (2026-11-28)"
+    "contra": "medición anterior (2026-11-29)"
    },
-   "fecha_dato": "2026-11-29",
+   "fecha_dato": "2026-11-30",
    "fuente_original": "Prefectura Naval Argentina e INA",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -800,8 +800,8 @@
      "valor": 7.56
     },
     {
-     "fecha": "2026-11-29",
-     "valor": 7.24
+     "fecha": "2026-11-30",
+     "valor": 7.53
     }
    ],
    "comparar": [
@@ -811,14 +811,14 @@
   {
    "id": "altura-rio-concordia",
    "nombre": "Altura del río Uruguay en Concordia",
-   "valor": 7.66,
+   "valor": 7.74,
    "unidad": "m",
    "variacion": {
-    "valor": 0.12,
+    "valor": 0.08,
     "unidad": "m",
-    "contra": "medición anterior (2026-11-27)"
+    "contra": "medición anterior (2026-11-28)"
    },
-   "fecha_dato": "2026-11-28",
+   "fecha_dato": "2026-11-30",
    "fuente_original": "Prefectura Naval Argentina e INA",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -839,8 +839,8 @@
      "valor": 9.04
     },
     {
-     "fecha": "2026-11-28",
-     "valor": 7.66
+     "fecha": "2026-11-30",
+     "valor": 7.74
     }
    ],
    "comparar": [
@@ -850,14 +850,14 @@
   {
    "id": "altura-rio-concepcion-del-uruguay",
    "nombre": "Altura del río Uruguay en Concepción del Uruguay",
-   "valor": 3.44,
+   "valor": 3.5,
    "unidad": "m",
    "variacion": {
-    "valor": 0.09,
+    "valor": 0.06,
     "unidad": "m",
-    "contra": "medición anterior (2026-11-27)"
+    "contra": "medición anterior (2026-11-28)"
    },
-   "fecha_dato": "2026-11-28",
+   "fecha_dato": "2026-11-30",
    "fuente_original": "Prefectura Naval Argentina e INA",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -943,10 +943,10 @@
   {
    "id": "altura-rio-formosa",
    "nombre": "Altura del río Paraguay en Formosa",
-   "valor": 4.93,
+   "valor": 5.12,
    "unidad": "m",
    "variacion": {
-    "valor": 0.08,
+    "valor": 0.27,
     "unidad": "m",
     "contra": "medición anterior (2026-11-28)"
    },
@@ -1425,8 +1425,8 @@
     "unidad": "personas",
     "contra": "dato anterior (2026-11-25)"
    },
-   "fecha_dato": "2026-11-28",
-   "fuente_original": "Data Chaco",
+   "fecha_dato": "2026-11-30",
+   "fuente_original": "Diario Chaco",
    "eje": "Clima y riesgo productivo",
    "alcance": {
     "nivel": "provincia",
@@ -1446,7 +1446,7 @@
      "valor": 2239
     },
     {
-     "fecha": "2026-11-28",
+     "fecha": "2026-11-30",
      "valor": 1695
     }
    ],
@@ -1569,8 +1569,8 @@
     "unidad": "personas",
     "contra": "dato anterior (2026-11-24)"
    },
-   "fecha_dato": "2026-11-29",
-   "fuente_original": "UNO Santa Fe",
+   "fecha_dato": "2026-11-30",
+   "fuente_original": "El Litoral",
    "eje": "Clima y riesgo productivo",
    "alcance": {
     "nivel": "provincia",
@@ -1590,7 +1590,7 @@
      "valor": 88
     },
     {
-     "fecha": "2026-11-29",
+     "fecha": "2026-11-30",
      "valor": 442
     }
    ],
@@ -1603,7 +1603,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Corrientes",
    "valor": "Emergencia vigente",
    "unidad": "",
-   "fecha_dato": "2026-11-30",
+   "fecha_dato": "2026-12-01",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -1637,7 +1637,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Chaco",
    "valor": "Emergencia vencida",
    "unidad": "",
-   "fecha_dato": "2026-11-30",
+   "fecha_dato": "2026-12-01",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -1671,7 +1671,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Santa Fe",
    "valor": "Emergencia vigente",
    "unidad": "",
-   "fecha_dato": "2026-11-30",
+   "fecha_dato": "2026-12-01",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -1705,7 +1705,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Entre Ríos",
    "valor": "Emergencia vigente",
    "unidad": "",
-   "fecha_dato": "2026-11-30",
+   "fecha_dato": "2026-12-01",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -1739,7 +1739,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Misiones",
    "valor": "Plan sin emergencia",
    "unidad": "",
-   "fecha_dato": "2026-11-30",
+   "fecha_dato": "2026-12-01",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -1773,7 +1773,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Formosa",
    "valor": "Plan sin emergencia",
    "unidad": "",
-   "fecha_dato": "2026-11-30",
+   "fecha_dato": "2026-12-01",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -1807,7 +1807,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Buenos Aires",
    "valor": "Plan sin emergencia",
    "unidad": "",
-   "fecha_dato": "2026-11-30",
+   "fecha_dato": "2026-12-01",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -1841,7 +1841,7 @@
    "nombre": "Emergencia hídrica o climática provincial: CABA",
    "valor": "Plan sin emergencia",
    "unidad": "",
-   "fecha_dato": "2026-11-30",
+   "fecha_dato": "2026-12-01",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -1875,7 +1875,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Córdoba",
    "valor": "Plan sin emergencia",
    "unidad": "",
-   "fecha_dato": "2026-11-30",
+   "fecha_dato": "2026-12-01",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -1909,7 +1909,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Mendoza",
    "valor": "Emergencia vigente",
    "unidad": "",
-   "fecha_dato": "2026-11-30",
+   "fecha_dato": "2026-12-01",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -1943,7 +1943,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Salta",
    "valor": "Plan sin emergencia",
    "unidad": "",
-   "fecha_dato": "2026-11-30",
+   "fecha_dato": "2026-12-01",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -1977,7 +1977,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Jujuy",
    "valor": "Sin medidas halladas",
    "unidad": "",
-   "fecha_dato": "2026-11-30",
+   "fecha_dato": "2026-12-01",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2011,7 +2011,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Tucumán",
    "valor": "Sin medidas halladas",
    "unidad": "",
-   "fecha_dato": "2026-11-30",
+   "fecha_dato": "2026-12-01",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2045,7 +2045,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Santiago del Estero",
    "valor": "Sin medidas halladas",
    "unidad": "",
-   "fecha_dato": "2026-11-30",
+   "fecha_dato": "2026-12-01",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2079,7 +2079,7 @@
    "nombre": "Emergencia hídrica o climática provincial: La Pampa",
    "valor": "Sin medidas halladas",
    "unidad": "",
-   "fecha_dato": "2026-11-30",
+   "fecha_dato": "2026-12-01",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2113,7 +2113,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Río Negro",
    "valor": "Sin medidas halladas",
    "unidad": "",
-   "fecha_dato": "2026-11-30",
+   "fecha_dato": "2026-12-01",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2147,7 +2147,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Neuquén",
    "valor": "Emergencia vigente",
    "unidad": "",
-   "fecha_dato": "2026-11-30",
+   "fecha_dato": "2026-12-01",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2181,7 +2181,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Catamarca",
    "valor": "Sin medidas halladas",
    "unidad": "",
-   "fecha_dato": "2026-11-30",
+   "fecha_dato": "2026-12-01",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2215,7 +2215,7 @@
    "nombre": "Emergencia hídrica o climática provincial: La Rioja",
    "valor": "Sin medidas halladas",
    "unidad": "",
-   "fecha_dato": "2026-11-30",
+   "fecha_dato": "2026-12-01",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2249,7 +2249,7 @@
    "nombre": "Emergencia hídrica o climática provincial: San Juan",
    "valor": "Sin medidas halladas",
    "unidad": "",
-   "fecha_dato": "2026-11-30",
+   "fecha_dato": "2026-12-01",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2283,7 +2283,7 @@
    "nombre": "Emergencia hídrica o climática provincial: San Luis",
    "valor": "Sin medidas halladas",
    "unidad": "",
-   "fecha_dato": "2026-11-30",
+   "fecha_dato": "2026-12-01",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2317,7 +2317,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Chubut",
    "valor": "Plan sin emergencia",
    "unidad": "",
-   "fecha_dato": "2026-11-30",
+   "fecha_dato": "2026-12-01",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2351,7 +2351,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Santa Cruz",
    "valor": "Sin medidas halladas",
    "unidad": "",
-   "fecha_dato": "2026-11-30",
+   "fecha_dato": "2026-12-01",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2385,7 +2385,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Tierra del Fuego",
    "valor": "Sin medidas halladas",
    "unidad": "",
-   "fecha_dato": "2026-11-30",
+   "fecha_dato": "2026-12-01",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2419,7 +2419,7 @@
    "nombre": "Riesgo climático: Generación hidroeléctrica",
    "valor": "Mixto",
    "unidad": "",
-   "fecha_dato": "2026-11-30",
+   "fecha_dato": "2026-12-01",
    "fuente_original": "Alerta Hídrica, con datos de las fuentes de la sección",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2445,7 +2445,7 @@
    "nombre": "Riesgo climático: Transporte fluvial",
    "valor": "Riesgo medio",
    "unidad": "",
-   "fecha_dato": "2026-11-30",
+   "fecha_dato": "2026-12-01",
    "fuente_original": "Alerta Hídrica, con datos de las fuentes de la sección",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2474,7 +2474,7 @@
    "nombre": "Riesgo climático: Construcción",
    "valor": "Riesgo medio",
    "unidad": "",
-   "fecha_dato": "2026-11-30",
+   "fecha_dato": "2026-12-01",
    "fuente_original": "Alerta Hídrica, con datos de las fuentes de la sección",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2498,7 +2498,7 @@
    "nombre": "Riesgo climático: Energía eléctrica",
    "valor": "Riesgo medio",
    "unidad": "",
-   "fecha_dato": "2026-11-30",
+   "fecha_dato": "2026-12-01",
    "fuente_original": "Alerta Hídrica, con datos de las fuentes de la sección",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2521,6 +2521,402 @@
   }
  ],
  "novedades": [
+  {
+   "id": "2026-12-01-alerta-smn-chaco",
+   "fecha_dato": "2026-12-01",
+   "titulo": "Alerta naranja del SMN en Chaco",
+   "resumen": "Tormentas fuertes, algunas severas: 70 a 90 mm, granizo y ráfagas de hasta 100 km/h (oeste: Bermejo, General Donovan, Libertad, Primero de Mayo y San Fernando; amarilla en el resto)",
+   "tipo": "clima",
+   "eje": "Clima y riesgo productivo",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Chaco",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-calor-extremo-para-este-martes-1-de-diciembre-las-nid01122026/"
+  },
+  {
+   "id": "2026-12-01-alerta-smn-formosa",
+   "fecha_dato": "2026-12-01",
+   "titulo": "Alerta naranja del SMN en Formosa",
+   "resumen": "Tormentas fuertes, algunas severas: 70 a 90 mm, granizo y ráfagas de hasta 100 km/h",
+   "tipo": "clima",
+   "eje": "Clima y riesgo productivo",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Formosa",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-calor-extremo-para-este-martes-1-de-diciembre-las-nid01122026/"
+  },
+  {
+   "id": "2026-12-01-alerta-smn-misiones",
+   "fecha_dato": "2026-12-01",
+   "titulo": "Alerta naranja del SMN en Misiones",
+   "resumen": "Tormentas fuertes, algunas severas: 70 a 90 mm, granizo y ráfagas de hasta 100 km/h",
+   "tipo": "clima",
+   "eje": "Clima y riesgo productivo",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Misiones",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-calor-extremo-para-este-martes-1-de-diciembre-las-nid01122026/"
+  },
+  {
+   "id": "2026-12-01-alerta-smn-corrientes",
+   "fecha_dato": "2026-12-01",
+   "titulo": "Alerta naranja del SMN en Corrientes",
+   "resumen": "Tormentas fuertes, algunas severas: 70 a 90 mm, granizo y ráfagas de hasta 100 km/h",
+   "tipo": "clima",
+   "eje": "Clima y riesgo productivo",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Corrientes",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-calor-extremo-para-este-martes-1-de-diciembre-las-nid01122026/"
+  },
+  {
+   "id": "2026-12-01-alerta-smn-santa-fe",
+   "fecha_dato": "2026-12-01",
+   "titulo": "Alerta naranja del SMN en Santa Fe",
+   "resumen": "Tormentas fuertes, algunas severas: 70 a 90 mm, granizo y ráfagas de hasta 100 km/h",
+   "tipo": "clima",
+   "eje": "Clima y riesgo productivo",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Santa Fe",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-calor-extremo-para-este-martes-1-de-diciembre-las-nid01122026/"
+  },
+  {
+   "id": "2026-12-01-alerta-smn-santiago-del-estero",
+   "fecha_dato": "2026-12-01",
+   "titulo": "Alerta naranja del SMN en Santiago del Estero",
+   "resumen": "Tormentas fuertes, algunas severas: 70 a 90 mm, granizo y ráfagas de hasta 100 km/h",
+   "tipo": "clima",
+   "eje": "Clima y riesgo productivo",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Santiago del Estero",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-calor-extremo-para-este-martes-1-de-diciembre-las-nid01122026/"
+  },
+  {
+   "id": "2026-12-01-alerta-smn-la-rioja",
+   "fecha_dato": "2026-12-01",
+   "titulo": "Alerta naranja del SMN en La Rioja",
+   "resumen": "Tormentas fuertes, algunas severas: 70 a 90 mm, granizo y ráfagas de hasta 100 km/h",
+   "tipo": "clima",
+   "eje": "Clima y riesgo productivo",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "La Rioja",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-calor-extremo-para-este-martes-1-de-diciembre-las-nid01122026/"
+  },
+  {
+   "id": "2026-12-01-alerta-smn-mendoza",
+   "fecha_dato": "2026-12-01",
+   "titulo": "Alerta naranja del SMN en Mendoza",
+   "resumen": "Tormentas fuertes, algunas severas: 50 a 80 mm, granizo y ráfagas de más de 90 km/h",
+   "tipo": "clima",
+   "eje": "Clima y riesgo productivo",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Mendoza",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-calor-extremo-para-este-martes-1-de-diciembre-las-nid01122026/"
+  },
+  {
+   "id": "2026-12-01-alerta-smn-san-juan",
+   "fecha_dato": "2026-12-01",
+   "titulo": "Alerta naranja del SMN en San Juan",
+   "resumen": "Tormentas fuertes, algunas severas: 50 a 80 mm, granizo y ráfagas de más de 90 km/h",
+   "tipo": "clima",
+   "eje": "Clima y riesgo productivo",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "San Juan",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-calor-extremo-para-este-martes-1-de-diciembre-las-nid01122026/"
+  },
+  {
+   "id": "2026-12-01-alerta-smn-san-luis",
+   "fecha_dato": "2026-12-01",
+   "titulo": "Alerta naranja del SMN en San Luis",
+   "resumen": "Tormentas fuertes, algunas severas: 50 a 80 mm, granizo y ráfagas de más de 90 km/h",
+   "tipo": "clima",
+   "eje": "Clima y riesgo productivo",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "San Luis",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-calor-extremo-para-este-martes-1-de-diciembre-las-nid01122026/"
+  },
+  {
+   "id": "2026-12-01-alerta-smn-la-pampa",
+   "fecha_dato": "2026-12-01",
+   "titulo": "Alerta naranja del SMN en La Pampa",
+   "resumen": "Tormentas fuertes, algunas severas: 50 a 80 mm, granizo y ráfagas de más de 90 km/h; calor extremo en el norte",
+   "tipo": "clima",
+   "eje": "Clima y riesgo productivo",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "La Pampa",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-calor-extremo-para-este-martes-1-de-diciembre-las-nid01122026/"
+  },
+  {
+   "id": "2026-12-01-alerta-smn-cordoba",
+   "fecha_dato": "2026-12-01",
+   "titulo": "Alerta amarilla del SMN en Córdoba",
+   "resumen": "Tormentas en parte de la provincia (algunos medios informan naranja) y calor extremo en el sur",
+   "tipo": "clima",
+   "eje": "Clima y riesgo productivo",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Córdoba",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-calor-extremo-para-este-martes-1-de-diciembre-las-nid01122026/"
+  },
+  {
+   "id": "2026-12-01-alerta-smn-salta",
+   "fecha_dato": "2026-12-01",
+   "titulo": "Alerta amarilla del SMN en Salta",
+   "resumen": "Tormentas: 20 a 60 mm, granizo y ráfagas",
+   "tipo": "clima",
+   "eje": "Clima y riesgo productivo",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Salta",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-calor-extremo-para-este-martes-1-de-diciembre-las-nid01122026/"
+  },
+  {
+   "id": "2026-12-01-alerta-smn-jujuy",
+   "fecha_dato": "2026-12-01",
+   "titulo": "Alerta amarilla del SMN en Jujuy",
+   "resumen": "Tormentas: 20 a 60 mm, granizo y ráfagas",
+   "tipo": "clima",
+   "eje": "Clima y riesgo productivo",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Jujuy",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-calor-extremo-para-este-martes-1-de-diciembre-las-nid01122026/"
+  },
+  {
+   "id": "2026-12-01-alerta-smn-tucuman",
+   "fecha_dato": "2026-12-01",
+   "titulo": "Alerta amarilla del SMN en Tucumán",
+   "resumen": "Tormentas: 20 a 60 mm, granizo y ráfagas",
+   "tipo": "clima",
+   "eje": "Clima y riesgo productivo",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Tucumán",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-calor-extremo-para-este-martes-1-de-diciembre-las-nid01122026/"
+  },
+  {
+   "id": "2026-12-01-alerta-smn-catamarca",
+   "fecha_dato": "2026-12-01",
+   "titulo": "Alerta amarilla del SMN en Catamarca",
+   "resumen": "Tormentas: 20 a 60 mm, granizo y ráfagas",
+   "tipo": "clima",
+   "eje": "Clima y riesgo productivo",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Catamarca",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-calor-extremo-para-este-martes-1-de-diciembre-las-nid01122026/"
+  },
+  {
+   "id": "2026-12-01-alerta-smn-entre-rios",
+   "fecha_dato": "2026-12-01",
+   "titulo": "Alerta amarilla del SMN en Entre Ríos",
+   "resumen": "Tormentas: 20 a 60 mm, granizo y ráfagas (toda la provincia)",
+   "tipo": "clima",
+   "eje": "Clima y riesgo productivo",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Entre Ríos",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-calor-extremo-para-este-martes-1-de-diciembre-las-nid01122026/"
+  },
+  {
+   "id": "2026-12-01-alerta-smn-buenos-aires",
+   "fecha_dato": "2026-12-01",
+   "titulo": "Alerta amarilla del SMN en Buenos Aires",
+   "resumen": "Tormentas; calor extremo en el oeste y viento (ráfagas de más de 90 km/h) en el sur",
+   "tipo": "clima",
+   "eje": "Clima y riesgo productivo",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Buenos Aires",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-calor-extremo-para-este-martes-1-de-diciembre-las-nid01122026/"
+  },
+  {
+   "id": "2026-12-01-alerta-smn-rio-negro",
+   "fecha_dato": "2026-12-01",
+   "titulo": "Alerta amarilla del SMN en Río Negro",
+   "resumen": "Viento: ráfagas de más de 90 km/h",
+   "tipo": "clima",
+   "eje": "Clima y riesgo productivo",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Río Negro",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-calor-extremo-para-este-martes-1-de-diciembre-las-nid01122026/"
+  },
+  {
+   "id": "2026-12-01-alerta-smn-chubut",
+   "fecha_dato": "2026-12-01",
+   "titulo": "Alerta amarilla del SMN en Chubut",
+   "resumen": "Viento: ráfagas de más de 90 km/h",
+   "tipo": "clima",
+   "eje": "Clima y riesgo productivo",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Chubut",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-calor-extremo-para-este-martes-1-de-diciembre-las-nid01122026/"
+  },
+  {
+   "id": "2026-12-01-alerta-smn-tierra-del-fuego",
+   "fecha_dato": "2026-12-01",
+   "titulo": "Alerta amarilla del SMN en Tierra del Fuego",
+   "resumen": "Viento: ráfagas de más de 90 km/h",
+   "tipo": "clima",
+   "eje": "Clima y riesgo productivo",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Tierra del Fuego",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-calor-extremo-para-este-martes-1-de-diciembre-las-nid01122026/"
+  },
+  {
+   "id": "2026-12-01-temporal-altos-pampa-y-villa-alpina",
+   "fecha_dato": "2026-12-01",
+   "titulo": "Temporal con granizo en Altos Pampa y Villa Alpina (Córdoba)",
+   "resumen": "Granizo de gran tamaño en la madrugada (en fotos, comparable con un huevo; sin medición oficial). Sin daños informados.",
+   "tipo": "clima",
+   "eje": "Clima y riesgo productivo",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Córdoba",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.infobae.com/sociedad/2026/12/01/granizo-postes-caidos-y-rutas-cortadas-las-tormentas-golpearon-al-centro-y-norte-del-pais-durante-la-madrugada/"
+  },
   {
    "id": "rio-goya-alerta",
    "fecha_dato": "2026-11-30",
@@ -2630,154 +3026,28 @@
    "url": "https://francomartinlopez.github.io/alertahidrica/#rios"
   },
   {
-   "id": "2026-11-30-alerta-smn-san-luis",
+   "id": "rio-paso-de-los-libres-alerta",
    "fecha_dato": "2026-11-30",
-   "titulo": "Alerta naranja del SMN en San Luis",
-   "resumen": "Tormentas fuertes, algunas severas: 40 a 70 mm, granizo y ráfagas de hasta 80 km/h; también calor extremo en el sur",
+   "titulo": "El río Uruguay en Paso de los Libres está sobre la cota de alerta",
+   "resumen": "El Uruguay marcó 7,53 m en Paso de los Libres (Corrientes) el 30 de noviembre; la cota de alerta es 7,50 m y la de evacuación, 8,50 m.",
    "tipo": "clima",
    "eje": "Clima y riesgo productivo",
    "alcance": {
-    "nivel": "provincia",
-    "provincia": "San Luis",
-    "localidad": "",
+    "nivel": "localidad",
+    "provincia": "Corrientes",
+    "localidad": "Paso de los Libres",
     "pais": "Argentina"
    },
    "rubros": [],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://www.smn.gob.ar/alertas"
+   "url": "https://francomartinlopez.github.io/alertahidrica/#rios"
   },
   {
-   "id": "2026-11-30-alerta-smn-la-pampa",
+   "id": "2026-11-30-temporal-guasayan-y-choya",
    "fecha_dato": "2026-11-30",
-   "titulo": "Alerta naranja del SMN en La Pampa",
-   "resumen": "Tormentas fuertes, algunas severas: 40 a 70 mm, granizo y ráfagas de hasta 80 km/h (norte y sur; amarilla en el centro); calor extremo en el norte",
-   "tipo": "clima",
-   "eje": "Clima y riesgo productivo",
-   "alcance": {
-    "nivel": "provincia",
-    "provincia": "La Pampa",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "subrubros": [],
-   "exposicion": [],
-   "url": "https://www.smn.gob.ar/alertas"
-  },
-  {
-   "id": "2026-11-30-alerta-smn-mendoza",
-   "fecha_dato": "2026-11-30",
-   "titulo": "Alerta naranja del SMN en Mendoza",
-   "resumen": "Tormentas fuertes, algunas severas: 40 a 70 mm, granizo y ráfagas de hasta 80 km/h (este; amarilla en gran parte del resto)",
-   "tipo": "clima",
-   "eje": "Clima y riesgo productivo",
-   "alcance": {
-    "nivel": "provincia",
-    "provincia": "Mendoza",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "subrubros": [],
-   "exposicion": [],
-   "url": "https://www.smn.gob.ar/alertas"
-  },
-  {
-   "id": "2026-11-30-alerta-smn-cordoba",
-   "fecha_dato": "2026-11-30",
-   "titulo": "Alerta naranja del SMN en Córdoba",
-   "resumen": "Tormentas fuertes, algunas severas: 40 a 70 mm, granizo y ráfagas de hasta 80 km/h (sudeste; amarilla alrededor de la capital); calor extremo en el centro-este",
-   "tipo": "clima",
-   "eje": "Clima y riesgo productivo",
-   "alcance": {
-    "nivel": "provincia",
-    "provincia": "Córdoba",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "subrubros": [],
-   "exposicion": [],
-   "url": "https://www.smn.gob.ar/alertas"
-  },
-  {
-   "id": "2026-11-30-alerta-smn-san-juan",
-   "fecha_dato": "2026-11-30",
-   "titulo": "Alerta naranja del SMN en San Juan",
-   "resumen": "Tormentas fuertes, algunas severas: 40 a 70 mm, granizo y ráfagas de hasta 80 km/h (sur; amarilla en el centro y el este)",
-   "tipo": "clima",
-   "eje": "Clima y riesgo productivo",
-   "alcance": {
-    "nivel": "provincia",
-    "provincia": "San Juan",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "subrubros": [],
-   "exposicion": [],
-   "url": "https://www.smn.gob.ar/alertas"
-  },
-  {
-   "id": "2026-11-30-alerta-smn-la-rioja",
-   "fecha_dato": "2026-11-30",
-   "titulo": "Alerta naranja del SMN en La Rioja",
-   "resumen": "Tormentas fuertes, algunas severas: 40 a 70 mm, granizo y ráfagas de hasta 80 km/h (sur; amarilla en otros sectores)",
-   "tipo": "clima",
-   "eje": "Clima y riesgo productivo",
-   "alcance": {
-    "nivel": "provincia",
-    "provincia": "La Rioja",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "subrubros": [],
-   "exposicion": [],
-   "url": "https://www.smn.gob.ar/alertas"
-  },
-  {
-   "id": "2026-11-30-alerta-smn-catamarca",
-   "fecha_dato": "2026-11-30",
-   "titulo": "Alerta amarilla del SMN en Catamarca",
-   "resumen": "Tormentas con 20 a 40 mm (algunas fuentes incluyen sectores en naranja)",
-   "tipo": "clima",
-   "eje": "Clima y riesgo productivo",
-   "alcance": {
-    "nivel": "provincia",
-    "provincia": "Catamarca",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "subrubros": [],
-   "exposicion": [],
-   "url": "https://www.smn.gob.ar/alertas"
-  },
-  {
-   "id": "2026-11-30-alerta-smn-tucuman",
-   "fecha_dato": "2026-11-30",
-   "titulo": "Alerta amarilla del SMN en Tucumán",
-   "resumen": "Tormentas con 20 a 40 mm, granizo y ráfagas",
-   "tipo": "clima",
-   "eje": "Clima y riesgo productivo",
-   "alcance": {
-    "nivel": "provincia",
-    "provincia": "Tucumán",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "subrubros": [],
-   "exposicion": [],
-   "url": "https://www.smn.gob.ar/alertas"
-  },
-  {
-   "id": "2026-11-30-alerta-smn-santiago-del-estero",
-   "fecha_dato": "2026-11-30",
-   "titulo": "Alerta amarilla del SMN en Santiago del Estero",
-   "resumen": "Tormentas con 20 a 40 mm (parte de la provincia)",
+   "titulo": "Temporal con granizo, viento y lluvia intensa en Guasayán y Choya (Santiago del Estero)",
+   "resumen": "Temporal nocturno con granizo acumulado en Puerta Chiquita y Santa Catalina, y viento en San Justo y Villa La Punta. Agua dentro de viviendas, voladuras de techos, cortes de luz y la RN 64 cortada en el km 133 por postes y cables caídos.",
    "tipo": "clima",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2789,115 +3059,61 @@
    "rubros": [],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://www.smn.gob.ar/alertas"
+   "url": "https://elprogresoweb.com.ar/2026/12/01/fuerte-tormenta-con-granizo-provoco-inundaciones-en-guasayan-y-vecinos-piden-asistencia/"
   },
   {
-   "id": "2026-11-30-alerta-smn-salta",
+   "id": "2026-11-30-temporal-la-dormida-lujan-de-cuyo-san-martin-san-",
    "fecha_dato": "2026-11-30",
-   "titulo": "Alerta amarilla del SMN en Salta",
-   "resumen": "Tormentas con granizo y ráfagas de hasta 90 km/h (franjas de la provincia)",
+   "titulo": "Temporal con granizo en La Dormida, Luján de Cuyo, San Martín, San Carlos y San Rafael (Mendoza)",
+   "resumen": "Granizo en varios oasis bajo alerta naranja; en Colonia Norte (La Dormida) fue la segunda granizada en menos de 24 horas. Daños en plantaciones del Este sin cuantificar y demoras en vuelos.",
    "tipo": "clima",
    "eje": "Clima y riesgo productivo",
    "alcance": {
     "nivel": "provincia",
-    "provincia": "Salta",
+    "provincia": "Mendoza",
     "localidad": "",
     "pais": "Argentina"
    },
    "rubros": [],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://www.smn.gob.ar/alertas"
+   "url": "https://www.diariouno.com.ar/sociedad/tormentas-mendoza-cayo-granizo-lujan-san-carlos-y-san-martin-y-hubo-demoras-los-vuelos-n1621416"
   },
   {
-   "id": "2026-11-30-alerta-smn-jujuy",
+   "id": "2026-11-30-temporal-astica",
    "fecha_dato": "2026-11-30",
-   "titulo": "Alerta amarilla del SMN en Jujuy",
-   "resumen": "Tormentas con 20 a 40 mm (franjas de la provincia)",
+   "titulo": "Temporal con granizo, viento y lluvia intensa en Astica (San Juan)",
+   "resumen": "Tormenta de granizo y viento por la tarde y crecida en los badenes a la noche. Un comercio sin techo, árboles y postes caídos, un sector sin luz y la RP 510 intransitable entre Marayes y Astica.",
    "tipo": "clima",
    "eje": "Clima y riesgo productivo",
    "alcance": {
-    "nivel": "provincia",
-    "provincia": "Jujuy",
-    "localidad": "",
+    "nivel": "localidad",
+    "provincia": "San Juan",
+    "localidad": "Astica",
     "pais": "Argentina"
    },
    "rubros": [],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://www.smn.gob.ar/alertas"
+   "url": "https://www.0264noticias.com.ar/noticias/2026/11/30/119103-fuerte-tormenta-de-granizo-en-astica-dejo-un-local-sin-techo-postes-y-arboles-caidos"
   },
   {
-   "id": "2026-11-30-alerta-smn-rio-negro",
+   "id": "2026-11-30-temporal-huasa-pampa-sud",
    "fecha_dato": "2026-11-30",
-   "titulo": "Alerta amarilla del SMN en Río Negro",
-   "resumen": "Tormentas con 20 a 40 mm (norte)",
+   "titulo": "Temporal con granizo y viento en Huasa Pampa Sud (Tucumán)",
+   "resumen": "Granizo y ráfagas en el sur de la provincia. Árboles caídos y cortes de luz (sin cifra).",
    "tipo": "clima",
    "eje": "Clima y riesgo productivo",
    "alcance": {
-    "nivel": "provincia",
-    "provincia": "Río Negro",
-    "localidad": "",
+    "nivel": "localidad",
+    "provincia": "Tucumán",
+    "localidad": "Huasa Pampa Sud",
     "pais": "Argentina"
    },
    "rubros": [],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://www.smn.gob.ar/alertas"
-  },
-  {
-   "id": "2026-11-30-alerta-smn-buenos-aires",
-   "fecha_dato": "2026-11-30",
-   "titulo": "Alerta amarilla del SMN en Buenos Aires",
-   "resumen": "Calor extremo en el AMBA y el centro-norte; tormentas en el sur",
-   "tipo": "clima",
-   "eje": "Clima y riesgo productivo",
-   "alcance": {
-    "nivel": "provincia",
-    "provincia": "Buenos Aires",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "subrubros": [],
-   "exposicion": [],
-   "url": "https://www.smn.gob.ar/alertas"
-  },
-  {
-   "id": "2026-11-30-alerta-smn-caba",
-   "fecha_dato": "2026-11-30",
-   "titulo": "Alerta amarilla del SMN en CABA",
-   "resumen": "Calor extremo (23 a 35 °C)",
-   "tipo": "clima",
-   "eje": "Clima y riesgo productivo",
-   "alcance": {
-    "nivel": "provincia",
-    "provincia": "CABA",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "subrubros": [],
-   "exposicion": [],
-   "url": "https://www.smn.gob.ar/alertas"
-  },
-  {
-   "id": "2026-11-30-alerta-smn-chubut",
-   "fecha_dato": "2026-11-30",
-   "titulo": "Alerta amarilla del SMN en Chubut",
-   "resumen": "Calor extremo (este)",
-   "tipo": "clima",
-   "eje": "Clima y riesgo productivo",
-   "alcance": {
-    "nivel": "provincia",
-    "provincia": "Chubut",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "subrubros": [],
-   "exposicion": [],
-   "url": "https://www.smn.gob.ar/alertas"
+   "url": "https://www.contextotucuman.com/nota/429889/el-temporal-provoco-danos-en-el-sur-tucumano-y-se-mantiene-el-alerta-por-tormentas-para-este-martes.html"
   },
   {
    "id": "2026-11-29-temporal-viedma-carmen-de-patagones-y-el-condor",

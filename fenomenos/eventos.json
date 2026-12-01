@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-11-30",
- "desde": "2026-09-01",
+ "actualizado": "2026-12-01",
+ "desde": "2026-09-02",
  "nota": "Fenómenos meteorológicos y climáticos anómalos con al menos un muerto, 1.000 afectados o evacuados, una emergencia declarada, una alerta naranja o roja de GDACS, un récord confirmado o una intensidad física muy inusual o extrema respecto de lo normal del lugar. No se asume relación con El Niño. Áreas y trayectorias aproximadas.",
  "comparacion": {
   "ventana": "1 de septiembre a 30 de noviembre",
@@ -142,7 +142,7 @@
     "90": "capas/anom_temp_90.png"
    }
   },
-  "hasta": "2026-11-28",
+  "hasta": "2026-11-29",
   "nota": "Datos: NOAA CPC (análisis diario con estaciones, grilla de 0,5°, solo sobre tierra). Normal: 1991-2020. En zonas con pocas estaciones, como gran parte de África, el dato es menos confiable."
  },
  "revisados": {
@@ -2113,11 +2113,11 @@
     ],
     "r": 280
    },
-   "muertes": 34,
-   "afectados": 121000,
-   "texto": "Casi tres meses de lluvia desbordaron ríos en la costa. Según la Secretaría Nacional de Gestión de Riesgos, desde el 29 de agosto hubo 1.716 eventos en las 24 provincias (60% inundaciones y 17% deslizamientos) y 102.187 personas afectadas al 19 de noviembre; el corte del 17 contaba 14 muertos. La OPS registraba al 13 de noviembre 20.312 viviendas afectadas y 93 destruidas. Al 27 de noviembre, la Secretaría de Gestión de Riesgos suma más de 121.000 afectados o damnificados en casi tres meses y la prensa internacional informa 34 muertos; en Manta se desbordaron dos ríos y hubo inundaciones en Machala, Daule, Durán y Samborondón, con un puente caído en Los Ríos.",
+   "muertes": 35,
+   "afectados": 135865,
+   "texto": "Casi tres meses de lluvia desbordaron ríos en la costa. Según la Secretaría Nacional de Gestión de Riesgos, desde el 29 de agosto hubo 1.716 eventos en las 24 provincias (60% inundaciones y 17% deslizamientos) y 102.187 personas afectadas al 19 de noviembre; el corte del 17 contaba 14 muertos. La OPS registraba al 13 de noviembre 20.312 viviendas afectadas y 93 destruidas. Al 27 de noviembre, la Secretaría de Gestión de Riesgos suma más de 121.000 afectados o damnificados en casi tres meses y la prensa internacional informa 34 muertos; en Manta se desbordaron dos ríos y hubo inundaciones en Machala, Daule, Durán y Samborondón, con un puente caído en Los Ríos. El informe N° 114 de la Secretaría Nacional de Gestión de Riesgos (corte al 29 de noviembre) suma **35 muertos, 23 heridos y 135.865 afectados o damnificados**, 2.323 eventos en las 24 provincias, 36.056 viviendas afectadas y 130 destruidas; en el aeropuerto de Guayaquil cayeron 529,5 mm en noviembre hasta el 27, contra un promedio mensual de 22,2 mm.",
    "danos": {
-    "texto": "12.793 viviendas afectadas y 38 destruidas, 26 puentes afectados y 2 destruidos, 10.585 ha agrícolas afectadas (SNGR, corte del 4 de noviembre); pérdidas agrícolas de USD 60,8 millones según el balance difundido el 27 de octubre.",
+    "texto": "36.056 viviendas afectadas y 130 destruidas y más de 10.490 ha de cultivos perdidas (SNGR, corte del 29 de noviembre); pérdidas agrícolas de USD 60,8 millones según el balance difundido el 27 de octubre.",
     "usd": 60.8,
     "rango": null,
     "tipo": "prensa",
@@ -2214,6 +2214,10 @@
     {
      "t": "Primicias, 27-nov-2026",
      "u": "https://www.primicias.ec/sociedad/lluvias-fenomeno-elnino-27noviembre-inundaciones-machala-clima-ecuador-138111/"
+    },
+    {
+     "t": "Infobae (SNGR), 30-nov-2026",
+     "u": "https://www.infobae.com/america/america-latina/2026/11/30/el-nino-alcanzo-su-fase-madura-en-ecuador-y-cientificos-advierten-que-las-lluvias-podrian-intensificarse-en-2027/"
     }
    ],
    "impacto": null,
@@ -2227,10 +2231,10 @@
     }
    ],
    "intensidad": {
-    "nivel": null,
-    "medida": "",
-    "ref": "",
-    "fuente": null
+    "nivel": 3,
+    "medida": "529,5 mm en Guayaquil en noviembre (hasta el 27)",
+    "ref": "Promedio de noviembre: 22,2 mm (unas 24 veces lo normal)",
+    "fuente": 19
    }
   },
   {
@@ -11542,83 +11546,6 @@
    ]
   },
   {
-   "fin": "2026-09-01",
-   "impacto": null,
-   "muertes": 586,
-   "afectados": null,
-   "evacuados": null,
-   "gdacs": [
-    {
-     "t": "FL",
-     "id": 1104124,
-     "a": "roja"
-    }
-   ],
-   "danos": {
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": 1,
-    "texto": "Asentamientos, mercados, caminos, puentes e infraestructura hidroeléctrica arrasados; en Nuwakot, unas 11.000 ha y 45 km de caminos dañados."
-   },
-   "efectos": {
-    "corto": [
-     {
-      "cat": "vivienda",
-      "t": "Más de 1.000 personas en cinco refugios temporales en Nuwakot."
-     },
-     {
-      "cat": "salud",
-      "t": "Al menos 20.000 hogares podrían necesitar ayuda alimentaria y más de 50.000 personas agua y saneamiento."
-     }
-    ],
-    "mediano": [
-     {
-      "cat": "servicios",
-      "t": "23 escuelas necesitan reparación."
-     }
-    ],
-    "largo": []
-   },
-   "intensidad": {
-    "nivel": 2,
-    "medida": "El Trishuli subió hasta 9 m en 30 minutos en Galchchi y 7 m en Malekhu",
-    "ref": "Mediciones de ICIMOD; varias estaciones fueron arrasadas",
-    "fuente": 0
-   },
-   "id": "asi-ag1",
-   "tipo": "inundacion",
-   "titulo": "Crecida súbita del Trishuli en Rasuwa y Nuwakot",
-   "lugar": "Rasuwa y Nuwakot (Bagmati)",
-   "pais": "Nepal, China",
-   "inicio": "2026-08-26",
-   "origen": "ambos",
-   "geom": {
-    "t": "area",
-    "c": [
-     85.3,
-     28.1
-    ],
-    "r": 80
-   },
-   "texto": "El 26 de agosto una crecida súbita bajó por el Bhote Koshi y el Trishuli desde la zona de frontera con el Tíbet; los informes preliminares la atribuyen a una avalancha de hielo y roca que pudo formar un dique temporal. Al 29 de agosto Nepal confirmaba 579 muertos y 1.924 desaparecidos (517 extranjeros), y el Tíbet al menos 7 muertos y 554 desaparecidos.",
-   "criterio": "alerta_gdacs",
-   "fuentes": [
-    {
-     "t": "OMM, 27-ago-2026",
-     "u": "https://wmo.int/media/news/flood-tragedy-nepal-highlights-cross-border-and-cascading-risks"
-    },
-    {
-     "t": "The Nation (Tailandia), 29-ago-2026",
-     "u": "https://www.nationthailand.com/news/40070411"
-    },
-    {
-     "t": "GDACS, alerta roja",
-     "u": "https://www.gdacs.org/report.aspx?eventid=1104124&eventtype=FL"
-    }
-   ]
-  },
-  {
    "fin": "2026-11-26",
    "impacto": null,
    "muertes": 1,
@@ -11832,6 +11759,55 @@
     {
      "t": "GDACS, 29-nov-2026",
      "u": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104307"
+    }
+   ]
+  },
+  {
+   "id": "oce-ai1",
+   "tipo": "calor",
+   "titulo": "Calor récord de noviembre en Australia Occidental",
+   "lugar": "Pilbara, Kimberley y Gascoyne",
+   "pais": "Australia",
+   "inicio": "2026-11-25",
+   "fin": "2026-11-30",
+   "origen": "noticias",
+   "gdacs": [],
+   "geom": {
+    "t": "area",
+    "c": [
+     121.0,
+     -20.0
+    ],
+    "r": 600
+   },
+   "impacto": null,
+   "muertes": null,
+   "afectados": null,
+   "evacuados": null,
+   "texto": "Noviembre cerró con récords de calor para el mes en Australia Occidental: 47,4 °C en Mandora, 47,1 °C en Fitzroy Crossing y 45 °C en Shark Bay; Perth llegó a 38 °C a fin de mes. La Oficina de Meteorología informó además que la primavera fue la tercera más cálida registrada en Australia.",
+   "intensidad": {
+    "nivel": 2,
+    "medida": "47,4 °C en Mandora",
+    "ref": "Récords de noviembre en estaciones de Australia Occidental",
+    "fuente": 0
+   },
+   "danos": {
+    "usd": null,
+    "rango": null,
+    "tipo": null,
+    "fuente": null,
+    "texto": "Sin balance de daños publicado."
+   },
+   "efectos": {
+    "corto": [],
+    "mediano": [],
+    "largo": []
+   },
+   "criterio": "record",
+   "fuentes": [
+    {
+     "t": "ABC News, 1-dic-2026",
+     "u": "https://www.abc.net.au/news/2026-12-01/wa-weather-photos-of-month-november/107438088"
     }
    ]
   }
