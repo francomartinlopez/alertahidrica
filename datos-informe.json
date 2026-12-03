@@ -1,7 +1,7 @@
 {
  "web": "Alerta Hídrica",
  "version": "1.3",
- "generado": "2026-12-02T07:19:56-03:00",
+ "generado": "2026-12-03T07:13:05-03:00",
  "indicadores": [
   {
    "id": "estado-enso",
@@ -1008,14 +1008,14 @@
   {
    "id": "altura-rio-puerto-pilcomayo",
    "nombre": "Altura del río Paraguay en Puerto Pilcomayo",
-   "valor": 4.47,
+   "valor": 4.68,
    "unidad": "m",
    "variacion": {
-    "valor": 0.2,
+    "valor": 0.21,
     "unidad": "m",
-    "contra": "medición anterior (2026-11-30)"
+    "contra": "medición anterior (2026-12-01)"
    },
-   "fecha_dato": "2026-12-01",
+   "fecha_dato": "2026-12-02",
    "fuente_original": "Prefectura Naval Argentina e INA",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -1036,8 +1036,8 @@
      "valor": 4.27
     },
     {
-     "fecha": "2026-12-01",
-     "valor": 4.47
+     "fecha": "2026-12-02",
+     "valor": 4.68
     }
    ],
    "comparar": [
@@ -1047,14 +1047,14 @@
   {
    "id": "altura-rio-formosa",
    "nombre": "Altura del río Paraguay en Formosa",
-   "valor": 5.21,
+   "valor": 5.42,
    "unidad": "m",
    "variacion": {
-    "valor": 0.09,
+    "valor": 0.21,
     "unidad": "m",
-    "contra": "medición anterior (2026-11-30)"
+    "contra": "medición anterior (2026-12-01)"
    },
-   "fecha_dato": "2026-12-01",
+   "fecha_dato": "2026-12-02",
    "fuente_original": "Prefectura Naval Argentina e INA",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -1075,8 +1075,8 @@
      "valor": 5.12
     },
     {
-     "fecha": "2026-12-01",
-     "valor": 5.21
+     "fecha": "2026-12-02",
+     "valor": 5.42
     }
    ],
    "comparar": [
@@ -1541,7 +1541,7 @@
     "unidad": "personas",
     "contra": "dato anterior (2026-11-25)"
    },
-   "fecha_dato": "2026-12-01",
+   "fecha_dato": "2026-12-02",
    "fuente_original": "La Voz del Chaco",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -1566,7 +1566,7 @@
      "valor": 1695
     },
     {
-     "fecha": "2026-12-01",
+     "fecha": "2026-12-02",
      "valor": 1695
     }
    ],
@@ -1739,7 +1739,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Corrientes",
    "valor": "Emergencia vigente",
    "unidad": "",
-   "fecha_dato": "2026-12-02",
+   "fecha_dato": "2026-12-03",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -1773,7 +1773,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Chaco",
    "valor": "Emergencia vencida",
    "unidad": "",
-   "fecha_dato": "2026-12-02",
+   "fecha_dato": "2026-12-03",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -1807,7 +1807,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Santa Fe",
    "valor": "Emergencia vigente",
    "unidad": "",
-   "fecha_dato": "2026-12-02",
+   "fecha_dato": "2026-12-03",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -1841,7 +1841,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Entre Ríos",
    "valor": "Emergencia vigente",
    "unidad": "",
-   "fecha_dato": "2026-12-02",
+   "fecha_dato": "2026-12-03",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -1875,7 +1875,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Misiones",
    "valor": "Plan sin emergencia",
    "unidad": "",
-   "fecha_dato": "2026-12-02",
+   "fecha_dato": "2026-12-03",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -1909,7 +1909,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Formosa",
    "valor": "Plan sin emergencia",
    "unidad": "",
-   "fecha_dato": "2026-12-02",
+   "fecha_dato": "2026-12-03",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -1943,7 +1943,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Buenos Aires",
    "valor": "Plan sin emergencia",
    "unidad": "",
-   "fecha_dato": "2026-12-02",
+   "fecha_dato": "2026-12-03",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -1977,7 +1977,7 @@
    "nombre": "Emergencia hídrica o climática provincial: CABA",
    "valor": "Plan sin emergencia",
    "unidad": "",
-   "fecha_dato": "2026-12-02",
+   "fecha_dato": "2026-12-03",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2011,7 +2011,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Córdoba",
    "valor": "Plan sin emergencia",
    "unidad": "",
-   "fecha_dato": "2026-12-02",
+   "fecha_dato": "2026-12-03",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2045,7 +2045,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Mendoza",
    "valor": "Emergencia vigente",
    "unidad": "",
-   "fecha_dato": "2026-12-02",
+   "fecha_dato": "2026-12-03",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2079,7 +2079,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Salta",
    "valor": "Plan sin emergencia",
    "unidad": "",
-   "fecha_dato": "2026-12-02",
+   "fecha_dato": "2026-12-03",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2113,7 +2113,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Jujuy",
    "valor": "Sin medidas halladas",
    "unidad": "",
-   "fecha_dato": "2026-12-02",
+   "fecha_dato": "2026-12-03",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2147,7 +2147,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Tucumán",
    "valor": "Sin medidas halladas",
    "unidad": "",
-   "fecha_dato": "2026-12-02",
+   "fecha_dato": "2026-12-03",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2181,7 +2181,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Santiago del Estero",
    "valor": "Sin medidas halladas",
    "unidad": "",
-   "fecha_dato": "2026-12-02",
+   "fecha_dato": "2026-12-03",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2215,7 +2215,7 @@
    "nombre": "Emergencia hídrica o climática provincial: La Pampa",
    "valor": "Sin medidas halladas",
    "unidad": "",
-   "fecha_dato": "2026-12-02",
+   "fecha_dato": "2026-12-03",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2249,7 +2249,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Río Negro",
    "valor": "Sin medidas halladas",
    "unidad": "",
-   "fecha_dato": "2026-12-02",
+   "fecha_dato": "2026-12-03",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2283,7 +2283,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Neuquén",
    "valor": "Emergencia vigente",
    "unidad": "",
-   "fecha_dato": "2026-12-02",
+   "fecha_dato": "2026-12-03",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2317,7 +2317,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Catamarca",
    "valor": "Sin medidas halladas",
    "unidad": "",
-   "fecha_dato": "2026-12-02",
+   "fecha_dato": "2026-12-03",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2351,7 +2351,7 @@
    "nombre": "Emergencia hídrica o climática provincial: La Rioja",
    "valor": "Sin medidas halladas",
    "unidad": "",
-   "fecha_dato": "2026-12-02",
+   "fecha_dato": "2026-12-03",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2385,7 +2385,7 @@
    "nombre": "Emergencia hídrica o climática provincial: San Juan",
    "valor": "Sin medidas halladas",
    "unidad": "",
-   "fecha_dato": "2026-12-02",
+   "fecha_dato": "2026-12-03",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2419,7 +2419,7 @@
    "nombre": "Emergencia hídrica o climática provincial: San Luis",
    "valor": "Sin medidas halladas",
    "unidad": "",
-   "fecha_dato": "2026-12-02",
+   "fecha_dato": "2026-12-03",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2453,7 +2453,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Chubut",
    "valor": "Plan sin emergencia",
    "unidad": "",
-   "fecha_dato": "2026-12-02",
+   "fecha_dato": "2026-12-03",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2487,7 +2487,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Santa Cruz",
    "valor": "Sin medidas halladas",
    "unidad": "",
-   "fecha_dato": "2026-12-02",
+   "fecha_dato": "2026-12-03",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2521,7 +2521,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Tierra del Fuego",
    "valor": "Sin medidas halladas",
    "unidad": "",
-   "fecha_dato": "2026-12-02",
+   "fecha_dato": "2026-12-03",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2555,7 +2555,7 @@
    "nombre": "Riesgo climático: Generación hidroeléctrica",
    "valor": "Mixto",
    "unidad": "",
-   "fecha_dato": "2026-12-02",
+   "fecha_dato": "2026-12-03",
    "fuente_original": "Alerta Hídrica, con datos de las fuentes de la sección",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2581,7 +2581,7 @@
    "nombre": "Riesgo climático: Transporte fluvial",
    "valor": "Riesgo medio",
    "unidad": "",
-   "fecha_dato": "2026-12-02",
+   "fecha_dato": "2026-12-03",
    "fuente_original": "Alerta Hídrica, con datos de las fuentes de la sección",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2610,7 +2610,7 @@
    "nombre": "Riesgo climático: Construcción",
    "valor": "Riesgo medio",
    "unidad": "",
-   "fecha_dato": "2026-12-02",
+   "fecha_dato": "2026-12-03",
    "fuente_original": "Alerta Hídrica, con datos de las fuentes de la sección",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2634,7 +2634,7 @@
    "nombre": "Riesgo climático: Energía eléctrica",
    "valor": "Riesgo medio",
    "unidad": "",
-   "fecha_dato": "2026-12-02",
+   "fecha_dato": "2026-12-03",
    "fuente_original": "Alerta Hídrica, con datos de las fuentes de la sección",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2657,6 +2657,60 @@
   }
  ],
  "novedades": [
+  {
+   "id": "2026-12-03-alerta-smn-jujuy",
+   "fecha_dato": "2026-12-03",
+   "titulo": "Alerta amarilla del SMN en Jujuy",
+   "resumen": "Tormentas (siete departamentos)",
+   "tipo": "clima",
+   "eje": "Clima y riesgo productivo",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Jujuy",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-amarilla-por-tormentas-y-calor-extremo-para-este-jueves-3-de-noviembre-las-provincias-nid03122026/"
+  },
+  {
+   "id": "2026-12-03-alerta-smn-tierra-del-fuego",
+   "fecha_dato": "2026-12-03",
+   "titulo": "Alerta amarilla del SMN en Tierra del Fuego",
+   "resumen": "Tormentas y lluvias de 10 a 20 mm a la mañana en Río Grande y Ushuaia (zonas no costeras)",
+   "tipo": "clima",
+   "eje": "Clima y riesgo productivo",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Tierra del Fuego",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-amarilla-por-tormentas-y-calor-extremo-para-este-jueves-3-de-noviembre-las-provincias-nid03122026/"
+  },
+  {
+   "id": "2026-12-03-alerta-smn-chubut",
+   "fecha_dato": "2026-12-03",
+   "titulo": "Alerta amarilla del SMN en Chubut",
+   "resumen": "Calor extremo en el oeste de la provincia",
+   "tipo": "clima",
+   "eje": "Clima y riesgo productivo",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Chubut",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-amarilla-por-tormentas-y-calor-extremo-para-este-jueves-3-de-noviembre-las-provincias-nid03122026/"
+  },
   {
    "id": "rio-barranqueras-alerta",
    "fecha_dato": "2026-12-02",
@@ -2802,82 +2856,10 @@
    "url": "https://francomartinlopez.github.io/alertahidrica/#rios"
   },
   {
-   "id": "2026-12-02-alerta-smn-chaco",
+   "id": "2026-12-02-temporal-capital-oran-aguas-blancas-valle-de-lerm",
    "fecha_dato": "2026-12-02",
-   "titulo": "Alerta naranja del SMN en Chaco",
-   "resumen": "Tormentas fuertes: 20 a 60 mm, granizo ocasional y ráfagas de hasta 90 km/h (en parte de la provincia; amarilla en el resto)",
-   "tipo": "clima",
-   "eje": "Clima y riesgo productivo",
-   "alcance": {
-    "nivel": "provincia",
-    "provincia": "Chaco",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "subrubros": [],
-   "exposicion": [],
-   "url": "https://www.infobae.com/sociedad/2026/12/02/otro-dia-de-tormentas-y-vientos-fuertes-tucuman-mendoza-y-cordoba-registraron-rios-crecidos-caida-de-granizo-y-danos/"
-  },
-  {
-   "id": "2026-12-02-alerta-smn-formosa",
-   "fecha_dato": "2026-12-02",
-   "titulo": "Alerta naranja del SMN en Formosa",
-   "resumen": "Tormentas fuertes: 20 a 60 mm, granizo ocasional y ráfagas de hasta 90 km/h (en parte de la provincia; amarilla en el resto)",
-   "tipo": "clima",
-   "eje": "Clima y riesgo productivo",
-   "alcance": {
-    "nivel": "provincia",
-    "provincia": "Formosa",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "subrubros": [],
-   "exposicion": [],
-   "url": "https://www.infobae.com/sociedad/2026/12/02/otro-dia-de-tormentas-y-vientos-fuertes-tucuman-mendoza-y-cordoba-registraron-rios-crecidos-caida-de-granizo-y-danos/"
-  },
-  {
-   "id": "2026-12-02-alerta-smn-tucuman",
-   "fecha_dato": "2026-12-02",
-   "titulo": "Alerta naranja del SMN en Tucumán",
-   "resumen": "Tormentas fuertes: 20 a 60 mm, granizo ocasional y ráfagas de hasta 90 km/h (en parte de la provincia; amarilla en el resto)",
-   "tipo": "clima",
-   "eje": "Clima y riesgo productivo",
-   "alcance": {
-    "nivel": "provincia",
-    "provincia": "Tucumán",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "subrubros": [],
-   "exposicion": [],
-   "url": "https://www.infobae.com/sociedad/2026/12/02/otro-dia-de-tormentas-y-vientos-fuertes-tucuman-mendoza-y-cordoba-registraron-rios-crecidos-caida-de-granizo-y-danos/"
-  },
-  {
-   "id": "2026-12-02-alerta-smn-catamarca",
-   "fecha_dato": "2026-12-02",
-   "titulo": "Alerta naranja del SMN en Catamarca",
-   "resumen": "Tormentas fuertes: 20 a 60 mm, granizo ocasional y ráfagas de hasta 90 km/h (en parte de la provincia; amarilla en el resto)",
-   "tipo": "clima",
-   "eje": "Clima y riesgo productivo",
-   "alcance": {
-    "nivel": "provincia",
-    "provincia": "Catamarca",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "subrubros": [],
-   "exposicion": [],
-   "url": "https://www.infobae.com/sociedad/2026/12/02/otro-dia-de-tormentas-y-vientos-fuertes-tucuman-mendoza-y-cordoba-registraron-rios-crecidos-caida-de-granizo-y-danos/"
-  },
-  {
-   "id": "2026-12-02-alerta-smn-salta",
-   "fecha_dato": "2026-12-02",
-   "titulo": "Alerta naranja del SMN en Salta",
-   "resumen": "Tormentas fuertes: 20 a 60 mm, granizo ocasional y ráfagas de hasta 90 km/h (en parte de la provincia; amarilla en el resto)",
+   "titulo": "Temporal con viento y lluvia intensa en Capital, Orán, Aguas Blancas, Valle de Lerma y Anta (Salta)",
+   "resumen": "Tormentas fuertes a la mañana bajo alerta. Cortes de luz en la capital, Orán, Aguas Blancas, Río Blanco, El Quebrachal, Gaona, Joaquín V. González, Chicoana y El Carril; semáforos apagados. EDESA no dio cifra de usuarios.",
    "tipo": "clima",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2889,241 +2871,25 @@
    "rubros": [],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://www.infobae.com/sociedad/2026/12/02/otro-dia-de-tormentas-y-vientos-fuertes-tucuman-mendoza-y-cordoba-registraron-rios-crecidos-caida-de-granizo-y-danos/"
+   "url": "https://www.eltribuno.com/salta/2026-12-2-9-38-0-el-fuerte-temporal-provoco-cortes-de-luz-en-distintos-puntos-de-salta"
   },
   {
-   "id": "2026-12-02-alerta-smn-jujuy",
+   "id": "2026-12-02-temporal-san-fernando-del-valle-de-catamarca",
    "fecha_dato": "2026-12-02",
-   "titulo": "Alerta naranja del SMN en Jujuy",
-   "resumen": "Tormentas fuertes: 20 a 60 mm, granizo ocasional y ráfagas de hasta 90 km/h (en parte de la provincia; amarilla en el resto)",
+   "titulo": "Temporal con viento y lluvia intensa en San Fernando del Valle de Catamarca (Catamarca)",
+   "resumen": "Temporal con cortes de luz en distintos sectores de la provincia. Más de cinco horas sin luz en algunos barrios hasta que EC SAPEM restableció el servicio.",
    "tipo": "clima",
    "eje": "Clima y riesgo productivo",
    "alcance": {
-    "nivel": "provincia",
-    "provincia": "Jujuy",
-    "localidad": "",
+    "nivel": "localidad",
+    "provincia": "Catamarca",
+    "localidad": "San Fernando del Valle de Catamarca",
     "pais": "Argentina"
    },
    "rubros": [],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://www.infobae.com/sociedad/2026/12/02/otro-dia-de-tormentas-y-vientos-fuertes-tucuman-mendoza-y-cordoba-registraron-rios-crecidos-caida-de-granizo-y-danos/"
-  },
-  {
-   "id": "2026-12-02-alerta-smn-mendoza",
-   "fecha_dato": "2026-12-02",
-   "titulo": "Alerta amarilla del SMN en Mendoza",
-   "resumen": "Tormentas (norte)",
-   "tipo": "clima",
-   "eje": "Clima y riesgo productivo",
-   "alcance": {
-    "nivel": "provincia",
-    "provincia": "Mendoza",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "subrubros": [],
-   "exposicion": [],
-   "url": "https://www.infobae.com/sociedad/2026/12/02/otro-dia-de-tormentas-y-vientos-fuertes-tucuman-mendoza-y-cordoba-registraron-rios-crecidos-caida-de-granizo-y-danos/"
-  },
-  {
-   "id": "2026-12-02-alerta-smn-cordoba",
-   "fecha_dato": "2026-12-02",
-   "titulo": "Alerta amarilla del SMN en Córdoba",
-   "resumen": "Tormentas y viento",
-   "tipo": "clima",
-   "eje": "Clima y riesgo productivo",
-   "alcance": {
-    "nivel": "provincia",
-    "provincia": "Córdoba",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "subrubros": [],
-   "exposicion": [],
-   "url": "https://www.infobae.com/sociedad/2026/12/02/otro-dia-de-tormentas-y-vientos-fuertes-tucuman-mendoza-y-cordoba-registraron-rios-crecidos-caida-de-granizo-y-danos/"
-  },
-  {
-   "id": "2026-12-02-alerta-smn-san-luis",
-   "fecha_dato": "2026-12-02",
-   "titulo": "Alerta amarilla del SMN en San Luis",
-   "resumen": "Tormentas (norte), viento (centro) y calor extremo",
-   "tipo": "clima",
-   "eje": "Clima y riesgo productivo",
-   "alcance": {
-    "nivel": "provincia",
-    "provincia": "San Luis",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "subrubros": [],
-   "exposicion": [],
-   "url": "https://www.infobae.com/sociedad/2026/12/02/otro-dia-de-tormentas-y-vientos-fuertes-tucuman-mendoza-y-cordoba-registraron-rios-crecidos-caida-de-granizo-y-danos/"
-  },
-  {
-   "id": "2026-12-02-alerta-smn-san-juan",
-   "fecha_dato": "2026-12-02",
-   "titulo": "Alerta amarilla del SMN en San Juan",
-   "resumen": "Tormentas (este)",
-   "tipo": "clima",
-   "eje": "Clima y riesgo productivo",
-   "alcance": {
-    "nivel": "provincia",
-    "provincia": "San Juan",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "subrubros": [],
-   "exposicion": [],
-   "url": "https://www.infobae.com/sociedad/2026/12/02/otro-dia-de-tormentas-y-vientos-fuertes-tucuman-mendoza-y-cordoba-registraron-rios-crecidos-caida-de-granizo-y-danos/"
-  },
-  {
-   "id": "2026-12-02-alerta-smn-la-rioja",
-   "fecha_dato": "2026-12-02",
-   "titulo": "Alerta amarilla del SMN en La Rioja",
-   "resumen": "Tormentas (menos el oeste)",
-   "tipo": "clima",
-   "eje": "Clima y riesgo productivo",
-   "alcance": {
-    "nivel": "provincia",
-    "provincia": "La Rioja",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "subrubros": [],
-   "exposicion": [],
-   "url": "https://www.infobae.com/sociedad/2026/12/02/otro-dia-de-tormentas-y-vientos-fuertes-tucuman-mendoza-y-cordoba-registraron-rios-crecidos-caida-de-granizo-y-danos/"
-  },
-  {
-   "id": "2026-12-02-alerta-smn-santiago-del-estero",
-   "fecha_dato": "2026-12-02",
-   "titulo": "Alerta amarilla del SMN en Santiago del Estero",
-   "resumen": "Tormentas (norte y oeste)",
-   "tipo": "clima",
-   "eje": "Clima y riesgo productivo",
-   "alcance": {
-    "nivel": "provincia",
-    "provincia": "Santiago del Estero",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "subrubros": [],
-   "exposicion": [],
-   "url": "https://www.infobae.com/sociedad/2026/12/02/otro-dia-de-tormentas-y-vientos-fuertes-tucuman-mendoza-y-cordoba-registraron-rios-crecidos-caida-de-granizo-y-danos/"
-  },
-  {
-   "id": "2026-12-02-alerta-smn-corrientes",
-   "fecha_dato": "2026-12-02",
-   "titulo": "Alerta amarilla del SMN en Corrientes",
-   "resumen": "Tormentas (norte)",
-   "tipo": "clima",
-   "eje": "Clima y riesgo productivo",
-   "alcance": {
-    "nivel": "provincia",
-    "provincia": "Corrientes",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "subrubros": [],
-   "exposicion": [],
-   "url": "https://www.infobae.com/sociedad/2026/12/02/otro-dia-de-tormentas-y-vientos-fuertes-tucuman-mendoza-y-cordoba-registraron-rios-crecidos-caida-de-granizo-y-danos/"
-  },
-  {
-   "id": "2026-12-02-alerta-smn-misiones",
-   "fecha_dato": "2026-12-02",
-   "titulo": "Alerta amarilla del SMN en Misiones",
-   "resumen": "Tormentas",
-   "tipo": "clima",
-   "eje": "Clima y riesgo productivo",
-   "alcance": {
-    "nivel": "provincia",
-    "provincia": "Misiones",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "subrubros": [],
-   "exposicion": [],
-   "url": "https://www.infobae.com/sociedad/2026/12/02/otro-dia-de-tormentas-y-vientos-fuertes-tucuman-mendoza-y-cordoba-registraron-rios-crecidos-caida-de-granizo-y-danos/"
-  },
-  {
-   "id": "2026-12-02-alerta-smn-buenos-aires",
-   "fecha_dato": "2026-12-02",
-   "titulo": "Alerta amarilla del SMN en Buenos Aires",
-   "resumen": "Viento y tormentas; calor extremo en el noroeste",
-   "tipo": "clima",
-   "eje": "Clima y riesgo productivo",
-   "alcance": {
-    "nivel": "provincia",
-    "provincia": "Buenos Aires",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "subrubros": [],
-   "exposicion": [],
-   "url": "https://www.infobae.com/sociedad/2026/12/02/otro-dia-de-tormentas-y-vientos-fuertes-tucuman-mendoza-y-cordoba-registraron-rios-crecidos-caida-de-granizo-y-danos/"
-  },
-  {
-   "id": "2026-12-02-alerta-smn-la-pampa",
-   "fecha_dato": "2026-12-02",
-   "titulo": "Alerta amarilla del SMN en La Pampa",
-   "resumen": "Viento (este), tormentas y calor extremo en parte de la provincia",
-   "tipo": "clima",
-   "eje": "Clima y riesgo productivo",
-   "alcance": {
-    "nivel": "provincia",
-    "provincia": "La Pampa",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "subrubros": [],
-   "exposicion": [],
-   "url": "https://www.infobae.com/sociedad/2026/12/02/otro-dia-de-tormentas-y-vientos-fuertes-tucuman-mendoza-y-cordoba-registraron-rios-crecidos-caida-de-granizo-y-danos/"
-  },
-  {
-   "id": "2026-12-02-alerta-smn-entre-rios",
-   "fecha_dato": "2026-12-02",
-   "titulo": "Alerta amarilla del SMN en Entre Ríos",
-   "resumen": "Viento (menos el norte) y tormentas",
-   "tipo": "clima",
-   "eje": "Clima y riesgo productivo",
-   "alcance": {
-    "nivel": "provincia",
-    "provincia": "Entre Ríos",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "subrubros": [],
-   "exposicion": [],
-   "url": "https://www.infobae.com/sociedad/2026/12/02/otro-dia-de-tormentas-y-vientos-fuertes-tucuman-mendoza-y-cordoba-registraron-rios-crecidos-caida-de-granizo-y-danos/"
-  },
-  {
-   "id": "2026-12-02-alerta-smn-santa-fe",
-   "fecha_dato": "2026-12-02",
-   "titulo": "Alerta amarilla del SMN en Santa Fe",
-   "resumen": "Viento (sur) y tormentas",
-   "tipo": "clima",
-   "eje": "Clima y riesgo productivo",
-   "alcance": {
-    "nivel": "provincia",
-    "provincia": "Santa Fe",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "subrubros": [],
-   "exposicion": [],
-   "url": "https://www.infobae.com/sociedad/2026/12/02/otro-dia-de-tormentas-y-vientos-fuertes-tucuman-mendoza-y-cordoba-registraron-rios-crecidos-caida-de-granizo-y-danos/"
+   "url": "https://inforama.com.ar/servicios/2026/12/02/despues-de-mas-de-cinco-horas-sin-luz-ec-sapem-restablecio-el-servicio-en-algunos-sectores-y-trabaja-en-las-zonas-afectadas/"
   },
   {
    "id": "2026-12-01-temporal-jovita-melo-canals-coronel-moldes-y-rio-",
@@ -3214,6 +2980,24 @@
    "subrubros": [],
    "exposicion": [],
    "url": "https://www.infobae.com/sociedad/2026/12/01/granizo-postes-caidos-y-rutas-cortadas-las-tormentas-golpearon-al-centro-y-norte-del-pais-durante-la-madrugada/"
+  },
+  {
+   "id": "2026-12-01-temporal-general-villegas",
+   "fecha_dato": "2026-12-01",
+   "titulo": "Temporal con viento en General Villegas (Buenos Aires)",
+   "resumen": "Temporal de viento en la noche del martes. Techos volados (entre ellos parte del de la Escuela Agropecuaria), un árbol sobre la Escuela N.º 2, postes caídos y cortes de luz; cuatro escuelas sin clases el miércoles.",
+   "tipo": "clima",
+   "eje": "Clima y riesgo productivo",
+   "alcance": {
+    "nivel": "localidad",
+    "provincia": "Buenos Aires",
+    "localidad": "General Villegas",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.latrochadigital.com.ar/2026/12/02/fuerte-temporal-provoco-danos-y-complicaciones-en-general-villegas/"
   },
   {
    "id": "2026-11-30-temporal-guasayan-y-choya",

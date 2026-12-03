@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-02",
- "desde": "2026-09-03",
+ "actualizado": "2026-12-03",
+ "desde": "2026-09-04",
  "nota": "Fenómenos meteorológicos y climáticos anómalos con al menos un muerto, 1.000 afectados o evacuados, una emergencia declarada, una alerta naranja o roja de GDACS, un récord confirmado o una intensidad física muy inusual o extrema respecto de lo normal del lugar. No se asume relación con El Niño. Áreas y trayectorias aproximadas.",
  "comparacion": {
   "ventana": "1 de septiembre a 30 de noviembre",
@@ -142,7 +142,7 @@
     "90": "capas/anom_temp_90.png"
    }
   },
-  "hasta": "2026-11-30",
+  "hasta": "2026-12-01",
   "nota": "Datos: NOAA CPC (análisis diario con estaciones, grilla de 0,5°, solo sobre tierra). Normal: 1991-2020. En zonas con pocas estaciones, como gran parte de África, el dato es menos confiable."
  },
  "revisados": {
@@ -2868,119 +2868,6 @@
    }
   },
   {
-   "id": "atl-002",
-   "tipo": "ciclon",
-   "titulo": "Tormenta Edouard: más de 500 mm en el sudeste de Texas",
-   "lugar": "Port Arthur, Beaumont y condados de Hardin, Tyler y Polk",
-   "pais": "EE.UU.",
-   "inicio": "2026-08-31",
-   "fin": "2026-09-03",
-   "origen": "ambos",
-   "gdacs": [
-    {
-     "t": "TC",
-     "id": 1001316,
-     "a": "verde"
-    }
-   ],
-   "geom": {
-    "t": "trayectoria",
-    "pts": [
-     [
-      -91.8,
-      28.6
-     ],
-     [
-      -92.8,
-      29
-     ],
-     [
-      -93.3,
-      29.4
-     ],
-     [
-      -94,
-      29.95
-     ],
-     [
-      -94.6,
-      30.5
-     ],
-     [
-      -95,
-      30.8
-     ],
-     [
-      -95,
-      31.3
-     ],
-     [
-      -95.2,
-      31.6
-     ],
-     [
-      -95.7,
-      32.2
-     ],
-     [
-      -96.5,
-      32.5
-     ]
-    ],
-    "src": "eonet"
-   },
-   "impacto": [
-    -94.0,
-    30.0
-   ],
-   "texto": "Tocó tierra cerca de Port Arthur el 1 de septiembre con vientos de 97 km/h y avanzó lento hacia el norte. Entre Kountze y Warren cayeron más de 500 mm. Hardin y Polk declararon desastre por las inundaciones.",
-   "efectos": {
-    "corto": [
-     {
-      "cat": "servicios",
-      "t": "Unos 77.000 usuarios sin luz en Texas; decenas de distritos escolares suspendieron clases."
-     },
-     {
-      "cat": "transporte",
-      "t": "Tramos de la ruta 69 cortados en Kountze."
-     }
-    ],
-    "mediano": [],
-    "largo": []
-   },
-   "criterio": "emergencia",
-   "fuentes": [
-    {
-     "t": "FOX 5 Atlanta, 2 sep",
-     "u": "https://fox5atlanta.com/weather/tropical-storm-edouard-texas-disaster-flooding"
-    },
-    {
-     "t": "GDACS, alerta verde",
-     "u": "https://www.gdacs.org/report.aspx?eventid=1001316&eventtype=TC"
-    },
-    {
-     "t": "NASA EONET, trayectoria",
-     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_23739"
-    }
-   ],
-   "muertes": null,
-   "afectados": null,
-   "evacuados": null,
-   "danos": {
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null,
-    "texto": ""
-   },
-   "intensidad": {
-    "nivel": 2,
-    "medida": "más de 500 mm entre Kountze y Warren; vientos máximos de 83 km/h",
-    "ref": "lluvia de varias veces lo normal de un mes en el sudeste de Texas",
-    "fuente": 0
-   }
-  },
-  {
    "id": "asi-016",
    "tipo": "inundacion",
    "titulo": "Crecidas en el norte de Odisha: 1,3 millones de afectados",
@@ -4345,81 +4232,6 @@
    }
   },
   {
-   "id": "asi-e-n04",
-   "tipo": "lluvia",
-   "titulo": "Alerta máxima de lluvia en Himi y el oeste de Noto",
-   "lugar": "Himi y Takaoka (Toyama); Hakui y Shika (Ishikawa)",
-   "pais": "Japón",
-   "inicio": "2026-08-27",
-   "fin": "2026-09-03",
-   "geom": {
-    "t": "area",
-    "c": [
-     136.9,
-     36.86
-    ],
-    "r": 35
-   },
-   "impacto": null,
-   "muertes": null,
-   "afectados": null,
-   "evacuados": null,
-   "texto": "El 27 de agosto la Agencia Meteorológica de Japón emitió la alerta especial de lluvia de nivel 5, la máxima, para Himi y cuatro municipios de Ishikawa, entre ellos Hakui. Hubo órdenes de evacuación en ocho municipios de Toyama, entre ellas una para toda la ciudad de Himi y otra para 21.876 personas en Takaoka, y se registraron 25 aludes. El 3 de septiembre Himi volvió a ordenar la evacuación de toda la ciudad (40.480 personas).",
-   "danos": {
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null,
-    "texto": "En Toyama, 623 viviendas dañadas al 1 de septiembre (1 destruida, 185 con agua sobre el piso y 431 bajo el piso); NHK informó después más de 800 viviendas dañadas solo en Himi. En Hakui hubo viviendas inundadas y 18 pedidos de rescate."
-   },
-   "efectos": {
-    "corto": [
-     {
-      "cat": "vivienda",
-      "t": "Himi trasladó a los evacuados de larga duración a hoteles (evacuación secundaria)."
-     }
-    ],
-    "mediano": [
-     {
-      "cat": "vivienda",
-      "t": "Un mes después, unas 50 personas de Himi seguían alojadas en hoteles por los daños en sus casas (NHK, 27 de septiembre)."
-     }
-    ],
-    "largo": []
-   },
-   "criterio": "intensidad",
-   "fuentes": [
-    {
-     "t": "Prefectura de Toyama, informe al 1-sep-2026",
-     "u": "https://www.pref.toyama.jp/documents/56945/toyama-saigaitaisakuhonbuinkaigisiryo6.pdf"
-    },
-    {
-     "t": "Agencia de Bomberos y Desastres de Japón (FDMA), 27-ago-2026",
-     "u": "https://www.fdma.go.jp/disaster/info/items/20260827ooame6.pdf"
-    },
-    {
-     "t": "NHK, 27-ago-2026",
-     "u": "https://news.web.nhk/newsweb/na/nd-20260827de46605"
-    },
-    {
-     "t": "NHK, 3-sep-2026",
-     "u": "https://news.web.nhk/newsweb/na/nd-20260903de47902"
-    },
-    {
-     "t": "NHK, 27-sep-2026",
-     "u": "https://news.web.nhk/newsweb/na/nd-20260926de52608"
-    }
-   ],
-   "origen": "noticias",
-   "gdacs": [],
-   "intensidad": {
-    "nivel": 2,
-    "medida": "alerta especial de lluvia de nivel 5 en Himi y Hakui",
-    "ref": "nivel máximo de la escala de alertas de la Agencia Meteorológica de Japón; NHK la describe como lluvia de nivel récord",
-    "fuente": 0
-   }
-  },
-  {
    "id": "asi-s-n01",
    "tipo": "inundacion",
    "titulo": "Crecida récord del Ganges en Bihar: 4,9 millones de afectados",
@@ -5462,69 +5274,6 @@
     "medida": "83 mm, y cerca de 100 mm en zonas altas, en menos de 40 minutos",
     "ref": "Copeco; no se publicó comparación con lo normal",
     "fuente": 1
-   }
-  },
-  {
-   "id": "cam-n08",
-   "tipo": "inundacion",
-   "titulo": "Inundaciones en Gonaïves",
-   "lugar": "Gonaïves (Artibonito): Praville, K-Soleil y otros barrios",
-   "pais": "Haití",
-   "inicio": "2026-09-01",
-   "fin": "2026-09-03",
-   "geom": {
-    "t": "punto",
-    "c": [
-     -72.69,
-     19.45
-    ]
-   },
-   "impacto": null,
-   "muertes": null,
-   "afectados": null,
-   "evacuados": null,
-   "texto": "Lluvias intensas inundaron varios barrios de Gonaïves, entre ellos Praville y K-Soleil; el agua y el barro entraron en patios y casas y también en la cárcel de la ciudad.",
-   "danos": {
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null,
-    "texto": "Agua y barro dentro de viviendas en varios barrios; cárcel de Gonaïves inundada."
-   },
-   "efectos": {
-    "corto": [
-     {
-      "cat": "vivienda",
-      "t": "Familias de Praville, K-Soleil y otros barrios sacaban agua y barro de sus casas el 2 de septiembre."
-     }
-    ],
-    "mediano": [],
-    "largo": []
-   },
-   "criterio": "afectados",
-   "fuentes": [
-    {
-     "t": "Le Nouvelliste, 2026-09-03",
-     "u": "https://lenouvelliste.com/en/article/271599/gonaives-flooding-water-recedes-but-concerns-persist-in-affected-neighborhoods"
-    },
-    {
-     "t": "GDACS, alerta verde",
-     "u": "https://www.gdacs.org/report.aspx?eventid=1104142&eventtype=FL"
-    }
-   ],
-   "origen": "ambos",
-   "gdacs": [
-    {
-     "t": "FL",
-     "id": 1104142,
-     "a": "verde"
-    }
-   ],
-   "intensidad": {
-    "nivel": null,
-    "medida": "",
-    "ref": "",
-    "fuente": null
    }
   },
   {

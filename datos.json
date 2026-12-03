@@ -1,22 +1,22 @@
 {
  "meta": {
   "titulo": "Súper Niño 2026-27 en Argentina",
-  "actualizado": "2026-12-02",
-  "actualizado_texto": "2 de diciembre de 2026",
+  "actualizado": "2026-12-03",
+  "actualizado_texto": "3 de diciembre de 2026",
   "proxima": "Se actualiza todos los días por la mañana.",
   "autor": "Franco Martín López",
-  "version": 52,
+  "version": 53,
   "cambios": [
-   "El Paraná vuelve a pasar la alerta en Barranqueras (6,16 m) y Corrientes sube a 6,27 m; el INA (1 dic) prevé alerta en Corrientes, acercamiento a la evacuación en Barranqueras y alerta en Puerto Pilcomayo desde el jueves 3. Proyecciones del INA cualitativas: se cargan solo los umbrales con fecha.",
-   "Río Uruguay: Paso de los Libres 7,68 m (sobre la alerta), Concordia 8,14 m; Santo Tomé baja a 8,65 m. Alturas del 2 dic de Copernicus (Prefectura) y del 1 dic del INA; Pilcomayo y Formosa al 1 dic.",
-   "SMN miércoles 2: naranja por tormentas en el NOA, Chaco y Formosa. Temporal del martes: ráfagas de 129 km/h en el sur de Córdoba, granizo en Mendoza y Tucumán, 13 localidades pampeanas sin luz.",
-   "Reabre el paso Puerto Rico–Puerto Triunfo; proyecto de emergencia hídrica en Entre Ríos; BEN N° 836 (13 casos de dengue importados). El Niño en el mundo: Ecuador 35 muertos y 135.865 afectados; Piura y Tumbes en peligro rojo."
+   "Pronóstico semanal del INA (1 dic, vía Agrofy) cargado como proyección: La Paz pasaría la evacuación (6,31 m el 15 dic) y Goya quedaría al borde (5,77 m); Rosario estable en 4,94-4,96 m. Sin alturas del 3 dic: se mantienen las del 2.",
+   "Río Paraguay: Pilcomayo 4,68 m y Formosa 5,42 m (2 dic, +21 cm); primeras familias evacuadas en Clorinda; Asunción pasa la alerta. Iguazú baja a 21,60 m.",
+   "SMN jueves 3: amarillas en Jujuy y Tierra del Fuego (tormentas) y Chubut (calor). Sudestada en el AMBA (no atribuida a El Niño). Tormentas del miércoles con cortes de luz en Salta y Catamarca; denuncias por granizo en Mendoza.",
+   "OMM (3 dic): Niño más intenso desde 1950, +3,6 °C en DEF. Ecuador 36 muertos. CEPA: ATN 2026 suman $199.500 M. Sin días nuevos de OISST (último 28 nov)."
   ]
  },
  "alerta": {
   "nivel": "rojo",
-  "titular": "El Paraná vuelve a pasar la alerta en Barranqueras y el INA prevé que Corrientes y el río Paraguay en Pilcomayo la superen en los próximos días",
-  "bajada": "Este miércoles 2 de diciembre **el Paraná volvió a pasar la alerta en Barranqueras: 6,16 m**, a 34 cm de la evacuación, y **Corrientes subió a 6,27 m**, a 23 cm de la alerta; Itatí marca 6,58 m. **El INA prevé que Corrientes pase la alerta y que Barranqueras se acerque o supere la evacuación (6,50 m) dentro de una semana**, con Yacyretá largando 26.000 m³/s. En el río Paraguay, **Puerto Pilcomayo subió a 4,47 m** y el INA da probabilidad significativa de pasar la alerta desde el jueves 3; **Formosa empezó a cerrar las compuertas de su defensa**. Aguas abajo, **Paraná (5,30 m) y Victoria (5,50 m) siguen sobre la evacuación**, Goya (5,45 m), Reconquista (5,11 m), La Paz (5,90 m) y Santa Fe (5,50 m) están en alerta y **Rosario sigue en 4,94 m**, con posibles subas desde el viernes por las mareas. En el río Uruguay, **Paso de los Libres sigue sobre la alerta (7,68 m)** y Concordia crece a 8,14 m. Hay unos **3.700 desplazados** (Chaco 1.695, Corrientes 1.381, Santa Fe unos 442 con **315 alojados en la capital**, Entre Ríos unos 158 y Misiones 20) y **cuatro muertes**. Hoy rige **alerta naranja por tormentas en Tucumán, Catamarca, Salta, Jujuy, Formosa y Chaco**, y amarilla por tormentas o viento en otras doce provincias. El martes hubo **ráfagas de hasta 129 km/h en el sur de Córdoba**, granizo en Mendoza y Tucumán y trece localidades pampeanas sin luz. **No hay emergencia nacional declarada.**"
+  "titular": "El INA prevé que el Paraná llegue a la evacuación en La Paz y quede al borde en Goya a mediados de diciembre, mientras el río Paraguay sube 21 cm por día en Formosa",
+  "bajada": "Este jueves 3 de diciembre **el pronóstico semanal del INA prevé que el Paraná pase la evacuación en La Paz** (6,31 m el 15 de diciembre, con 6,15 m de umbral; hoy 5,90 m) **y quede al borde en Goya** (5,77 m frente a 5,70; hoy 5,45 m). En el norte, **Barranqueras sigue sobre la alerta (6,16 m)** y Corrientes en 6,27 m, con un rango del INA que llega a 6,60 m. **El río Paraguay sube 21 cm por día: 4,68 m en Puerto Pilcomayo y 5,42 m en Formosa**, donde salieron **las primeras familias evacuadas** (Km 11, Clorinda); en Asunción ya pasó la alerta. Aguas abajo, **Paraná (5,30 m) y Victoria (5,50 m) siguen sobre la evacuación**, Reconquista (5,11 m) y Santa Fe (5,50 m) están en alerta y **Rosario sigue en 4,94 m**. En el río Uruguay, **Paso de los Libres sigue sobre la alerta (7,68 m)**. Hay unos **3.700 desplazados** (Chaco 1.695, Corrientes 1.381, Santa Fe unos 442, Entre Ríos unos 158 y Misiones 20) y **cuatro muertes**. En la madrugada, **una sudestada inundó calles costeras de Tigre, Quilmes, Avellaneda y Punta Lara**, con picos previstos de 3,40 a 3,50 m, los más altos del año (no se atribuye a El Niño). Hoy el SMN tiene **alertas amarillas por tormentas en Jujuy y Tierra del Fuego y por calor extremo en el oeste de Chubut**; el miércoles las tormentas cortaron la luz en Salta y Catamarca. **No hay emergencia nacional declarada.**"
  },
  "kpis": [
   {
@@ -33,9 +33,9 @@
    "label": "Evacuados y autoevacuados",
    "valor": "~3.700",
    "unidad": "personas",
-   "detalle": "**1.695 en Chaco** (parte del martes 1: 1.318 evacuados y 377 autoevacuados, sin cambios desde el sábado), **1.381 en Corrientes** (parte provincial del 23: 318 evacuados y 1.063 autoevacuados; sin parte nuevo), unas 442 en Santa Fe (**315 alojados en la capital**, sin ingresos nuevos), unas 158 en Entre Ríos (en Paraná, 11 evacuados, 50 familias autoevacuadas y 74 personas aisladas; en Victoria, 32 autoevacuados) y **20 en Misiones**. La AFE habla de unos 5.000 evacuados en total. Reconstrucción propia: no hay balance oficial. [Ver evacuados](#evacuados)",
+   "detalle": "**1.695 en Chaco** (parte del miércoles 2: 1.318 evacuados y 377 autoevacuados, sin cambios desde el sábado), **1.381 en Corrientes** (parte provincial del 23: 318 evacuados y 1.063 autoevacuados; sin parte nuevo), unas 442 en Santa Fe (**315 alojados en la capital**, sin ingresos nuevos), unas 158 en Entre Ríos (en Paraná, 11 evacuados, 50 familias autoevacuadas y 74 personas aisladas; en Victoria, 32 autoevacuados) y **20 en Misiones**. **En Formosa salieron las primeras familias (unas cinco, en el Km 11 de Puerto Pilcomayo)**, sin cifra de personas. La AFE habla de unos 5.000 evacuados en total. Reconstrucción propia: no hay balance oficial. [Ver evacuados](#evacuados)",
    "tono": "critico",
-   "fuente": "[La Voz del Chaco, 1 dic](https://www.diariolavozdelchaco.com/2026/12/01/el-parana-supero-los-6-metros-hay-1-695-personas-fuera-de-sus-hogares-y-rige-alerta-por-tormentas/) · [UNO Santa Fe, 1 dic](https://www.unosantafe.com.ar/santa-fe/el-rio-parana-continua-nivel-alerta-santa-fe-pero-registra-una-baja-sostenida-hace-una-semana-y-este-martes-se-ubico-los-555-metros-n10295117.html) · [Examedia (Defensa Civil de Entre Ríos), 1 dic](https://www.examedia.com.ar/portada/post/88339044) · [UNO Santa Fe, 29 nov](https://www.unosantafe.com.ar/santa-fe/el-parana-559-metros-santa-fe-y-hay-315-personas-alojadas-centros-evacuados-n10294874.html) · [Análisis (Defensa Civil de Entre Ríos), 29 nov](https://www.analisisdigital.com.ar/provinciales/2026/11/29/crecida-del-rio-parana-continua-el-monitoreo-y-se-registran-evacuados-y-familias-aisladas) · [Data Chaco, 28 nov](https://www.datachaco.com/655183-crecida-de-los-rios-hay-1695-evacuados-y-592-hogares-afectados-en-chaco) · [Infobae, 29 nov](https://www.infobae.com/sociedad/2026/11/29/sumaran-un-nuevo-centro-de-evacuacion-en-santa-fe-luego-de-que-alertaran-por-una-nueva-crecida-en-el-rio-parana/) · [Elonce, 28 nov](https://www.elonce.com/sociedad/el-rio-parana-bajo-25-centimetros-las-proyecciones-para-diciembre.htm) · [APF (Defensa Civil), 26 nov](https://www.apfdigital.com.ar/noticias/2026/11/26/480723-unas-cien-familias-continuan-evacuadas-y-autoevacuadas-en-la-costa-del-parana-por-la-crecida-del-rio) · [Mirador Provincial, 26 nov](https://www.miradorprovincial.com/2026/11/26/crecida-en-santa-fe-ya-son-315-las-personas-asistidas-en-los-centros-integrales-municipales/) · [Época, 24 nov](https://www.diarioepoca.com/1395909-corrientes-siguen-1300-desplazados-y-esperan-un-repunte-del-rio-parana) · [Noticias del Paraná, 25 nov](http://www.noticiasdelparana.com.ar/NuevaEdicion/2026/11/25/chaco-2-024-personas-continuan-evacuadas-por-la-emergencia-hidrica/) · [Aire de Santa Fe, 25 nov](https://www.airedesantafe.com.ar/santa-fe/crecida-del-rio-parana-ascendio-315-el-numero-personas-alojadas-los-centros-asistencia-santa-fe-n678099) · [Primera Edición, 25 nov](https://www.primeraedicion.com.ar/nota/101163491/inundaciones-misiones-evacuados-regresaron-hogares/) · [República de Corrientes (AFE), 24 nov](https://republicadecorrientes.com/76830-el-nino-organismo-federal-espera-la-etapa-mas-fuerte-de-impacto-en-diciembre) · [UNO Santa Fe, 24 nov](https://www.unosantafe.com.ar/santa-fe/crecida-del-parana-el-rio-descendio-los-577-metros-y-ya-hay-309-personas-alojadas-centros-asistencia-n10294017.html) · [Misiones Online, 24 nov](https://misionesonline.net/2026/11/24/temporal-misiones-evacuados/) · [Infobae, 25 nov](https://www.infobae.com/sociedad/2026/11/25/por-la-crecida-del-rio-parana-rosario-se-acerca-a-los-niveles-de-alerta-y-entre-rios-registra-mas-de-80-familias-evacuadas/) · [UNO Santa Fe, 22 nov](https://www.unosantafe.com.ar/santa-fe/el-rio-parana-3-centimetros-24-horas-santa-fe-son-298-los-evacuados-y-acondicionan-el-tercer-centro-asistencial-n10293649.html) · [Noticias del Paraná, 22 nov](http://www.noticiasdelparana.com.ar/NuevaEdicion/2026/11/22/corrientes-la-provincia-ya-no-tiene-mas-evacuados-de-la-escuela-a-sus-casas/) · [Elonce, 22 nov](https://www.elonce.com/sociedad/rio-parana-bajo-a-5-64-metros-y-sigue-en-evacuacion.htm) · [Rosario la Ciudad, 21 nov](https://rosariolaciudad.com.ar/crecida-del-rio-parana-en-santa-fe-localidades-en-alerta-y-evacuados/) · [Data Chaco, 21 nov](https://www.datachaco.com/654878-nuevo-parte-oficial-chaco-registra-2026-personas-evacuadas-y-mantiene-tres-localidades-bajo-alerta-roja) · [El Diario (Defensa Civil de Entre Ríos), 21 nov](https://eldiario.com.ar/2026/11/21/tormentas-en-entre-rios-defensa-civil-renovo-alerta-amarilla-en-13-departamentos) · [RTS Medios (Municipalidad de Santa Fe), 20 nov](https://rtsmedios.com.ar/la-crecida-del-rio-parana-298-personas-reciben-asistencia-en-centros-de-evacuados-de-la-ciudad-de-santa-fe/) · [UNO Santa Fe, 19 nov](https://www.unosantafe.com.ar/santa-fe/crecida-del-parana-el-rio-llego-los-587-metros-y-hay-292-personas-alojadas-los-centros-asistencia-municipal-n10293200.html) · [Data Chaco, 19 nov](https://www.datachaco.com/654788-crecida-de-los-rios-chaco-mantiene-2026-evacuados-y-tres-localidades-siguen-bajo-alerta-roja) · [Elonce, 19 nov](https://www.elonce.com/sociedad/victoria-quedo-a-cinco-centimetros-del-nivel-de-evacuacion-y-reporto-22-autoevacuados.htm) · [Mirador Provincial, 18 nov](https://www.miradorprovincial.com/2026/11/18/crecida-del-parana-hay-278-evacuados-alojados-en-centros-de-asistencia-de-la-ciudad-de-santa-fe/) · [Examedia (Data Chaco), 18 nov](https://examedia.com.ar/portada/post/88253680) · [Mirador Provincial, 16 nov](https://www.miradorprovincial.com/2026/11/16/crecida-del-parana-hay-260-evacuados-en-la-ciudad-de-santa-fe-y-el-municipio-refuerza-la-asistencia-en-los-barrios-costeros/) · [Infobae, 16 nov](https://www.infobae.com/sociedad/2026/11/16/alarma-por-la-crecida-del-rio-parana-hay-cientos-de-evacuados-y-crece-la-preocupacion-por-nuevas-tormentas/) · [El Litoral vía Examedia, 15 nov](https://examedia.com.ar/portada/post/88244302) · [EntreMedios, 15 nov](https://entremediosweb.com/creciente-defensa-civil-informa-12-evacuados-y-50-familias-autoevacuadas-en-entre-rios/) · [El Litoral, 14 nov](https://www.ellitoral.com/area-metropolitana/crecida-rioparana-evacuados-santafe-altoverde-municipalidad-reporte_0_bpP2RAF8Hx.html) · [Diario Norte, 14 nov](https://diarionorte.com/336617-el-parana-bajo-otros-cinco-centimetros-pero-aun-hay-2236-desplazados) · [Telefe Santa Fe, 13 nov](https://santafe.mitelefe.com/noticias/crecida-del-rio-parana-hay-mas-de-200-personas-evacuadas-en-santa-fe-pid2572134) · [Noticias de la Calle, 13 nov](https://www.noticiasdelacalle.com.ar/noticias/2026/11/13/207371-chaco-mantiene-mas-de-2200-evacuados-por-la-crecida-de-los-rios-y-tres-localidades-siguen-en-alerta-roja) · [Infobae, 13 nov](https://www.infobae.com/sociedad/2026/11/13/el-nino-diez-ciudades-del-litoral-continuan-con-el-agua-en-niveles-de-evacuacion-y-son-mas-de-4500-las-personas-afectadas/) · [Examedia (Data Chaco), 13 nov](https://examedia.com.ar/portada/post/88225679) · [El Litoral, 12 nov](https://www.ellitoral.com/area-metropolitana/santafe-rioparana-metros-crecida-rio-personas-evacuadas-emergencia-hidrica_0_s70Q9aEBWY.html) · [APF (Defensa Civil), 12 nov](https://www.apfdigital.com.ar/noticias/2026/11/12/478844-defensa-civil-preciso-que-registran-63-familias-evacuadas-en-la-provincia-por-la-creciente-del-parana) · [El Monterizo, 12 nov](https://elmonterizo.com/crecida-del-parana-4547-evacuados-y-un-viaje-oficial-que-nadie-esperaba-en-corrientes) · [Telefe Santa Fe, 11 nov](https://santafe.mitelefe.com/noticias/crecida-del-parana-ya-son-101-los-evacuados-en-el-centro-de-alto-verde-pid2571949) · [Elonce, 10 nov](https://elonce.com/sociedad/la-creciente-del-parana-mantiene-a-34-familias-fuera-de-sus-hogares-en-entre-rios.htm) · [Examedia (Data Chaco), 10 nov](https://examedia.com.ar/portada/post/88211893) · [Elonce, 10 nov](https://www.elonce.com/sociedad/el-rio-parana-llego-a-5-21-metros-y-ampliaron-la-asistencia.htm) · [La Voz del Chaco, 9 nov](https://www.diariolavozdelchaco.com/2026/11/09/emergencia-hidrica-aumentaron-a-2-242-los-evacuados-y-autoevacuados-en-chaco-pese-al-descenso-de-los-rios/) · [Diario Época vía Examedia](https://examedia.com.ar/portada/post/88205127) · [Infobae, 9 nov](https://www.infobae.com/sociedad/2026/11/09/el-nino-la-crecida-del-parana-provoco-evacuaciones-en-dos-capitales-del-litoral/) · [Sin Mordaza](https://sinmordaza.com/noticia/523550-el-parana-supera-el-nivel-de-evacuacion-en-el-norte-de-santa-fe-hay-88-personas-evacuadas.html) · [Mirador Provincial, 6 nov](https://www.miradorprovincial.com/2026/11/06/crecida-del-rio-en-santa-fe-ya-son-10-las-familias-alojadas-en-los-modulos-de-alto-verde/)"
+   "fuente": "[La Voz del Chaco, 2 dic](https://www.diariolavozdelchaco.com/2026/12/02/crecida-del-parana-emergencia-hidrica-en-chaco-altura-del-rio-evacuados/) · [Clorinda al Día, 2 dic](https://clorindaaldia.com/2026/12/02/primeros-evacuados-como-consecuencia-de-la-crecida-de-los-rios/) · [La Voz del Chaco, 1 dic](https://www.diariolavozdelchaco.com/2026/12/01/el-parana-supero-los-6-metros-hay-1-695-personas-fuera-de-sus-hogares-y-rige-alerta-por-tormentas/) · [UNO Santa Fe, 1 dic](https://www.unosantafe.com.ar/santa-fe/el-rio-parana-continua-nivel-alerta-santa-fe-pero-registra-una-baja-sostenida-hace-una-semana-y-este-martes-se-ubico-los-555-metros-n10295117.html) · [Examedia (Defensa Civil de Entre Ríos), 1 dic](https://www.examedia.com.ar/portada/post/88339044) · [UNO Santa Fe, 29 nov](https://www.unosantafe.com.ar/santa-fe/el-parana-559-metros-santa-fe-y-hay-315-personas-alojadas-centros-evacuados-n10294874.html) · [Análisis (Defensa Civil de Entre Ríos), 29 nov](https://www.analisisdigital.com.ar/provinciales/2026/11/29/crecida-del-rio-parana-continua-el-monitoreo-y-se-registran-evacuados-y-familias-aisladas) · [Data Chaco, 28 nov](https://www.datachaco.com/655183-crecida-de-los-rios-hay-1695-evacuados-y-592-hogares-afectados-en-chaco) · [Infobae, 29 nov](https://www.infobae.com/sociedad/2026/11/29/sumaran-un-nuevo-centro-de-evacuacion-en-santa-fe-luego-de-que-alertaran-por-una-nueva-crecida-en-el-rio-parana/) · [Elonce, 28 nov](https://www.elonce.com/sociedad/el-rio-parana-bajo-25-centimetros-las-proyecciones-para-diciembre.htm) · [APF (Defensa Civil), 26 nov](https://www.apfdigital.com.ar/noticias/2026/11/26/480723-unas-cien-familias-continuan-evacuadas-y-autoevacuadas-en-la-costa-del-parana-por-la-crecida-del-rio) · [Mirador Provincial, 26 nov](https://www.miradorprovincial.com/2026/11/26/crecida-en-santa-fe-ya-son-315-las-personas-asistidas-en-los-centros-integrales-municipales/) · [Época, 24 nov](https://www.diarioepoca.com/1395909-corrientes-siguen-1300-desplazados-y-esperan-un-repunte-del-rio-parana) · [Noticias del Paraná, 25 nov](http://www.noticiasdelparana.com.ar/NuevaEdicion/2026/11/25/chaco-2-024-personas-continuan-evacuadas-por-la-emergencia-hidrica/) · [Aire de Santa Fe, 25 nov](https://www.airedesantafe.com.ar/santa-fe/crecida-del-rio-parana-ascendio-315-el-numero-personas-alojadas-los-centros-asistencia-santa-fe-n678099) · [Primera Edición, 25 nov](https://www.primeraedicion.com.ar/nota/101163491/inundaciones-misiones-evacuados-regresaron-hogares/) · [República de Corrientes (AFE), 24 nov](https://republicadecorrientes.com/76830-el-nino-organismo-federal-espera-la-etapa-mas-fuerte-de-impacto-en-diciembre) · [UNO Santa Fe, 24 nov](https://www.unosantafe.com.ar/santa-fe/crecida-del-parana-el-rio-descendio-los-577-metros-y-ya-hay-309-personas-alojadas-centros-asistencia-n10294017.html) · [Misiones Online, 24 nov](https://misionesonline.net/2026/11/24/temporal-misiones-evacuados/) · [Infobae, 25 nov](https://www.infobae.com/sociedad/2026/11/25/por-la-crecida-del-rio-parana-rosario-se-acerca-a-los-niveles-de-alerta-y-entre-rios-registra-mas-de-80-familias-evacuadas/) · [UNO Santa Fe, 22 nov](https://www.unosantafe.com.ar/santa-fe/el-rio-parana-3-centimetros-24-horas-santa-fe-son-298-los-evacuados-y-acondicionan-el-tercer-centro-asistencial-n10293649.html) · [Noticias del Paraná, 22 nov](http://www.noticiasdelparana.com.ar/NuevaEdicion/2026/11/22/corrientes-la-provincia-ya-no-tiene-mas-evacuados-de-la-escuela-a-sus-casas/) · [Elonce, 22 nov](https://www.elonce.com/sociedad/rio-parana-bajo-a-5-64-metros-y-sigue-en-evacuacion.htm) · [Rosario la Ciudad, 21 nov](https://rosariolaciudad.com.ar/crecida-del-rio-parana-en-santa-fe-localidades-en-alerta-y-evacuados/) · [Data Chaco, 21 nov](https://www.datachaco.com/654878-nuevo-parte-oficial-chaco-registra-2026-personas-evacuadas-y-mantiene-tres-localidades-bajo-alerta-roja) · [El Diario (Defensa Civil de Entre Ríos), 21 nov](https://eldiario.com.ar/2026/11/21/tormentas-en-entre-rios-defensa-civil-renovo-alerta-amarilla-en-13-departamentos) · [RTS Medios (Municipalidad de Santa Fe), 20 nov](https://rtsmedios.com.ar/la-crecida-del-rio-parana-298-personas-reciben-asistencia-en-centros-de-evacuados-de-la-ciudad-de-santa-fe/) · [UNO Santa Fe, 19 nov](https://www.unosantafe.com.ar/santa-fe/crecida-del-parana-el-rio-llego-los-587-metros-y-hay-292-personas-alojadas-los-centros-asistencia-municipal-n10293200.html) · [Data Chaco, 19 nov](https://www.datachaco.com/654788-crecida-de-los-rios-chaco-mantiene-2026-evacuados-y-tres-localidades-siguen-bajo-alerta-roja) · [Elonce, 19 nov](https://www.elonce.com/sociedad/victoria-quedo-a-cinco-centimetros-del-nivel-de-evacuacion-y-reporto-22-autoevacuados.htm) · [Mirador Provincial, 18 nov](https://www.miradorprovincial.com/2026/11/18/crecida-del-parana-hay-278-evacuados-alojados-en-centros-de-asistencia-de-la-ciudad-de-santa-fe/) · [Examedia (Data Chaco), 18 nov](https://examedia.com.ar/portada/post/88253680) · [Mirador Provincial, 16 nov](https://www.miradorprovincial.com/2026/11/16/crecida-del-parana-hay-260-evacuados-en-la-ciudad-de-santa-fe-y-el-municipio-refuerza-la-asistencia-en-los-barrios-costeros/) · [Infobae, 16 nov](https://www.infobae.com/sociedad/2026/11/16/alarma-por-la-crecida-del-rio-parana-hay-cientos-de-evacuados-y-crece-la-preocupacion-por-nuevas-tormentas/) · [El Litoral vía Examedia, 15 nov](https://examedia.com.ar/portada/post/88244302) · [EntreMedios, 15 nov](https://entremediosweb.com/creciente-defensa-civil-informa-12-evacuados-y-50-familias-autoevacuadas-en-entre-rios/) · [El Litoral, 14 nov](https://www.ellitoral.com/area-metropolitana/crecida-rioparana-evacuados-santafe-altoverde-municipalidad-reporte_0_bpP2RAF8Hx.html) · [Diario Norte, 14 nov](https://diarionorte.com/336617-el-parana-bajo-otros-cinco-centimetros-pero-aun-hay-2236-desplazados) · [Telefe Santa Fe, 13 nov](https://santafe.mitelefe.com/noticias/crecida-del-rio-parana-hay-mas-de-200-personas-evacuadas-en-santa-fe-pid2572134) · [Noticias de la Calle, 13 nov](https://www.noticiasdelacalle.com.ar/noticias/2026/11/13/207371-chaco-mantiene-mas-de-2200-evacuados-por-la-crecida-de-los-rios-y-tres-localidades-siguen-en-alerta-roja) · [Infobae, 13 nov](https://www.infobae.com/sociedad/2026/11/13/el-nino-diez-ciudades-del-litoral-continuan-con-el-agua-en-niveles-de-evacuacion-y-son-mas-de-4500-las-personas-afectadas/) · [Examedia (Data Chaco), 13 nov](https://examedia.com.ar/portada/post/88225679) · [El Litoral, 12 nov](https://www.ellitoral.com/area-metropolitana/santafe-rioparana-metros-crecida-rio-personas-evacuadas-emergencia-hidrica_0_s70Q9aEBWY.html) · [APF (Defensa Civil), 12 nov](https://www.apfdigital.com.ar/noticias/2026/11/12/478844-defensa-civil-preciso-que-registran-63-familias-evacuadas-en-la-provincia-por-la-creciente-del-parana) · [El Monterizo, 12 nov](https://elmonterizo.com/crecida-del-parana-4547-evacuados-y-un-viaje-oficial-que-nadie-esperaba-en-corrientes) · [Telefe Santa Fe, 11 nov](https://santafe.mitelefe.com/noticias/crecida-del-parana-ya-son-101-los-evacuados-en-el-centro-de-alto-verde-pid2571949) · [Elonce, 10 nov](https://elonce.com/sociedad/la-creciente-del-parana-mantiene-a-34-familias-fuera-de-sus-hogares-en-entre-rios.htm) · [Examedia (Data Chaco), 10 nov](https://examedia.com.ar/portada/post/88211893) · [Elonce, 10 nov](https://www.elonce.com/sociedad/el-rio-parana-llego-a-5-21-metros-y-ampliaron-la-asistencia.htm) · [La Voz del Chaco, 9 nov](https://www.diariolavozdelchaco.com/2026/11/09/emergencia-hidrica-aumentaron-a-2-242-los-evacuados-y-autoevacuados-en-chaco-pese-al-descenso-de-los-rios/) · [Diario Época vía Examedia](https://examedia.com.ar/portada/post/88205127) · [Infobae, 9 nov](https://www.infobae.com/sociedad/2026/11/09/el-nino-la-crecida-del-parana-provoco-evacuaciones-en-dos-capitales-del-litoral/) · [Sin Mordaza](https://sinmordaza.com/noticia/523550-el-parana-supera-el-nivel-de-evacuacion-en-el-norte-de-santa-fe-hay-88-personas-evacuadas.html) · [Mirador Provincial, 6 nov](https://www.miradorprovincial.com/2026/11/06/crecida-del-rio-en-santa-fe-ya-son-10-las-familias-alojadas-en-los-modulos-de-alto-verde/)"
   },
   {
    "id": "muertes",
@@ -51,9 +51,9 @@
    "label": "Puertos sobre evacuación",
    "valor": "2",
    "unidad": "",
-   "detalle": "**Paraná (5,30 m) y Victoria (5,50 m, sobre la referencia de 4,90 m que usa Entre Ríos)** siguen en evacuación (lecturas del miércoles 2). **En el norte, el Paraná volvió a pasar la alerta en Barranqueras (6,16 m)** y el INA prevé que se acerque a la evacuación en una semana; Corrientes sube a 6,27 m. **En el río Uruguay, Paso de los Libres sigue sobre la alerta: 7,68 m.** Goya, Reconquista, La Paz y Santa Fe están en alerta y Rosario en 4,94 m, a 6 cm. [Ver ríos](#rios)",
+   "detalle": "**Paraná (5,30 m) y Victoria (5,50 m, sobre la referencia de 4,90 m que usa Entre Ríos)** siguen en evacuación (lecturas del miércoles 2). **El pronóstico semanal del INA prevé que La Paz pase la evacuación (6,31 m el 15 de diciembre, con 6,15 m de umbral) y que Goya quede al borde (5,77 m frente a 5,70)**. En el norte, **Barranqueras sigue sobre la alerta (6,16 m)** y Corrientes en 6,27 m. **El río Paraguay sube 21 cm por día: 4,68 m en Puerto Pilcomayo y 5,42 m en Formosa.** En el río Uruguay, Paso de los Libres sigue sobre la alerta (7,68 m). Rosario, en 4,94 m. [Ver ríos](#rios)",
    "tono": "alerta",
-   "fuente": "[Copernicus (Prefectura), 2 dic](https://copernicus.com.ar/rio) · [INA, reporte del 1 dic](https://alerta.ina.gob.ar/a5/diario/pdf/reporte_diario_2026-12-01.pdf)"
+   "fuente": "[Agrofy (INA), 2 dic](https://news.agrofy.com.ar/altura-de-los-rios) · [Agrofy, pronóstico semanal del INA del 1 dic](https://news.agrofy.com.ar/altura-de-los-rios/rio-parana) · [INA, reporte del 1 dic](https://alerta.ina.gob.ar/a5/diario/pdf/reporte_diario_2026-12-01.pdf)"
   },
   {
    "id": "emerg",
@@ -94,6 +94,26 @@
  ],
  "hoy": [
   {
+   "fecha": "3 dic",
+   "f": "2026-12-03",
+   "lugar": "Tigre, Quilmes, Avellaneda y Punta Lara",
+   "prov": "Buenos Aires",
+   "tipo": "rio",
+   "texto": "**Sudestada en el Río de la Plata:** el SHN pronosticó picos de 3,40 m en Buenos Aires y 3,50 m en La Plata y San Fernando en la madrugada del jueves, por encima del máximo de 2026 (3,27 m). Hubo calles costeras inundadas, se evacuaron preventivamente escuelas del delta de Tigre y Quilmes abrió un centro para recibir evacuados. Los especialistas citados no la atribuyen a El Niño.",
+   "url": "https://www.infobae.com/sociedad/2026/12/03/sudestada-en-el-rio-de-la-plata-hay-varias-zonas-inundadas-y-advierten-que-el-agua-podria-superar-los-350-metros/",
+   "fuente": "Infobae"
+  },
+  {
+   "fecha": "3 dic",
+   "f": "2026-12-03",
+   "lugar": "Goya y La Paz",
+   "prov": "Corrientes",
+   "tipo": "rio",
+   "texto": "**El pronóstico semanal del INA (1 dic) prevé que el Paraná pase la evacuación en La Paz (6,31 m el 15 de diciembre) y quede al borde en Goya (5,77 m)**; en Corrientes daría 6,24 m el 8, con un rango que llega a 6,60 m, sobre la alerta.",
+   "url": "https://news.agrofy.com.ar/altura-de-los-rios/rio-parana",
+   "fuente": "Agrofy (INA)"
+  },
+  {
    "fecha": "2 dic",
    "f": "2026-12-02",
    "lugar": "Barranqueras",
@@ -112,6 +132,36 @@
    "texto": "**Alerta naranja por tormentas en Tucumán, Catamarca, Salta, Jujuy, Formosa y Chaco** (hasta 60 mm, granizo y ráfagas de 90 km/h); amarilla por tormentas en Cuyo, Córdoba, Santiago del Estero, Corrientes y Misiones, y por viento en Buenos Aires, La Pampa, Entre Ríos y el sur de Santa Fe.",
    "url": "https://www.infobae.com/sociedad/2026/12/02/otro-dia-de-tormentas-y-vientos-fuertes-tucuman-mendoza-y-cordoba-registraron-rios-crecidos-caida-de-granizo-y-danos/",
    "fuente": "Infobae"
+  },
+  {
+   "fecha": "2 dic",
+   "f": "2026-12-02",
+   "lugar": "Km 11, Puerto Pilcomayo (Clorinda)",
+   "prov": "Formosa",
+   "tipo": "evacuacion",
+   "texto": "**Primeras familias evacuadas en Formosa** (unas cinco) por la crecida del río Paraguay, que marcó 4,68 m en Puerto Pilcomayo, +21 cm en un día. En Asunción, el río pasó la cota de alerta (4,25 m).",
+   "url": "https://clorindaaldia.com/2026/12/02/primeros-evacuados-como-consecuencia-de-la-crecida-de-los-rios/",
+   "fuente": "Clorinda al Día"
+  },
+  {
+   "fecha": "2 dic",
+   "f": "2026-12-02",
+   "lugar": "Orán, Aguas Blancas, Valle de Lerma y Anta",
+   "prov": "Salta",
+   "tipo": "tormenta",
+   "texto": "Tormentas a la mañana con **cortes de luz en la capital salteña, Orán, Aguas Blancas, Chicoana, El Carril y el departamento Anta**; semáforos fuera de servicio.",
+   "url": "https://www.eltribuno.com/salta/2026-12-2-9-38-0-el-fuerte-temporal-provoco-cortes-de-luz-en-distintos-puntos-de-salta",
+   "fuente": "El Tribuno"
+  },
+  {
+   "fecha": "2 dic",
+   "f": "2026-12-02",
+   "lugar": "Santa Rosa, Lavalle y Alvear",
+   "prov": "Mendoza",
+   "tipo": "tormenta",
+   "texto": "Tras el granizo del martes, la provincia habilitó denuncias en una decena de distritos (Las Catitas, Villa Santa Rosa, Jocolí Viejo, General Alvear, Bowen y otros); la vid es el cultivo más expuesto y la tasación de daños está en curso.",
+   "url": "https://617.news/temporal-en-mendoza-crece-la-preocupacion-por-los-danos-del-granizo-y-las-perdidas-agricolas/",
+   "fuente": "617.news"
   },
   {
    "fecha": "1 dic",
@@ -232,6 +282,16 @@
    "texto": "**Granizo en Mendoza** entre el lunes y la madrugada del martes: segunda granizada en menos de 24 horas en Colonia Norte (La Dormida, Santa Rosa), y piedra en Luján de Cuyo, San Martín, San Carlos y San Rafael, con daños en plantaciones del Este sin cuantificar. En Calamuchita (Córdoba) cayó granizo grande en Altos Pampa y Villa Alpina.",
    "url": "https://losprimeros.tv/actualidad/tormentas-con-granizo-y-fuertes-vientos-golpearon-al-centro-y-norte-del-pais-_a6b0e845cc34cf90c9c254283",
    "fuente": "Los Primeros · Diario Uno"
+  },
+  {
+   "fecha": "1 dic",
+   "f": "2026-12-01",
+   "lugar": "General Villegas",
+   "prov": "Buenos Aires",
+   "tipo": "tormenta",
+   "texto": "Temporal nocturno: techos volados, árboles y postes caídos y cortes de luz; cuatro escuelas suspendieron las clases del miércoles.",
+   "url": "https://www.latrochadigital.com.ar/2026/12/02/fuerte-temporal-provoco-danos-y-complicaciones-en-general-villegas/",
+   "fuente": "La Trocha Digital"
   },
   {
    "fecha": "30 nov",
@@ -592,7 +652,9 @@
    "texto": "El SMN emitió **alerta naranja por viento en Santa Cruz** (oeste de 60 a 80 km/h con ráfagas de hasta 110 km/h) y amarilla por tormentas, algunas fuertes, con granizo ocasional y ráfagas intensas en Mendoza, San Juan, La Rioja y Tierra del Fuego.",
    "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-vientos-fuertes-para-este-jueves-26-de-noviembre-las-nid26112026/",
    "fuente": "La Nación (SMN)"
-  },
+  }
+ ],
+ "eventos_previos": [
   {
    "fecha": "25 nov",
    "f": "2026-11-25",
@@ -652,9 +714,7 @@
    "texto": "El SMN emitió **alerta naranja por tormentas fuertes o severas en Salta y Formosa** (granizo, ráfagas de 90 km/h y 70 a 100 mm) y amarilla por tormentas en Jujuy, Corrientes, Catamarca, La Rioja y San Juan; viento fuerte en la costa bonaerense, Santa Cruz y Tierra del Fuego.",
    "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-vientos-para-este-miercoles-25-de-noviembre-las-nid25112026/",
    "fuente": "La Nación"
-  }
- ],
- "eventos_previos": [
+  },
   {
    "fecha": "24 nov",
    "f": "2026-11-24",
@@ -3503,7 +3563,7 @@
    "record": 8.65,
    "record_txt": "Récord 1983: 8,65 m; 1998: 8,38 m",
    "estado": "subiendo",
-   "lectura": "**6,27 m el miércoles 2** (+20 cm desde el lunes), 23 cm debajo de la alerta (6,50 m). **El INA (1 dic) prevé una posible superación de la alerta dentro de los próximos 7 días**, con el río en ascenso; no publicó cifras puntuales. [Copernicus (Prefectura), 2 dic](https://copernicus.com.ar/rio) · [Agrofy (INA), 1 dic](https://news.agrofy.com.ar/altura-de-los-rios) · [INA, reporte del 1 dic](https://alerta.ina.gob.ar/a5/diario/pdf/reporte_diario_2026-12-01.pdf)",
+   "lectura": "**6,27 m el miércoles 2** (+20 cm desde el lunes), 23 cm debajo de la alerta (6,50 m). **El INA (1 dic) prevé una posible superación de la alerta dentro de los próximos 7 días**, con el río en ascenso; no publicó cifras puntuales. [Copernicus (Prefectura), 2 dic](https://copernicus.com.ar/rio) · [Agrofy (INA), 1 dic](https://news.agrofy.com.ar/altura-de-los-rios) · [INA, reporte del 1 dic](https://alerta.ina.gob.ar/a5/diario/pdf/reporte_diario_2026-12-01.pdf) **Pronóstico semanal del INA (1 dic): 6,24 m el 8 de diciembre y 6,25 m el 15** (rango de 5,80 a 6,60 m). [Agrofy, pronóstico semanal del INA del 1 dic](https://news.agrofy.com.ar/altura-de-los-rios/rio-parana)",
    "lon": -58.83,
    "lat": -27.47,
    "hist": [
@@ -3679,7 +3739,11 @@
    "proy": [
     [
      "2026-12-08",
-     6.5
+     6.24
+    ],
+    [
+     "2026-12-15",
+     6.25
     ]
    ]
   },
@@ -3875,7 +3939,7 @@
    "alerta": 5.2,
    "evac": 5.7,
    "estado": "alerta",
-   "lectura": "**5,45 m el miércoles 2** (+12 cm desde el lunes), sobre la alerta (5,20 m) y 25 cm debajo de la evacuación (5,70 m). El INA (1 dic) prevé que se estabilice y luego suba de a poco, siempre sobre la alerta. [Copernicus (Prefectura), 2 dic](https://copernicus.com.ar/rio) · [Agrofy (INA), 1 dic](https://news.agrofy.com.ar/altura-de-los-rios) · [INA, reporte del 1 dic](https://alerta.ina.gob.ar/a5/diario/pdf/reporte_diario_2026-12-01.pdf)",
+   "lectura": "**5,45 m el miércoles 2** (+12 cm desde el lunes), sobre la alerta (5,20 m) y 25 cm debajo de la evacuación (5,70 m). El INA (1 dic) prevé que se estabilice y luego suba de a poco, siempre sobre la alerta. [Copernicus (Prefectura), 2 dic](https://copernicus.com.ar/rio) · [Agrofy (INA), 1 dic](https://news.agrofy.com.ar/altura-de-los-rios) · [INA, reporte del 1 dic](https://alerta.ina.gob.ar/a5/diario/pdf/reporte_diario_2026-12-01.pdf) **Pronóstico semanal del INA (1 dic): 5,67 m el 8 de diciembre y 5,77 m el 15** (rango de 5,20 a 6,00 m). [Agrofy, pronóstico semanal del INA del 1 dic](https://news.agrofy.com.ar/altura-de-los-rios/rio-parana)",
    "lon": -59.26,
    "lat": -29.14,
    "hist": [
@@ -4036,7 +4100,16 @@
      5.45
     ]
    ],
-   "proy": []
+   "proy": [
+    [
+     "2026-12-08",
+     5.67
+    ],
+    [
+     "2026-12-15",
+     5.77
+    ]
+   ]
   },
   {
    "puerto": "Reconquista",
@@ -4213,7 +4286,7 @@
    "alerta": 5.8,
    "evac": 6.15,
    "estado": "alerta",
-   "lectura": "**5,90 m el miércoles 2**, estable, sobre la alerta (5,80 m). El INA (1 dic) prevé que se estabilice y luego suba hacia aguas altas. [Copernicus (Prefectura), 2 dic](https://copernicus.com.ar/rio) · [Agrofy (INA), 1 dic](https://news.agrofy.com.ar/altura-de-los-rios) · [INA, reporte del 1 dic](https://alerta.ina.gob.ar/a5/diario/pdf/reporte_diario_2026-12-01.pdf)",
+   "lectura": "**5,90 m el miércoles 2**, estable, sobre la alerta (5,80 m). El INA (1 dic) prevé que se estabilice y luego suba hacia aguas altas. [Copernicus (Prefectura), 2 dic](https://copernicus.com.ar/rio) · [Agrofy (INA), 1 dic](https://news.agrofy.com.ar/altura-de-los-rios) · [INA, reporte del 1 dic](https://alerta.ina.gob.ar/a5/diario/pdf/reporte_diario_2026-12-01.pdf) **Pronóstico semanal del INA (1 dic): 6,14 m el 8 de diciembre y 6,31 m el 15** (rango de 5,80 a 6,50 m). [Agrofy, pronóstico semanal del INA del 1 dic](https://news.agrofy.com.ar/altura-de-los-rios/rio-parana)",
    "lon": -59.65,
    "lat": -30.74,
    "hist": [
@@ -4318,7 +4391,16 @@
      5.9
     ]
    ],
-   "proy": []
+   "proy": [
+    [
+     "2026-12-08",
+     6.14
+    ],
+    [
+     "2026-12-15",
+     6.31
+    ]
+   ]
   },
   {
    "puerto": "Santa Fe",
@@ -4328,7 +4410,7 @@
    "alerta": 5.3,
    "evac": 5.7,
    "estado": "alerta",
-   "lectura": "**5,50 m el miércoles 2** (−8 cm desde el lunes), sobre la alerta (5,30 m) y en baja lenta desde hace una semana. El INA (1 dic) prevé que siga sobre la alerta los próximos 7 días y que entre 7 y 14 días pueda oscilar cerca de la evacuación (5,70 m). [UNO Santa Fe, 1 dic](https://www.unosantafe.com.ar/santa-fe/el-rio-parana-continua-nivel-alerta-santa-fe-pero-registra-una-baja-sostenida-hace-una-semana-y-este-martes-se-ubico-los-555-metros-n10295117.html) [Copernicus (Prefectura), 2 dic](https://copernicus.com.ar/rio) · [Agrofy (INA), 1 dic](https://news.agrofy.com.ar/altura-de-los-rios) · [INA, reporte del 1 dic](https://alerta.ina.gob.ar/a5/diario/pdf/reporte_diario_2026-12-01.pdf)",
+   "lectura": "**5,50 m el miércoles 2** (−8 cm desde el lunes), sobre la alerta (5,30 m) y en baja lenta desde hace una semana. El INA (1 dic) prevé que siga sobre la alerta los próximos 7 días y que entre 7 y 14 días pueda oscilar cerca de la evacuación (5,70 m). [UNO Santa Fe, 1 dic](https://www.unosantafe.com.ar/santa-fe/el-rio-parana-continua-nivel-alerta-santa-fe-pero-registra-una-baja-sostenida-hace-una-semana-y-este-martes-se-ubico-los-555-metros-n10295117.html) [Copernicus (Prefectura), 2 dic](https://copernicus.com.ar/rio) · [Agrofy (INA), 1 dic](https://news.agrofy.com.ar/altura-de-los-rios) · [INA, reporte del 1 dic](https://alerta.ina.gob.ar/a5/diario/pdf/reporte_diario_2026-12-01.pdf) **Pronóstico semanal del INA (1 dic): 5,56 m el 8 de diciembre y 5,60 m el 15** (rango de 5,20 a 5,80 m). [Agrofy, pronóstico semanal del INA del 1 dic](https://news.agrofy.com.ar/altura-de-los-rios/rio-parana)",
    "lon": -60.7,
    "lat": -31.63,
    "hist": [
@@ -4485,7 +4567,16 @@
      5.5
     ]
    ],
-   "proy": []
+   "proy": [
+    [
+     "2026-12-08",
+     5.56
+    ],
+    [
+     "2026-12-15",
+     5.6
+    ]
+   ]
   },
   {
    "puerto": "Paraná",
@@ -4495,7 +4586,7 @@
    "alerta": 4.7,
    "evac": 5.0,
    "estado": "evacuacion",
-   "lectura": "**5,30 m el miércoles 2**, sobre la evacuación (5,00 m) aunque en baja lenta (−7 cm desde el lunes). El INA (1 dic) prevé que siga sobre la evacuación los próximos 7 días. [Copernicus (Prefectura), 2 dic](https://copernicus.com.ar/rio) · [Agrofy (INA), 1 dic](https://news.agrofy.com.ar/altura-de-los-rios) · [INA, reporte del 1 dic](https://alerta.ina.gob.ar/a5/diario/pdf/reporte_diario_2026-12-01.pdf)",
+   "lectura": "**5,30 m el miércoles 2**, sobre la evacuación (5,00 m) aunque en baja lenta (−7 cm desde el lunes). El INA (1 dic) prevé que siga sobre la evacuación los próximos 7 días. [Copernicus (Prefectura), 2 dic](https://copernicus.com.ar/rio) · [Agrofy (INA), 1 dic](https://news.agrofy.com.ar/altura-de-los-rios) · [INA, reporte del 1 dic](https://alerta.ina.gob.ar/a5/diario/pdf/reporte_diario_2026-12-01.pdf) **Pronóstico semanal del INA (1 dic): 5,34 m el 8 de diciembre y 5,40 m el 15** (rango de 5,00 a 5,70 m). [Agrofy, pronóstico semanal del INA del 1 dic](https://news.agrofy.com.ar/altura-de-los-rios/rio-parana)",
    "lon": -60.52,
    "lat": -31.73,
    "hist": [
@@ -4652,7 +4743,16 @@
      5.3
     ]
    ],
-   "proy": []
+   "proy": [
+    [
+     "2026-12-08",
+     5.34
+    ],
+    [
+     "2026-12-15",
+     5.4
+    ]
+   ]
   },
   {
    "puerto": "Rosario",
@@ -4662,7 +4762,7 @@
    "alerta": 5.0,
    "evac": 5.25,
    "estado": "normal",
-   "lectura": "**4,94 m el miércoles 2**, 6 cm debajo de la alerta (5,00 m), oscilando en su pico. **El INA (1 dic) prevé nuevas subas desde el viernes 4 por efecto de las mareas y una probable superación de la alerta.** [La Capital, 1 dic](https://www.lacapital.com.ar/agro/clima-y-agro-diciembre-arranca-calor-36-c-y-nuevos-desafios-el-sector-n10295129.html) [Copernicus (Prefectura), 2 dic](https://copernicus.com.ar/rio) · [Agrofy (INA), 1 dic](https://news.agrofy.com.ar/altura-de-los-rios) · [INA, reporte del 1 dic](https://alerta.ina.gob.ar/a5/diario/pdf/reporte_diario_2026-12-01.pdf)",
+   "lectura": "**4,94 m el miércoles 2**, 6 cm debajo de la alerta (5,00 m), oscilando en su pico. **El INA (1 dic) prevé nuevas subas desde el viernes 4 por efecto de las mareas y una probable superación de la alerta.** [La Capital, 1 dic](https://www.lacapital.com.ar/agro/clima-y-agro-diciembre-arranca-calor-36-c-y-nuevos-desafios-el-sector-n10295129.html) [Copernicus (Prefectura), 2 dic](https://copernicus.com.ar/rio) · [Agrofy (INA), 1 dic](https://news.agrofy.com.ar/altura-de-los-rios) · [INA, reporte del 1 dic](https://alerta.ina.gob.ar/a5/diario/pdf/reporte_diario_2026-12-01.pdf) **Pronóstico semanal del INA (1 dic): 4,94 m el 8 de diciembre y 4,96 m el 15** (rango de 4,60 a 5,20 m). [Agrofy, pronóstico semanal del INA del 1 dic](https://news.agrofy.com.ar/altura-de-los-rios/rio-parana)",
    "lon": -60.64,
    "lat": -32.95,
    "hist": [
@@ -4821,8 +4921,12 @@
    ],
    "proy": [
     [
-     "2026-12-04",
-     5.0
+     "2026-12-08",
+     4.94
+    ],
+    [
+     "2026-12-15",
+     4.96
     ]
    ]
   },
@@ -5448,12 +5552,12 @@
   {
    "puerto": "Puerto Iguazú",
    "rio": "Iguazú",
-   "altura": 22.4,
+   "altura": 21.6,
    "fecha": "2 dic",
    "alerta": 25.0,
    "evac": 28.0,
    "estado": "normal",
-   "lectura": "**22,40 m el miércoles 2: bajó 1,80 m desde el lunes**, lejos de la alerta (25,00 m); reabrieron las pasarelas de Cataratas. El INA (1 dic) prevé un posible repunte desde el 2 de diciembre. [Copernicus (Prefectura), 2 dic](https://copernicus.com.ar/rio) · [Agrofy (INA), 1 dic](https://news.agrofy.com.ar/altura-de-los-rios) · [INA, reporte del 1 dic](https://alerta.ina.gob.ar/a5/diario/pdf/reporte_diario_2026-12-01.pdf)",
+   "lectura": "**21,60 m el miércoles 2** (−1,80 m en un día), en baja y lejos de la alerta (25 m). [Agrofy (INA), 2 dic](https://news.agrofy.com.ar/altura-de-los-rios)",
    "lon": -54.57,
    "lat": -25.6,
    "hist": [
@@ -5623,12 +5727,12 @@
   {
    "puerto": "Puerto Pilcomayo",
    "rio": "Paraguay",
-   "altura": 4.47,
-   "fecha": "1 dic",
+   "altura": 4.68,
+   "fecha": "2 dic",
    "alerta": 5.35,
    "evac": 6.0,
    "estado": "subiendo",
-   "lectura": "**4,47 m el martes 1** (+20 cm en un día y +89 cm desde el 27), 88 cm debajo de la alerta (5,35 m). **El INA (1 dic) da probabilidad significativa de superar la alerta desde el jueves 3 y prevé que se acerque a la evacuación (6,00 m) o la supere desde el domingo 6.** [Agenfor, 1 dic](https://agenfor.com.ar/2026/12/el-comando-de-emergencia-continua-realizando-acciones-preventivas-ante-el-ascenso-del-rio-paraguay/) [Agrofy (INA), 1 dic](https://news.agrofy.com.ar/altura-de-los-rios) · [INA, reporte del 1 dic](https://alerta.ina.gob.ar/a5/diario/pdf/reporte_diario_2026-12-01.pdf)",
+   "lectura": "**4,68 m el miércoles 2** (+21 cm en un día), 67 cm debajo de la alerta (5,35 m). El INA daba probabilidad significativa de pasar la alerta desde el jueves 3. Aguas arriba, **el río Paraguay pasó la cota de alerta en Asunción (4,25 m el 2 de diciembre)** y sigue subiendo; en el Km 11 de Puerto Pilcomayo (Clorinda) hubo **las primeras familias evacuadas**. [Agrofy (INA), 2 dic](https://news.agrofy.com.ar/altura-de-los-rios) · [Clorinda al Día, 2 dic](https://clorindaaldia.com/2026/12/02/primeros-evacuados-como-consecuencia-de-la-crecida-de-los-rios/) · [HOY (Paraguay), 2 dic](https://www.hoy.com.py/nacionales/2026/12/02/el-rio-paraguay-esta-en-nivel-de-alerta-en-asuncion-y-preven-inundaciones)",
    "lon": -57.65,
    "lat": -25.37,
    "hist": [
@@ -5707,6 +5811,10 @@
     [
      "2026-12-01",
      4.47
+    ],
+    [
+     "2026-12-02",
+     4.68
     ]
    ],
    "proy": [
@@ -5723,12 +5831,12 @@
   {
    "puerto": "Formosa",
    "rio": "Paraguay",
-   "altura": 5.21,
-   "fecha": "1 dic",
+   "altura": 5.42,
+   "fecha": "2 dic",
    "alerta": 7.8,
    "evac": 8.3,
    "estado": "subiendo",
-   "lectura": "**5,21 m el martes 1** (+9 cm), lejos de la alerta (7,80 m); el INA prevé que se acerque a la alerta o la supere en el plazo extendido. **Formosa empezó a cerrar compuertas de la defensa de la capital.** [Agenfor, 1 dic](https://agenfor.com.ar/2026/12/el-comando-de-emergencia-continua-realizando-acciones-preventivas-ante-el-ascenso-del-rio-paraguay/) [Agrofy (INA), 1 dic](https://news.agrofy.com.ar/altura-de-los-rios) · [INA, reporte del 1 dic](https://alerta.ina.gob.ar/a5/diario/pdf/reporte_diario_2026-12-01.pdf)",
+   "lectura": "**5,42 m el miércoles 2** (+21 cm en un día), 2,38 m debajo de la alerta (7,80 m). La provincia empezó a cerrar las compuertas de su defensa y el río Paraguay sigue subiendo aguas arriba. [Agrofy (INA), 2 dic](https://news.agrofy.com.ar/altura-de-los-rios) · [Clorinda al Día, 2 dic](https://clorindaaldia.com/2026/12/02/primeros-evacuados-como-consecuencia-de-la-crecida-de-los-rios/)",
    "lon": -58.17,
    "lat": -26.18,
    "hist": [
@@ -5811,12 +5919,16 @@
     [
      "2026-12-01",
      5.21
+    ],
+    [
+     "2026-12-02",
+     5.42
     ]
    ],
    "proy": []
   }
  ],
- "rios_fuentes": "[Copernicus (Prefectura), 2 dic](https://copernicus.com.ar/rio) · [Agrofy (INA), 1 dic](https://news.agrofy.com.ar/altura-de-los-rios) · [INA, reporte del 1 dic](https://alerta.ina.gob.ar/a5/diario/pdf/reporte_diario_2026-12-01.pdf) · [LT9, 26 nov](https://www.lt9.com.ar/el-rio-parana-marco-574-metros-en-santa-fe-y-315-personas-estan-evacuadas/) · [Agrofy, alturas del 25 nov](https://news.agrofy.com.ar/altura-de-los-rios) · [Elonce (Yacyretá), 26 nov](https://www.elonce.com/sociedad/yacyreta-volvio-a-abrir-compuertas-y-emitio-una-alerta-hidrologica-por-la-crecida-del-parana.htm) · [UNO Santa Fe (INA), 24 nov](https://www.unosantafe.com.ar/santa-fe/el-ina-pronostico-que-el-rio-parana-bajara-los-proximos-dias-santa-fe-pero-seguira-encima-del-nivel-alerta-n10294049.html) · [Prefectura vía RíoAlert, 25 nov](https://rioalert.com.ar/rios/parana) · [RíoAlert, río Uruguay](https://rioalert.com.ar/rios/uruguay) · [RíoAlert, río Paraguay](https://rioalert.com.ar/rios/paraguay) · [RíoAlert, Iguazú](https://rioalert.com.ar/rios/iguazu) · [INA, reporte del 24 nov](https://alerta.ina.gob.ar/a5/diario/reporte_diario) · [INA, gráficos de pronóstico](https://alerta.ina.gob.ar/ina/08-PRONOSTICOS/graficos/rosario.png) · [Aire de Santa Fe, 25 nov](https://www.airedesantafe.com.ar/santa-fe/la-altura-del-rio-parana-santa-fe-como-evoluciona-la-crecida-este-miercoles-25-noviembre-n677984) · [La Capital, 24 nov](https://www.lacapital.com.ar/la-ciudad/el-rio-parana-dio-un-pequeno-respiro-rosario-y-cinco-centimetros-n10294038.html) · [Prefectura vía RíoAlert, 24 nov](https://rioalert.com.ar/rios/parana) · [RíoAlert, río Uruguay](https://rioalert.com.ar/rios/uruguay) · [RíoAlert, río Paraguay](https://rioalert.com.ar/rios/paraguay) · [RíoAlert, Iguazú](https://rioalert.com.ar/rios/iguazu) · [INA, reporte diario](https://alerta.ina.gob.ar/a5/diario/reporte_diario) · [Infobae, 23 nov](https://www.infobae.com/politica/2026/11/24/el-nino-santa-fe-y-parana-estan-en-situacion-de-evacuacion-y-rosario-se-acerca-al-nivel-de-alerta/) · [UNO Santa Fe, 23 nov](https://www.unosantafe.com.ar/santa-fe/el-rio-parana-sigue-bajando-santa-fe-llego-los-580-metros-y-continua-la-asistencia-298-personas-n10293722.html) · [INA, reporte diario](https://alerta.ina.gob.ar/a5/diario/reporte_diario) · [Elonce, 22 nov](https://www.elonce.com/sociedad/rio-parana-bajo-a-5-64-metros-y-sigue-en-evacuacion.htm) · [La Capital, 22 nov](https://www.lacapital.com.ar/la-ciudad/crecida-del-rio-parana-rosario-llego-este-domingo-solo-9-centimetros-del-nivel-alerta-n10293634.html) · [UNO Santa Fe, 22 nov](https://www.unosantafe.com.ar/santa-fe/el-rio-parana-3-centimetros-24-horas-santa-fe-son-298-los-evacuados-y-acondicionan-el-tercer-centro-asistencial-n10293649.html) · [Prefectura vía Copérnico, 22 nov](https://copernicus.com.ar/rio) · [Defensa Civil de Entre Ríos vía El Diario, 21 nov](https://eldiario.com.ar/2026/11/21/tormentas-en-entre-rios-defensa-civil-renovo-alerta-amarilla-en-13-departamentos) · [Rosario la Ciudad, 21 nov](https://rosariolaciudad.com.ar/crecida-del-rio-parana-en-santa-fe-localidades-en-alerta-y-evacuados/) · [El Litoral (Corrientes), 21 nov](https://www.ellitoral.com.ar/sociedad/2026-11-21-14-21-0-proyectan-una-nueva-crecida-de-los-rios-en-corrientes-como-seran-los-niveles-en-diciembre) · [Elonce, 19 nov](https://www.elonce.com/sociedad/crecida-del-rio-parana-nueve-puertos-siguen-en-evacuacion.htm) · [UNO Santa Fe, 18 nov](https://www.unosantafe.com.ar/santa-fe/el-parana-tendra-un-comportamiento-dispar-bajara-puertos-santafesinos-y-subira-corrientes-n10292818.html/amp) · [La Nación](https://www.lanacion.com.ar/sociedad/altura-de-los-rios-en-la-argentina-segun-prefectura-esta-es-la-situacion-en-el-parana-hoy-miercoles-nid21102026/) · [El Esquiú](https://www.elesquiu.com/nacionales/2026/10/22/crecida-de-los-rios-parana-y-uruguay-600660.html) · [Aire de Santa Fe](https://www.airedesantafe.com.ar/santa-fe/la-proyeccion-crecida-del-rio-parana-santa-fe-se-redujo-pero-las-lluvias-la-cuenca-pueden-cambiar-el-escenario-n673983) · [Rosario3](https://www.rosario3.com/informaciongeneral/excesos-hidricos-y-crecidas-de-rios-el-mapa-del-impacto-de-el-nino-para-el-resto-de-octubre-y-la-situacion-del-parana-en-rosario-20261019-0019.html) · [ABC Color](https://www.abc.com.py/nacionales/2026/10/19/el-rio-paraguay-casi-llega-a-los-tres-metros-en-la-bahia-de-asuncion/) · [Radio Sudamericana](https://www.radiosudamericana.com/nota/sociedad/351555-Inundaciones-en-Corrientes--todas-las-crecidas-que-hicieron-historia.htm) · [Hidráulica (umbrales)](https://www.hidraulica.gob.ar/informes_hidrologicos/reporte/ReporteSala_20260818.pdf) · [Perfil](https://www.perfil.com/noticias/amp/nea/crecida-del-rio-parana-supero-los-6-metros-en-la-capital-y-ya-hay-222-evacuados-en-corrientes.phtml) · [Elonce](https://www.elonce.com/uid-889713) · [Conclusión](https://www.conclusion.com.ar/?p=1462775) · [Bichos de Campo](https://bichosdecampo.com/exodo-bovino-correntino-con-los-rios-parana-y-uruguay-en-crecida-los-productores-comenzaron-a-sacar-la-hacienda-de-las-islas-y-ya-se-teme-un-otono-sin-pasto/) · [Noticias de la Calle](https://www.noticiasdelacalle.com.ar/noticias/2026/10/21/202420-corrientes-mas-de-mil-personas-fueron-evacuadas-por-la-crecida-de-los-rios-parana-y-uruguay) · [El Litoral (Corrientes), 24 oct](https://www.ellitoral.com.ar/sociedad/2026-10-24-16-49-0-advierten-que-el-parana-seguira-alto-durante-las-proximas-semanas) · [Sin Mordaza, Reconquista](https://sinmordaza.com/noticia/522954-el-rio-parana-alcanzo-la-cota-de-evacuacion-en-reconquista.html) · [Alerta Urbana, Barranqueras](https://www.alertaurbana.com.ar/102777-monitoreo-fluvial-en-la-costa-chaquena-el-rio-parana-registra-727-metros-frente-a-barranqueras-este-sabado) · [Datachaco, Isla del Cerrito](https://www.datachaco.com/653274-crecida-del-parana-crece-el-riesgo-de-aislamiento-en-isla-del-cerrito) · [Aire de Santa Fe](https://www.airedesantafe.com.ar/santa-fe/el-rio-parana-llego-los-cuatro-metros-este-sabado-santa-fe-que-se-espera-los-proximos-dias-n674269) · [Copérnico, Rosario](https://copernicus.com.ar/rio/rosario) · [Infobae, 25 oct](https://www.infobae.com/sociedad/2026/10/25/el-nino-habia-1800-los-evacuados-en-chaco-misiones-fue-afectada-por-fuertes-tormentas-y-santa-fe-preve-otra-suba-del-parana/) · [Alerta Urbana, Yacyretá](https://www.alertaurbana.com.ar/102788-crecida-historica-en-yacyreta-el-rio-parana-registra-caudales-de-28000-metros-cubicos-por-segundo-este-sabado) · Alturas del 1 de noviembre: Prefectura Naval (datos sin validar) vía [RíoAlert](https://rioalert.com.ar/rios/parana); pronósticos del INA según [El Litoral vía Examedia](https://examedia.com.ar/portada/post/88157648). · Puertos sumados el 16 de noviembre (Prefectura Naval e INA): [Formosa](https://news.agrofy.com.ar/altura-de-los-rios/puerto-formosa) y [El Monterizo](https://elmonterizo.com/el-rio-paraguay-volvio-a-subir-en-formosa-el-numero-que-mira-prefectura-y-por-que-no-es-tranquilizador); [La Paz](https://news.agrofy.com.ar/altura-de-los-rios/la-paz), [Elonce, 15 nov](https://www.elonce.com/sociedad/el-rio-parana-supero-el-nivel-de-evacuacion-en-cuatro-ciudades-entrerrianas-las-alturas-puerto-por-puerto.htm) y [Elonce, 16 nov](https://www.elonce.com/sociedad/creciente-del-parana-el-rio-mide-5-70-metros-en-parana.htm) para La Paz y Victoria; [Santo Tomé](https://news.agrofy.com.ar/altura-de-los-rios/santo-tome) y [Copernicus](https://copernicus.com.ar/rio/santo-tome); [Concepción del Uruguay](https://news.agrofy.com.ar/altura-de-los-rios/concepcion-del-uruguay) y [Copernicus](https://copernicus.com.ar/rio/concepcion-del-uruguay); umbrales también en el [reporte de la Sala de Situación de Hidráulica](https://hidraulica.gob.ar/informes_hidrologicos/reporte/ReporteSala_20260827.pdf). · Puerto Pilcomayo: [Agrofy](https://news.agrofy.com.ar/altura-de-los-rios/puerto-pilcomayo) (Prefectura e INA).",
+ "rios_fuentes": "[Agrofy (INA), 2 dic](https://news.agrofy.com.ar/altura-de-los-rios) · [Agrofy, pronóstico semanal del INA del 1 dic](https://news.agrofy.com.ar/altura-de-los-rios/rio-parana) · [Copernicus (Prefectura), 2 dic](https://copernicus.com.ar/rio) · [Agrofy (INA), 1 dic](https://news.agrofy.com.ar/altura-de-los-rios) · [INA, reporte del 1 dic](https://alerta.ina.gob.ar/a5/diario/pdf/reporte_diario_2026-12-01.pdf) · [LT9, 26 nov](https://www.lt9.com.ar/el-rio-parana-marco-574-metros-en-santa-fe-y-315-personas-estan-evacuadas/) · [Agrofy, alturas del 25 nov](https://news.agrofy.com.ar/altura-de-los-rios) · [Elonce (Yacyretá), 26 nov](https://www.elonce.com/sociedad/yacyreta-volvio-a-abrir-compuertas-y-emitio-una-alerta-hidrologica-por-la-crecida-del-parana.htm) · [UNO Santa Fe (INA), 24 nov](https://www.unosantafe.com.ar/santa-fe/el-ina-pronostico-que-el-rio-parana-bajara-los-proximos-dias-santa-fe-pero-seguira-encima-del-nivel-alerta-n10294049.html) · [Prefectura vía RíoAlert, 25 nov](https://rioalert.com.ar/rios/parana) · [RíoAlert, río Uruguay](https://rioalert.com.ar/rios/uruguay) · [RíoAlert, río Paraguay](https://rioalert.com.ar/rios/paraguay) · [RíoAlert, Iguazú](https://rioalert.com.ar/rios/iguazu) · [INA, reporte del 24 nov](https://alerta.ina.gob.ar/a5/diario/reporte_diario) · [INA, gráficos de pronóstico](https://alerta.ina.gob.ar/ina/08-PRONOSTICOS/graficos/rosario.png) · [Aire de Santa Fe, 25 nov](https://www.airedesantafe.com.ar/santa-fe/la-altura-del-rio-parana-santa-fe-como-evoluciona-la-crecida-este-miercoles-25-noviembre-n677984) · [La Capital, 24 nov](https://www.lacapital.com.ar/la-ciudad/el-rio-parana-dio-un-pequeno-respiro-rosario-y-cinco-centimetros-n10294038.html) · [Prefectura vía RíoAlert, 24 nov](https://rioalert.com.ar/rios/parana) · [RíoAlert, río Uruguay](https://rioalert.com.ar/rios/uruguay) · [RíoAlert, río Paraguay](https://rioalert.com.ar/rios/paraguay) · [RíoAlert, Iguazú](https://rioalert.com.ar/rios/iguazu) · [INA, reporte diario](https://alerta.ina.gob.ar/a5/diario/reporte_diario) · [Infobae, 23 nov](https://www.infobae.com/politica/2026/11/24/el-nino-santa-fe-y-parana-estan-en-situacion-de-evacuacion-y-rosario-se-acerca-al-nivel-de-alerta/) · [UNO Santa Fe, 23 nov](https://www.unosantafe.com.ar/santa-fe/el-rio-parana-sigue-bajando-santa-fe-llego-los-580-metros-y-continua-la-asistencia-298-personas-n10293722.html) · [INA, reporte diario](https://alerta.ina.gob.ar/a5/diario/reporte_diario) · [Elonce, 22 nov](https://www.elonce.com/sociedad/rio-parana-bajo-a-5-64-metros-y-sigue-en-evacuacion.htm) · [La Capital, 22 nov](https://www.lacapital.com.ar/la-ciudad/crecida-del-rio-parana-rosario-llego-este-domingo-solo-9-centimetros-del-nivel-alerta-n10293634.html) · [UNO Santa Fe, 22 nov](https://www.unosantafe.com.ar/santa-fe/el-rio-parana-3-centimetros-24-horas-santa-fe-son-298-los-evacuados-y-acondicionan-el-tercer-centro-asistencial-n10293649.html) · [Prefectura vía Copérnico, 22 nov](https://copernicus.com.ar/rio) · [Defensa Civil de Entre Ríos vía El Diario, 21 nov](https://eldiario.com.ar/2026/11/21/tormentas-en-entre-rios-defensa-civil-renovo-alerta-amarilla-en-13-departamentos) · [Rosario la Ciudad, 21 nov](https://rosariolaciudad.com.ar/crecida-del-rio-parana-en-santa-fe-localidades-en-alerta-y-evacuados/) · [El Litoral (Corrientes), 21 nov](https://www.ellitoral.com.ar/sociedad/2026-11-21-14-21-0-proyectan-una-nueva-crecida-de-los-rios-en-corrientes-como-seran-los-niveles-en-diciembre) · [Elonce, 19 nov](https://www.elonce.com/sociedad/crecida-del-rio-parana-nueve-puertos-siguen-en-evacuacion.htm) · [UNO Santa Fe, 18 nov](https://www.unosantafe.com.ar/santa-fe/el-parana-tendra-un-comportamiento-dispar-bajara-puertos-santafesinos-y-subira-corrientes-n10292818.html/amp) · [La Nación](https://www.lanacion.com.ar/sociedad/altura-de-los-rios-en-la-argentina-segun-prefectura-esta-es-la-situacion-en-el-parana-hoy-miercoles-nid21102026/) · [El Esquiú](https://www.elesquiu.com/nacionales/2026/10/22/crecida-de-los-rios-parana-y-uruguay-600660.html) · [Aire de Santa Fe](https://www.airedesantafe.com.ar/santa-fe/la-proyeccion-crecida-del-rio-parana-santa-fe-se-redujo-pero-las-lluvias-la-cuenca-pueden-cambiar-el-escenario-n673983) · [Rosario3](https://www.rosario3.com/informaciongeneral/excesos-hidricos-y-crecidas-de-rios-el-mapa-del-impacto-de-el-nino-para-el-resto-de-octubre-y-la-situacion-del-parana-en-rosario-20261019-0019.html) · [ABC Color](https://www.abc.com.py/nacionales/2026/10/19/el-rio-paraguay-casi-llega-a-los-tres-metros-en-la-bahia-de-asuncion/) · [Radio Sudamericana](https://www.radiosudamericana.com/nota/sociedad/351555-Inundaciones-en-Corrientes--todas-las-crecidas-que-hicieron-historia.htm) · [Hidráulica (umbrales)](https://www.hidraulica.gob.ar/informes_hidrologicos/reporte/ReporteSala_20260818.pdf) · [Perfil](https://www.perfil.com/noticias/amp/nea/crecida-del-rio-parana-supero-los-6-metros-en-la-capital-y-ya-hay-222-evacuados-en-corrientes.phtml) · [Elonce](https://www.elonce.com/uid-889713) · [Conclusión](https://www.conclusion.com.ar/?p=1462775) · [Bichos de Campo](https://bichosdecampo.com/exodo-bovino-correntino-con-los-rios-parana-y-uruguay-en-crecida-los-productores-comenzaron-a-sacar-la-hacienda-de-las-islas-y-ya-se-teme-un-otono-sin-pasto/) · [Noticias de la Calle](https://www.noticiasdelacalle.com.ar/noticias/2026/10/21/202420-corrientes-mas-de-mil-personas-fueron-evacuadas-por-la-crecida-de-los-rios-parana-y-uruguay) · [El Litoral (Corrientes), 24 oct](https://www.ellitoral.com.ar/sociedad/2026-10-24-16-49-0-advierten-que-el-parana-seguira-alto-durante-las-proximas-semanas) · [Sin Mordaza, Reconquista](https://sinmordaza.com/noticia/522954-el-rio-parana-alcanzo-la-cota-de-evacuacion-en-reconquista.html) · [Alerta Urbana, Barranqueras](https://www.alertaurbana.com.ar/102777-monitoreo-fluvial-en-la-costa-chaquena-el-rio-parana-registra-727-metros-frente-a-barranqueras-este-sabado) · [Datachaco, Isla del Cerrito](https://www.datachaco.com/653274-crecida-del-parana-crece-el-riesgo-de-aislamiento-en-isla-del-cerrito) · [Aire de Santa Fe](https://www.airedesantafe.com.ar/santa-fe/el-rio-parana-llego-los-cuatro-metros-este-sabado-santa-fe-que-se-espera-los-proximos-dias-n674269) · [Copérnico, Rosario](https://copernicus.com.ar/rio/rosario) · [Infobae, 25 oct](https://www.infobae.com/sociedad/2026/10/25/el-nino-habia-1800-los-evacuados-en-chaco-misiones-fue-afectada-por-fuertes-tormentas-y-santa-fe-preve-otra-suba-del-parana/) · [Alerta Urbana, Yacyretá](https://www.alertaurbana.com.ar/102788-crecida-historica-en-yacyreta-el-rio-parana-registra-caudales-de-28000-metros-cubicos-por-segundo-este-sabado) · Alturas del 1 de noviembre: Prefectura Naval (datos sin validar) vía [RíoAlert](https://rioalert.com.ar/rios/parana); pronósticos del INA según [El Litoral vía Examedia](https://examedia.com.ar/portada/post/88157648). · Puertos sumados el 16 de noviembre (Prefectura Naval e INA): [Formosa](https://news.agrofy.com.ar/altura-de-los-rios/puerto-formosa) y [El Monterizo](https://elmonterizo.com/el-rio-paraguay-volvio-a-subir-en-formosa-el-numero-que-mira-prefectura-y-por-que-no-es-tranquilizador); [La Paz](https://news.agrofy.com.ar/altura-de-los-rios/la-paz), [Elonce, 15 nov](https://www.elonce.com/sociedad/el-rio-parana-supero-el-nivel-de-evacuacion-en-cuatro-ciudades-entrerrianas-las-alturas-puerto-por-puerto.htm) y [Elonce, 16 nov](https://www.elonce.com/sociedad/creciente-del-parana-el-rio-mide-5-70-metros-en-parana.htm) para La Paz y Victoria; [Santo Tomé](https://news.agrofy.com.ar/altura-de-los-rios/santo-tome) y [Copernicus](https://copernicus.com.ar/rio/santo-tome); [Concepción del Uruguay](https://news.agrofy.com.ar/altura-de-los-rios/concepcion-del-uruguay) y [Copernicus](https://copernicus.com.ar/rio/concepcion-del-uruguay); umbrales también en el [reporte de la Sala de Situación de Hidráulica](https://hidraulica.gob.ar/informes_hidrologicos/reporte/ReporteSala_20260827.pdf). · Puerto Pilcomayo: [Agrofy](https://news.agrofy.com.ar/altura-de-los-rios/puerto-pilcomayo) (Prefectura e INA).",
  "nino": {
   "tesis": "**Ya es uno de los eventos más fuertes desde 1950 y lo más probable es que termine siendo el más intenso del registro instrumental.** Todavía no llegó a su pico, esperado entre noviembre y enero.",
   "indicadores": [
@@ -5829,8 +5941,8 @@
    {
     "label": "Pico previsto",
     "valor": "+3,5 °C en diciembre",
-    "nota": "Promedio de los modelos de NOAA (NMME, 8 de noviembre): **+3,48 °C en diciembre**, con un rango de +3,07 a +4,19 °C entre cinco modelos; en octubre el promedio preveía +3,85 °C. IRI: +3,5 °C entre octubre y enero. OMM: \"alta probabilidad\" de que sea el Niño más fuerte desde 1950.",
-    "fuente": "[NOAA NMME](https://ftp.cpc.ncep.noaa.gov/NMME/realtime_anom/ENSMEAN/2026110800/) · [Infobae](https://www.infobae.com/america/medio-ambiente/2026/10/22/el-nino-podria-alcanzar-una-intensidad-sin-precedentes-la-advertencia-de-la-argentina-que-dirige-la-organizacion-meteorologica-mundial/)"
+    "nota": "Promedio de los modelos de NOAA (NMME, 8 de noviembre): **+3,48 °C en diciembre**, con un rango de +3,07 a +4,19 °C entre cinco modelos; en octubre el promedio preveía +3,85 °C. IRI: +3,5 °C entre octubre y enero. OMM: \"alta probabilidad\" de que sea el Niño más fuerte desde 1950. **OMM (3 dic): pico en diciembre-enero, +3,6 °C de promedio para diciembre-febrero y hasta +3,8 °C en enero.**",
+    "fuente": "[NOAA NMME](https://ftp.cpc.ncep.noaa.gov/NMME/realtime_anom/ENSMEAN/2026110800/) · [Infobae](https://www.infobae.com/america/medio-ambiente/2026/10/22/el-nino-podria-alcanzar-una-intensidad-sin-precedentes-la-advertencia-de-la-argentina-que-dirige-la-organizacion-meteorologica-mundial/) · [La Nación (Paraguay), OMM, 3 dic](https://www.lanacion.com.py/mundo/2026/12/03/onu-advierte-que-el-nino-sera-el-mas-intenso-desde-1950-y-persistira-hasta-mayo-de-2027/)"
    },
    {
     "label": "Índice relativo (RONI)",
@@ -5847,7 +5959,7 @@
    {
     "label": "Duración",
     "valor": "hasta abril-junio 2027",
-    "nota": "CIIFEN: más de 95% de que siga muy fuerte hasta enero. NOAA prevé volver a neutral entre abril y junio de 2027. **ENFEN (30 nov, N° 21-2026): muy fuerte en el Pacífico central hasta febrero y neutral hacia junio de 2027; el Niño costero se debilitaría gradualmente hasta julio.** Modelos de NOAA (8 nov): sobre +2 °C hasta marzo y neutral hacia julio de 2027. **NOAA (12 nov):** seguirá fortaleciéndose y empezará a debilitarse a comienzos de 2027.",
+    "nota": "CIIFEN: más de 95% de que siga muy fuerte hasta enero. NOAA prevé volver a neutral entre abril y junio de 2027. **ENFEN (30 nov, N° 21-2026): muy fuerte en el Pacífico central hasta febrero y neutral hacia junio de 2027; el Niño costero se debilitaría gradualmente hasta julio.** Modelos de NOAA (8 nov): sobre +2 °C hasta marzo y neutral hacia julio de 2027. **NOAA (12 nov):** seguirá fortaleciéndose y empezará a debilitarse a comienzos de 2027. **OMM (3 dic): casi 100% de que siga hasta marzo, 90% en febrero-abril y 80% en marzo-mayo de 2027.**",
     "fuente": "[RPP, 13 nov](https://rpp.pe/peru/actualidad/enfen-alerta-que-el-nino-costero-se-extenderia-hasta-inicios-del-invierno-de-2027-noticia-1717743) · [Infobae](https://www.infobae.com/america/medio-ambiente/2026/10/22/que-regiones-de-america-latina-enfrentan-mas-riesgo-de-sequias-e-inundaciones-segun-el-director-del-centro-internacional-para-la-investigacion-del-fenomeno-de-el-nino/) · [ENFEN, Comunicado N° 19-2026](https://enfen.imarpe.gob.pe/2026/10/30/comunicado-oficial-enfen-n19-2026/)"
    },
    {
@@ -5915,9 +6027,9 @@
    },
    {
     "label": "Organización Meteorológica Mundial",
-    "valor": "+3,7 a +3,8 °C",
-    "nota": "Anomalía prevista para octubre-diciembre y pico de noviembre a enero; el récord trimestral previo es +2,6 °C.",
-    "fuente": "[OMM](https://wmo.int/es/media/news/las-temperaturas-de-la-superficie-del-mar-indican-el-fortalecimiento-de-el-nino)"
+    "valor": "+3,6 °C",
+    "nota": "Boletín del 3 de diciembre: **el Niño más intenso desde 1950**, con un pico en diciembre-enero y una anomalía media récord de **+3,6 °C para diciembre-febrero** (hasta +3,8 °C en enero); casi 100% de probabilidad de que siga hasta marzo y 80% en marzo-mayo de 2027. FAO y PMA advierten 49 millones de personas más en inseguridad alimentaria aguda hacia fines de 2027.",
+    "fuente": "[La Nación (Paraguay), OMM, 3 dic](https://www.lanacion.com.py/mundo/2026/12/03/onu-advierte-que-el-nino-sera-el-mas-intenso-desde-1950-y-persistira-hasta-mayo-de-2027/) · [ABC Color, 3 dic](https://www.abc.com.py/internacionales/2026/12/03/expertos-alertan-que-el-nino-ligado-a-altas-temperaturas-continuara-al-menos-hasta-marzo/)"
    },
    {
     "label": "Temperatura global (Copernicus)",
@@ -5943,15 +6055,15 @@
     "pais": "Perú",
     "region": "Sudamérica",
     "tipo": "lluvia",
-    "texto": "El ENFEN mantiene la Alerta de **Niño costero** con magnitud \"extraordinaria\" hasta febrero de 2027, fuerte hasta mayo y duración hasta julio (Comunicado N° 21-2026, 30 nov; el próximo sale el 14 de diciembre). **Lluvias extremas en Piura y Tumbes**: hasta 143 mm en un día, más de 2.000 familias afectadas en la ciudad de Piura y nivel de peligro rojo del COEN. Se suspendió la primera temporada de anchoveta en el norte-centro y hay emergencia en 707 distritos por riesgo de escasez de agua. El 21 y 22 de octubre llegaron las primeras lluvias fuertes a Tumbes, con aniegos y quebradas activadas. Hasta la semana 41 el país suma **más de 13.000 casos de leptospirosis y 50 muertes**, una cifra histórica, y más de 76.000 casos de dengue con 81 muertes. El **2 de noviembre** las lluvias dejaron bajo el agua el asentamiento **Puerto Perú, en Tumbes**, y el COEN emitió aviso rojo por lluvias intensas en 11 provincias del norte. El Senamhi advierte que lo peor de las lluvias todavía no llegó. El 3 de noviembre el Gobierno declaró **emergencia por 60 días en distritos de 24 departamentos y el Callao** por el peligro inminente de lluvias intensas asociadas a El Niño (Decreto Supremo 149-2026-PCM). El 22 de noviembre el río Tumbes llevaba 890 m³/s, cerca del umbral rojo, con 15 centros poblados expuestos. El **24 de noviembre** el río Tumbes pasó el umbral naranja en la estación El Tigre (811,93 m³/s) y el Ministerio de Desarrollo Agrario habló de un caudal inédito en un siglo; **Piura fue declarada en emergencia** por lluvias de hasta 134 mm en Tambogrande, y el Comando FEN alertó por cinco días de lluvias en el norte (25 al 29). El próximo comunicado del ENFEN sale el 30 de noviembre. **Lluvias de 117 a 143 mm en 24 horas en Piura** (26-28 nov), una muerta, unas 2.000 familias afectadas y, en Tumbes, 324 damnificados; 893 distritos en emergencia (30 nov).",
-    "fuente": "[Infobae Perú, 1 dic](https://www.infobae.com/peru/2026/12/01/el-enfen-mantiene-alerta-por-el-nino-costero-extraordinario-hasta-febrero-de-2027-y-preve-mas-lluvias/) · [Infobae Perú, 30 nov](https://www.infobae.com/peru/2026/11/30/lluvias-extremas-en-tumbes-y-piura-en-vivo-ultimas-noticias-del-senamhi-sobre-la-emergencia-en-la-costa-norte-por-el-nino/) · [Infobae Perú, 25 nov](https://www.infobae.com/peru/2026/11/25/fenomeno-el-nino-se-adelanta-en-el-norte-del-peru-rio-tumbes-llega-a-un-caudal-que-no-se-veia-hace-un-siglo/) · [Infobae Perú, 26 nov](https://www.infobae.com/peru/2026/11/26/comando-fen-pone-en-alerta-al-norte-peruano-por-cinco-dias-de-lluvias/) · [El Búho, 25 nov](https://elbuho.pe/2026/11/piura-en-estado-de-emergencia-por-lluvias-inundaciones-activacion-de-quebradas-altas-temperaturas-y-dengue/) · [Canal N](https://canaln.pe/amp/actualidad/enfen-nino-costero-se-extendera-hasta-mediados-otono-2027-n495035) · [Emol](https://www.emol.com/noticias/Internacional/2026/10/16/1214258/el-nino-efectos-paises-sudamerica.html) · [Infobae, 22 oct](https://www.infobae.com/peru/2026/10/22/fuertes-lluvias-por-el-nino-ya-sacuden-la-frontera-entre-peru-y-ecuador-aniegos-rios-desbordados-y-tormenta/) · [Infobae, 28 oct](https://www.infobae.com/peru/2026/10/28/leptospirosis-alcanza-cifras-historicas-en-peru-y-el-dengue-se-dispara-ante-el-nino-estamos-ante-las-peores-epidemias/) · [Infobae, 2 nov](https://www.infobae.com/peru/2026/11/02/emergencia-en-el-norte-del-peru-lluvias-dejan-bajo-el-agua-a-puerto-peru-en-tumbes-cerca-de-la-frontera-con-ecuador/) · [La República, 2 nov](https://larepublica.pe/sociedad/2026/11/02/peru-podria-tener-inundaciones-como-ecuador-especialista-del-senamhi-advierte-lluvias-de-mas-de-200-mm-en-horas-106360) · [Infobae, 3 nov](https://www.infobae.com/peru/2026/11/03/peru-en-alerta-por-el-nino-declaran-emergencia-por-60-dias-ante-el-riesgo-de-lluvias-intensas-en-25-regiones/) · [La República, 22 nov](https://larepublica.pe/sociedad/2026/11/22/tumbes-bajo-alerta-por-lluvias-intensas-rio-alcanza-890-ms-y-pone-en-riesgo-a-15-centros-poblados-2058320) · [ENFEN, Comunicado N° 20-2026](https://www.gob.pe/institucion/senamhi/informes-publicaciones/8827660-comunicado-oficial-enfen-n-20-2026) · [Infobae Perú, 30 nov](https://www.infobae.com/peru/2026/11/30/el-papa-leon-xiv-expresa-solidaridad-con-las-familias-afectadas-por-las-inundaciones-en-el-norte-de-peru/)"
+    "texto": "**2 de diciembre:** el Senamhi mantiene alerta roja del 3 al 5 de diciembre en la costa norte (Tumbes y Piura) y se esperan otros dos períodos críticos de lluvia en diciembre. El ENFEN mantiene la Alerta de **Niño costero** con magnitud \"extraordinaria\" hasta febrero de 2027, fuerte hasta mayo y duración hasta julio (Comunicado N° 21-2026, 30 nov; el próximo sale el 14 de diciembre). **Lluvias extremas en Piura y Tumbes**: hasta 143 mm en un día, más de 2.000 familias afectadas en la ciudad de Piura y nivel de peligro rojo del COEN. Se suspendió la primera temporada de anchoveta en el norte-centro y hay emergencia en 707 distritos por riesgo de escasez de agua. El 21 y 22 de octubre llegaron las primeras lluvias fuertes a Tumbes, con aniegos y quebradas activadas. Hasta la semana 41 el país suma **más de 13.000 casos de leptospirosis y 50 muertes**, una cifra histórica, y más de 76.000 casos de dengue con 81 muertes. El **2 de noviembre** las lluvias dejaron bajo el agua el asentamiento **Puerto Perú, en Tumbes**, y el COEN emitió aviso rojo por lluvias intensas en 11 provincias del norte. El Senamhi advierte que lo peor de las lluvias todavía no llegó. El 3 de noviembre el Gobierno declaró **emergencia por 60 días en distritos de 24 departamentos y el Callao** por el peligro inminente de lluvias intensas asociadas a El Niño (Decreto Supremo 149-2026-PCM). El 22 de noviembre el río Tumbes llevaba 890 m³/s, cerca del umbral rojo, con 15 centros poblados expuestos. El **24 de noviembre** el río Tumbes pasó el umbral naranja en la estación El Tigre (811,93 m³/s) y el Ministerio de Desarrollo Agrario habló de un caudal inédito en un siglo; **Piura fue declarada en emergencia** por lluvias de hasta 134 mm en Tambogrande, y el Comando FEN alertó por cinco días de lluvias en el norte (25 al 29). El próximo comunicado del ENFEN sale el 30 de noviembre. **Lluvias de 117 a 143 mm en 24 horas en Piura** (26-28 nov), una muerta, unas 2.000 familias afectadas y, en Tumbes, 324 damnificados; 893 distritos en emergencia (30 nov).",
+    "fuente": "[La República, 2 dic](https://larepublica.pe/sociedad/2026/12/02/lluvias-intensas-en-el-norte-del-peru-y-ecuador-advierten-tres-periodos-criticos-durante-diciembre-por-el-nino-89990) · [Infobae Perú, 1 dic](https://www.infobae.com/peru/2026/12/01/el-enfen-mantiene-alerta-por-el-nino-costero-extraordinario-hasta-febrero-de-2027-y-preve-mas-lluvias/) · [Infobae Perú, 30 nov](https://www.infobae.com/peru/2026/11/30/lluvias-extremas-en-tumbes-y-piura-en-vivo-ultimas-noticias-del-senamhi-sobre-la-emergencia-en-la-costa-norte-por-el-nino/) · [Infobae Perú, 25 nov](https://www.infobae.com/peru/2026/11/25/fenomeno-el-nino-se-adelanta-en-el-norte-del-peru-rio-tumbes-llega-a-un-caudal-que-no-se-veia-hace-un-siglo/) · [Infobae Perú, 26 nov](https://www.infobae.com/peru/2026/11/26/comando-fen-pone-en-alerta-al-norte-peruano-por-cinco-dias-de-lluvias/) · [El Búho, 25 nov](https://elbuho.pe/2026/11/piura-en-estado-de-emergencia-por-lluvias-inundaciones-activacion-de-quebradas-altas-temperaturas-y-dengue/) · [Canal N](https://canaln.pe/amp/actualidad/enfen-nino-costero-se-extendera-hasta-mediados-otono-2027-n495035) · [Emol](https://www.emol.com/noticias/Internacional/2026/10/16/1214258/el-nino-efectos-paises-sudamerica.html) · [Infobae, 22 oct](https://www.infobae.com/peru/2026/10/22/fuertes-lluvias-por-el-nino-ya-sacuden-la-frontera-entre-peru-y-ecuador-aniegos-rios-desbordados-y-tormenta/) · [Infobae, 28 oct](https://www.infobae.com/peru/2026/10/28/leptospirosis-alcanza-cifras-historicas-en-peru-y-el-dengue-se-dispara-ante-el-nino-estamos-ante-las-peores-epidemias/) · [Infobae, 2 nov](https://www.infobae.com/peru/2026/11/02/emergencia-en-el-norte-del-peru-lluvias-dejan-bajo-el-agua-a-puerto-peru-en-tumbes-cerca-de-la-frontera-con-ecuador/) · [La República, 2 nov](https://larepublica.pe/sociedad/2026/11/02/peru-podria-tener-inundaciones-como-ecuador-especialista-del-senamhi-advierte-lluvias-de-mas-de-200-mm-en-horas-106360) · [Infobae, 3 nov](https://www.infobae.com/peru/2026/11/03/peru-en-alerta-por-el-nino-declaran-emergencia-por-60-dias-ante-el-riesgo-de-lluvias-intensas-en-25-regiones/) · [La República, 22 nov](https://larepublica.pe/sociedad/2026/11/22/tumbes-bajo-alerta-por-lluvias-intensas-rio-alcanza-890-ms-y-pone-en-riesgo-a-15-centros-poblados-2058320) · [ENFEN, Comunicado N° 20-2026](https://www.gob.pe/institucion/senamhi/informes-publicaciones/8827660-comunicado-oficial-enfen-n-20-2026) · [Infobae Perú, 30 nov](https://www.infobae.com/peru/2026/11/30/el-papa-leon-xiv-expresa-solidaridad-con-las-familias-afectadas-por-las-inundaciones-en-el-norte-de-peru/)"
    },
    {
     "pais": "Ecuador",
     "region": "Sudamérica",
     "tipo": "lluvia",
-    "texto": "Alerta roja desde el 29 de agosto: la Secretaría de Gestión de Riesgos contaba **135.865 personas afectadas, 35 muertos y 23 heridos al 29 de noviembre** (63.657 afectados solo en noviembre), 36.056 viviendas afectadas y 130 destruidas en 2.323 eventos en las 24 provincias. **El aeropuerto de Guayaquil acumuló 529,5 mm en noviembre** (media mensual: 22,2 mm; noviembre de 1997: 549,4 mm). El CN-ERFEN habla de \"fase madura\" del evento.",
-    "fuente": "[Infobae (SGR, informe N° 114), 30 nov](https://www.infobae.com/america/america-latina/2026/11/30/el-nino-alcanzo-su-fase-madura-en-ecuador-y-cientificos-advierten-que-las-lluvias-podrian-intensificarse-en-2027/) · [Infobae, 22 nov](https://www.infobae.com/america/america-latina/2026/11/22/ecuador-frente-a-un-nuevo-fenomeno-de-el-nino-que-cambio-desde-la-catastrofe-de-1997-y-por-que-el-pais-sigue-siendo-vulnerable/) · [El Diario (Ecuador), 17 nov](https://www.eldiario.ec/ecuador/lluvias-en-ecuador-dejan-14-muertos-y-mas-de-77500-personas-perjudicadas-17112026/) · [Infobae (EFE), 27 oct](https://www.infobae.com/america/agencias/2026/10/27/suben-a-cuatro-los-muertos-por-el-nino-en-ecuador-con-miles-de-viviendas-danadas/) · [La República, 27 oct](https://larepublica.pe/mundo/2026/10/27/fuertes-lluvias-inundaron-mas-de-80-zonas-de-guayaquil-y-causaron-su-colapso-en-medio-de-la-alerta-por-el-nino-1612521) · [El Diario, 27 oct](https://www.eldiario.ec/ecuador/el-nino-deja-mas-de-60-millones-en-perdidas-agricolas-cuales-son-las-provincias-mas-afectadas-27102026/) · [El Comercio, 23 oct](https://www.elcomercio.com/actualidad/ecuador/fenomeno-el-nino-entra-en-su-fase-de-mayor-intensidad-en-ecuador-2026/) · [Infobae (EFE), 2 nov](https://www.infobae.com/america/agencias/2026/11/02/un-fallecido-en-guayaquil-por-inundaciones-derivadas-de-las-lluvias-de-el-nino-en-ecuador/) · [IFM Noticias, 29 nov](https://ifmnoticias.com/mundo/ecuador-elige-a-sus-autoridades-locales-bajo-las-lluvias-de-el-nino-con-34-recin/)"
+    "texto": "**2 de diciembre:** la cifra subió a **36 muertos**, con más de 33.300 familias afectadas, 147 viviendas destruidas, 57 puentes dañados y 20 ríos o esteros desbordados en Guayas y Los Ríos; desfogue controlado de 750 a 950 m³/s desde Daule-Peripa. Alerta roja desde el 29 de agosto: la Secretaría de Gestión de Riesgos contaba **135.865 personas afectadas, 35 muertos y 23 heridos al 29 de noviembre** (63.657 afectados solo en noviembre), 36.056 viviendas afectadas y 130 destruidas en 2.323 eventos en las 24 provincias. **El aeropuerto de Guayaquil acumuló 529,5 mm en noviembre** (media mensual: 22,2 mm; noviembre de 1997: 549,4 mm). El CN-ERFEN habla de \"fase madura\" del evento.",
+    "fuente": "[Primicias, 2 dic](https://www.primicias.ec/sociedad/lluvias-ecuador-2diciembre-inundaciones-daule-loja-clima-fenomeno-nino-138533/) · [Infobae (SGR, informe N° 114), 30 nov](https://www.infobae.com/america/america-latina/2026/11/30/el-nino-alcanzo-su-fase-madura-en-ecuador-y-cientificos-advierten-que-las-lluvias-podrian-intensificarse-en-2027/) · [Infobae, 22 nov](https://www.infobae.com/america/america-latina/2026/11/22/ecuador-frente-a-un-nuevo-fenomeno-de-el-nino-que-cambio-desde-la-catastrofe-de-1997-y-por-que-el-pais-sigue-siendo-vulnerable/) · [El Diario (Ecuador), 17 nov](https://www.eldiario.ec/ecuador/lluvias-en-ecuador-dejan-14-muertos-y-mas-de-77500-personas-perjudicadas-17112026/) · [Infobae (EFE), 27 oct](https://www.infobae.com/america/agencias/2026/10/27/suben-a-cuatro-los-muertos-por-el-nino-en-ecuador-con-miles-de-viviendas-danadas/) · [La República, 27 oct](https://larepublica.pe/mundo/2026/10/27/fuertes-lluvias-inundaron-mas-de-80-zonas-de-guayaquil-y-causaron-su-colapso-en-medio-de-la-alerta-por-el-nino-1612521) · [El Diario, 27 oct](https://www.eldiario.ec/ecuador/el-nino-deja-mas-de-60-millones-en-perdidas-agricolas-cuales-son-las-provincias-mas-afectadas-27102026/) · [El Comercio, 23 oct](https://www.elcomercio.com/actualidad/ecuador/fenomeno-el-nino-entra-en-su-fase-de-mayor-intensidad-en-ecuador-2026/) · [Infobae (EFE), 2 nov](https://www.infobae.com/america/agencias/2026/11/02/un-fallecido-en-guayaquil-por-inundaciones-derivadas-de-las-lluvias-de-el-nino-en-ecuador/) · [IFM Noticias, 29 nov](https://ifmnoticias.com/mundo/ecuador-elige-a-sus-autoridades-locales-bajo-las-lluvias-de-el-nino-con-34-recin/)"
    },
    {
     "pais": "Colombia",
@@ -5971,8 +6083,8 @@
     "pais": "Paraguay",
     "region": "Sudamérica",
     "tipo": "lluvia",
-    "texto": "Crecida del Paraná: más de 600 familias evacuadas en Alto Paraná, Misiones, Ñeembucú e Itapúa; en Ciudad del Este, una muerte. Itaipú y Yacyretá abrieron compuertas. El río Paraguay subió más de un metro en Asunción en 15 días. El 22 de octubre se informaron más de 3.300 evacuados en Ayolas. El río Paraguay tocó **3,02 m en Asunción el 26 de octubre** y desde entonces baja: 2,57 m el 2 de noviembre.",
-    "fuente": "[Emol](https://www.emol.com/noticias/Internacional/2026/10/16/1214258/el-nino-efectos-paises-sudamerica.html) · [ABC Color](https://www.abc.com.py/nacionales/2026/10/19/el-rio-paraguay-casi-llega-a-los-tres-metros-en-la-bahia-de-asuncion/) · [RDN, 22 oct](https://www.rdn.com.py/2026/10/22/el-nino-provoca-inundaciones-en-paraguay-y-fenomenos-extremos-en-el-mundo) · [ABC Color, 2 nov](https://www.abc.com.py/clima/2026/11/02/el-rio-paraguay-baja-otros-nueve-centimetros-en-la-bahia-de-asuncion/)"
+    "texto": "**2 de diciembre:** el río Paraguay pasó la cota de alerta en Asunción (**4,25 m**, contra 1,73 m el 18 de noviembre) y sigue subiendo; unas 40 familias evacuadas en la Chacarita. Crecida del Paraná: más de 600 familias evacuadas en Alto Paraná, Misiones, Ñeembucú e Itapúa; en Ciudad del Este, una muerte. Itaipú y Yacyretá abrieron compuertas. El río Paraguay subió más de un metro en Asunción en 15 días. El 22 de octubre se informaron más de 3.300 evacuados en Ayolas. El río Paraguay tocó **3,02 m en Asunción el 26 de octubre** y desde entonces baja: 2,57 m el 2 de noviembre.",
+    "fuente": "[HOY (Paraguay), 2 dic](https://www.hoy.com.py/nacionales/2026/12/02/el-rio-paraguay-esta-en-nivel-de-alerta-en-asuncion-y-preven-inundaciones) · [Emol](https://www.emol.com/noticias/Internacional/2026/10/16/1214258/el-nino-efectos-paises-sudamerica.html) · [ABC Color](https://www.abc.com.py/nacionales/2026/10/19/el-rio-paraguay-casi-llega-a-los-tres-metros-en-la-bahia-de-asuncion/) · [RDN, 22 oct](https://www.rdn.com.py/2026/10/22/el-nino-provoca-inundaciones-en-paraguay-y-fenomenos-extremos-en-el-mundo) · [ABC Color, 2 nov](https://www.abc.com.py/clima/2026/11/02/el-rio-paraguay-baja-otros-nueve-centimetros-en-la-bahia-de-asuncion/)"
    },
    {
     "pais": "Uruguay",
@@ -6475,7 +6587,7 @@
    {
     "titulo": "Fondos nacionales para El Niño",
     "estado": "no_encontrado",
-    "texto": "**No se registra ninguna transferencia nacional destinada a prevenir o atender El Niño.** El Plan ENOS no tiene presupuesto, y según el vocero presidencial la responsabilidad principal es de provincias y municipios, mientras que la Nación \"solo está obligada a dar apoyo\". [Infocielo](https://www.infocielo.com/politica-y-economia/el-nino-nacion-niega-responsabilidades-ante-una-eventual-emergencia-mientras-miles-de-millones-del-fondo-hidrico-sigue-en-un-plazo-fijo) Sí hubo Aportes del Tesoro Nacional (ATN) por emergencias climáticas: **$20.000 M a Tucumán** (acreditados en diciembre de 2025, para obras de prevención de inundaciones del Plan Pre Lluvia) [La Papa](https://lapapa.com.ar/nota/17746/nacion-giro-20000-millones-a-tucuman-para-prevenir-inundaciones); **$8.000 M a Santa Fe** (mayo y agosto de 2026, por las lluvias en el norte provincial; la Provincia aclaró que no son para El Niño) [El Litoral](https://www.ellitoral.com/politica/santafe-decreto1771-atn-maximilianopullaro-fabianbastia-emergenciaclimatica-aportestesoronacional_0_U0YxCx63PR.html); y **$3.000 M a Corrientes** (enero de 2026, por inundaciones en tres municipios) [Perfil](https://www.perfil.com/noticias/economia/corrientes-recibio-casi-la-cuarta-parte-del-total-de-los-atn-ejecutados-en-2026.phtml). Los ATN son discrecionales: no tienen criterios de reparto fijados por ley. Entre enero y septiembre de 2026 nueve distritos no recibieron ninguno, entre ellos Buenos Aires y Formosa; en septiembre se repartieron $33.000 M entre siete provincias sin destino informado. [BAE Negocios](https://www.baenegocios.com/economia/con-el-presupuesto-en-juego-el-gobierno-repartio-33-000-millones-en-septiembre-a-siete-provincias/) **Reclamos:** Buenos Aires pidió que el Fondo Hídrico se reparta si no se usa en obras; Salta reclamó por haber quedado afuera del Plan ENOS [Cuarto Poder](https://cuartopodersalta.com.ar/salta-quedo-afuera-del-plan-nacional-de-asistencia-frente-al-supernino/); Corrientes pidió un fondo nacional permanente para obras contra inundaciones y sequías. [Examedia](https://examedia.com.ar/portada/post/88110235) El 24 de octubre se confirmó que el Plan ENOS no incluye fondos nacionales propios: el esquema es municipio, provincia y Nación como complemento; Chaco gestiona recursos extraordinarios. [El Argentino Diario](https://elargentinodiario.com.ar/politica/24/10/2026/inundaciones-en-chaco-el-plan-del-gobierno-contra-el-nino-no-incluye-fondos-propios/) El 3 de noviembre Unión por la Patria presentó en Diputados un proyecto para transferir por única vez **el 50% de los ATN no distribuidos (unos $1,1 billones, sobre un saldo de alrededor de $2,2 billones según el bloque)**: 25% en partes iguales y 75% por coparticipación, para prevención y respuesta frente a El Niño. Es un proyecto, no un fondo aprobado. [Parlamentario, 3 nov](https://www.parlamentario.com/2026/11/03/up-propone-distribuir-11-billones-de-los-atn-acumulados-para-afrontar-los-efectos-del-fenomeno-el-nino/) **Noviembre:** a comienzos de mes Nación giró ATN a cuatro provincias afectadas por la crecida —**Chaco $4.000 M, Corrientes $3.500 M, Entre Ríos $3.000 M y Misiones $3.000 M**— según datos de la DNAP relevados por Politikon Chaco; no se informó su destino ni se los vinculó con El Niño, y en octubre no hubo giros. [Perfil, 4 nov](https://www.perfil.com/nea/cuales-son-las-cuatro-provincias-que-recibieron-atn-en-el-inicio-de-noviembre-aLotV1z17Bec) **26 de noviembre:** la Resolución 1217/2026 reforzó con **$59.330 M** el sistema de bomberos voluntarios y emergencias ($46.278 M para 1.076 asociaciones y **$1.186,6 M para la AFE**, entre otros destinos); la norma no menciona El Niño, por eso no entra en la suma de fondos. [Infobae](https://www.infobae.com/politica/2026/11/26/el-gobierno-envio-un-refuerzo-de-casi-60-mil-millones-para-los-cuarteles-de-bomberos-y-el-sistema-de-emergencias/) **26 de noviembre:** según el informe del jefe de Gabinete, Diego Santilli, al Senado, los pedidos de ATN de **Buenos Aires ($100.000 M, 11 de noviembre), Entre Ríos ($10.000 M) y Corrientes ($5.000 M en ATN, 14 de octubre)** para afrontar El Niño figuran **\"sin curso\"** (en el año suman $202.000 M sin curso, con pedidos de Misiones, San Juan, Santa Fe, La Pampa y Jujuy). Nación aclaró que \"sin curso\" no impide que luego se otorgue un ATN por el mismo concepto. Hasta el 17 de noviembre se otorgaron **$79.500 M en ATN a ocho provincias** (Misiones 28.000, Salta 18.000, San Juan 10.000, Santa Fe 8.000, Corrientes 6.500, Chaco 4.000, Entre Ríos 3.000 y Santa Cruz 2.000), **ninguno destinado a El Niño**; Buenos Aires no recibió. Hacienda reiteró que el Plan ENOS \"no tiene un presupuesto propio asignado\". [La Nación, 26 nov](https://www.lanacion.com.ar/economia/campo/el-nino-tres-provincias-pidieron-115000-millones-al-gobierno-para-afrontar-el-fenomeno-climatico-nid26112026/)"
+    "texto": "**No se registra ninguna transferencia nacional destinada a prevenir o atender El Niño.** El Plan ENOS no tiene presupuesto, y según el vocero presidencial la responsabilidad principal es de provincias y municipios, mientras que la Nación \"solo está obligada a dar apoyo\". [Infocielo](https://www.infocielo.com/politica-y-economia/el-nino-nacion-niega-responsabilidades-ante-una-eventual-emergencia-mientras-miles-de-millones-del-fondo-hidrico-sigue-en-un-plazo-fijo) Sí hubo Aportes del Tesoro Nacional (ATN) por emergencias climáticas: **$20.000 M a Tucumán** (acreditados en diciembre de 2025, para obras de prevención de inundaciones del Plan Pre Lluvia) [La Papa](https://lapapa.com.ar/nota/17746/nacion-giro-20000-millones-a-tucuman-para-prevenir-inundaciones); **$8.000 M a Santa Fe** (mayo y agosto de 2026, por las lluvias en el norte provincial; la Provincia aclaró que no son para El Niño) [El Litoral](https://www.ellitoral.com/politica/santafe-decreto1771-atn-maximilianopullaro-fabianbastia-emergenciaclimatica-aportestesoronacional_0_U0YxCx63PR.html); y **$3.000 M a Corrientes** (enero de 2026, por inundaciones en tres municipios) [Perfil](https://www.perfil.com/noticias/economia/corrientes-recibio-casi-la-cuarta-parte-del-total-de-los-atn-ejecutados-en-2026.phtml). Los ATN son discrecionales: no tienen criterios de reparto fijados por ley. Entre enero y septiembre de 2026 nueve distritos no recibieron ninguno, entre ellos Buenos Aires y Formosa; en septiembre se repartieron $33.000 M entre siete provincias sin destino informado. [BAE Negocios](https://www.baenegocios.com/economia/con-el-presupuesto-en-juego-el-gobierno-repartio-33-000-millones-en-septiembre-a-siete-provincias/) **Reclamos:** Buenos Aires pidió que el Fondo Hídrico se reparta si no se usa en obras; Salta reclamó por haber quedado afuera del Plan ENOS [Cuarto Poder](https://cuartopodersalta.com.ar/salta-quedo-afuera-del-plan-nacional-de-asistencia-frente-al-supernino/); Corrientes pidió un fondo nacional permanente para obras contra inundaciones y sequías. [Examedia](https://examedia.com.ar/portada/post/88110235) El 24 de octubre se confirmó que el Plan ENOS no incluye fondos nacionales propios: el esquema es municipio, provincia y Nación como complemento; Chaco gestiona recursos extraordinarios. [El Argentino Diario](https://elargentinodiario.com.ar/politica/24/10/2026/inundaciones-en-chaco-el-plan-del-gobierno-contra-el-nino-no-incluye-fondos-propios/) El 3 de noviembre Unión por la Patria presentó en Diputados un proyecto para transferir por única vez **el 50% de los ATN no distribuidos (unos $1,1 billones, sobre un saldo de alrededor de $2,2 billones según el bloque)**: 25% en partes iguales y 75% por coparticipación, para prevención y respuesta frente a El Niño. Es un proyecto, no un fondo aprobado. [Parlamentario, 3 nov](https://www.parlamentario.com/2026/11/03/up-propone-distribuir-11-billones-de-los-atn-acumulados-para-afrontar-los-efectos-del-fenomeno-el-nino/) **Noviembre:** a comienzos de mes Nación giró ATN a cuatro provincias afectadas por la crecida —**Chaco $4.000 M, Corrientes $3.500 M, Entre Ríos $3.000 M y Misiones $3.000 M**— según datos de la DNAP relevados por Politikon Chaco; no se informó su destino ni se los vinculó con El Niño, y en octubre no hubo giros. [Perfil, 4 nov](https://www.perfil.com/nea/cuales-son-las-cuatro-provincias-que-recibieron-atn-en-el-inicio-de-noviembre-aLotV1z17Bec) **26 de noviembre:** la Resolución 1217/2026 reforzó con **$59.330 M** el sistema de bomberos voluntarios y emergencias ($46.278 M para 1.076 asociaciones y **$1.186,6 M para la AFE**, entre otros destinos); la norma no menciona El Niño, por eso no entra en la suma de fondos. [Infobae](https://www.infobae.com/politica/2026/11/26/el-gobierno-envio-un-refuerzo-de-casi-60-mil-millones-para-los-cuarteles-de-bomberos-y-el-sistema-de-emergencias/) **26 de noviembre:** según el informe del jefe de Gabinete, Diego Santilli, al Senado, los pedidos de ATN de **Buenos Aires ($100.000 M, 11 de noviembre), Entre Ríos ($10.000 M) y Corrientes ($5.000 M en ATN, 14 de octubre)** para afrontar El Niño figuran **\"sin curso\"** (en el año suman $202.000 M sin curso, con pedidos de Misiones, San Juan, Santa Fe, La Pampa y Jujuy). Nación aclaró que \"sin curso\" no impide que luego se otorgue un ATN por el mismo concepto. Hasta el 17 de noviembre se otorgaron **$79.500 M en ATN a ocho provincias** (Misiones 28.000, Salta 18.000, San Juan 10.000, Santa Fe 8.000, Corrientes 6.500, Chaco 4.000, Entre Ríos 3.000 y Santa Cruz 2.000), **ninguno destinado a El Niño**; Buenos Aires no recibió. Hacienda reiteró que el Plan ENOS \"no tiene un presupuesto propio asignado\". [La Nación, 26 nov](https://www.lanacion.com.ar/economia/campo/el-nino-tres-provincias-pidieron-115000-millones-al-gobierno-para-afrontar-el-fenomeno-climatico-nid26112026/) **CEPA (2 dic):** en 2026 los ATN suman **$199.500 millones repartidos entre 15 provincias** (contra $131.500 millones en el mismo período de 2025, todavía bajos en términos reales); no están destinados a El Niño. En noviembre, las transferencias automáticas cayeron 4% real interanual, con Entre Ríos (−6,3%), Chaco (−6,1%) y Corrientes (−6,0%) entre las más afectadas. [Perfil (CEPA), 2 dic](https://www.perfil.com/economia/el-gobierno-giro-menos-recursos-a-las-provincias-y-tensiona-el-balance-fiscal-de-los-gobernadores-aEsLM4L5UOVV)"
    },
    {
     "titulo": "Fondo Hídrico (Fondo Fiduciario de Infraestructura Hídrica)",
@@ -8698,6 +8810,10 @@
     {
      "t": "Prensa Mercosur, hacienda en islas santafesinas, 2 dic",
      "u": "https://prensamercosur.org/2026/12/02/fenomeno-de-el-nino-productores-cooperativos-advierten-por-la-dificultad-para-evacuar-la-hacienda-2/"
+    },
+    {
+     "t": "617.news, granizo en Mendoza (2 dic)",
+     "u": "https://617.news/temporal-en-mendoza-crece-la-preocupacion-por-los-danos-del-granizo-y-las-perdidas-agricolas/"
     }
    ]
   },
@@ -10303,6 +10419,10 @@
     {
      "t": "Examedia, cortes de luz en La Pampa, 2 dic",
      "u": "https://www.examedia.com.ar/portada/post/88344851"
+    },
+    {
+     "t": "Inforama, cortes de luz en Catamarca (2 dic)",
+     "u": "https://inforama.com.ar/servicios/2026/12/02/despues-de-mas-de-cinco-horas-sin-luz-ec-sapem-restablecio-el-servicio-en-algunos-sectores-y-trabaja-en-las-zonas-afectadas/"
     }
    ]
   },
@@ -10742,6 +10862,47 @@
     {
      "t": "Infobae Perú, ENFEN y lluvias, 1 dic",
      "u": "https://www.infobae.com/peru/2026/12/01/el-enfen-mantiene-alerta-por-el-nino-costero-extraordinario-hasta-febrero-de-2027-y-preve-mas-lluvias/"
+    }
+   ]
+  },
+  {
+   "grupo": "Ríos, evacuados y alertas (3 de diciembre)",
+   "items": [
+    {
+     "t": "Infobae, sudestada en el Río de la Plata (3 dic)",
+     "u": "https://www.infobae.com/sociedad/2026/12/03/sudestada-en-el-rio-de-la-plata-hay-varias-zonas-inundadas-y-advierten-que-el-agua-podria-superar-los-350-metros/"
+    },
+    {
+     "t": "Clorinda al Día, primeros evacuados en Formosa (2 dic)",
+     "u": "https://clorindaaldia.com/2026/12/02/primeros-evacuados-como-consecuencia-de-la-crecida-de-los-rios/"
+    },
+    {
+     "t": "HOY (Paraguay), río Paraguay en alerta en Asunción (2 dic)",
+     "u": "https://www.hoy.com.py/nacionales/2026/12/02/el-rio-paraguay-esta-en-nivel-de-alerta-en-asuncion-y-preven-inundaciones"
+    },
+    {
+     "t": "El Tribuno, cortes de luz por el temporal en Salta (2 dic)",
+     "u": "https://www.eltribuno.com/salta/2026-12-2-9-38-0-el-fuerte-temporal-provoco-cortes-de-luz-en-distintos-puntos-de-salta"
+    },
+    {
+     "t": "La Nación (Paraguay), boletín de la OMM (3 dic)",
+     "u": "https://www.lanacion.com.py/mundo/2026/12/03/onu-advierte-que-el-nino-sera-el-mas-intenso-desde-1950-y-persistira-hasta-mayo-de-2027/"
+    },
+    {
+     "t": "Perfil (CEPA), ATN y transferencias a provincias (2 dic)",
+     "u": "https://www.perfil.com/economia/el-gobierno-giro-menos-recursos-a-las-provincias-y-tensiona-el-balance-fiscal-de-los-gobernadores-aEsLM4L5UOVV"
+    },
+    {
+     "t": "Agrofy, alturas y pronóstico semanal del INA (2 dic)",
+     "u": "https://news.agrofy.com.ar/altura-de-los-rios/rio-parana"
+    },
+    {
+     "t": "La Nación, alertas del SMN para el jueves 3 de diciembre",
+     "u": "https://www.lanacion.com.ar/sociedad/hay-alerta-amarilla-por-tormentas-y-calor-extremo-para-este-jueves-3-de-noviembre-las-provincias-nid03122026/"
+    },
+    {
+     "t": "Primicias, lluvias en Ecuador (2 dic)",
+     "u": "https://www.primicias.ec/sociedad/lluvias-ecuador-2diciembre-inundaciones-daule-loja-clima-fenomeno-nino-138533/"
     }
    ]
   }
@@ -12767,10 +12928,10 @@
   "provs": [
    {
     "prov": "Chaco",
-    "fecha": "1 dic",
+    "fecha": "2 dic",
     "total": 1695,
-    "detalle": "**1.695 personas fuera de sus casas (592 hogares): 1.318 evacuadas y 377 autoevacuadas** según el parte del martes 1, sin cambios desde el sábado; **136 en los tres centros provinciales** (Kagiva, en Puerto Vilelas, 77; Antequera 32; San Pedro Pescador 27). Siguen en alerta naranja Barranqueras, Basail, Colonia Benítez, Isla del Cerrito y Puerto Vilelas, y en amarilla General Vedia, La Leonesa, Las Palmas, Puerto Bermejo, Puerto Eva Perón y Resistencia. El Paraná volvió a pasar la alerta en Barranqueras. Antes: 2.024 (25 nov).",
-    "fuente": "[La Voz del Chaco, 1 dic](https://www.diariolavozdelchaco.com/2026/12/01/el-parana-supero-los-6-metros-hay-1-695-personas-fuera-de-sus-hogares-y-rige-alerta-por-tormentas/) · [Diario Norte, 1 dic](https://www.diarionorte.com/337609-el-parana-supera-el-nivel-de-alerta-y-las-nuevas-lluvias-preocupan-a-las-zonas-riberenas) · [Diario Chaco, 30 nov](https://www.diariochaco.com/700872-emergencia-hidrica-1695-personas-siguen-evacuadas-y-11-localidades-continuan-bajo-alerta) · [Data Chaco, 28 nov](https://www.datachaco.com/655183-crecida-de-los-rios-hay-1695-evacuados-y-592-hogares-afectados-en-chaco) · [La Voz del Chaco, 28 nov](https://www.diariolavozdelchaco.com/2026/11/28/inundaciones-bajo-a-1-695-el-numero-de-evacuados-en-chaco/) · [Noticias del Paraná (APA), 25 nov](http://www.noticiasdelparana.com.ar/NuevaEdicion/2026/11/25/chaco-2-024-personas-continuan-evacuadas-por-la-emergencia-hidrica/) · [Diario Norte, 24 nov](https://www.diarionorte.com/337172-el-parana-bajo-otros-ocho-centimetros-pero-todavia-hay-2026-evacuados) · [Data Chaco, 21 nov](https://www.datachaco.com/654878-nuevo-parte-oficial-chaco-registra-2026-personas-evacuadas-y-mantiene-tres-localidades-bajo-alerta-roja) · [Data Chaco, 19 nov](https://www.datachaco.com/654788-crecida-de-los-rios-chaco-mantiene-2026-evacuados-y-tres-localidades-siguen-bajo-alerta-roja) · [Examedia (Data Chaco), 18 nov](https://examedia.com.ar/portada/post/88253680) · [Diario Norte, 14 nov](https://diarionorte.com/336617-el-parana-bajo-otros-cinco-centimetros-pero-aun-hay-2236-desplazados) · [Noticias de la Calle, 13 nov](https://www.noticiasdelacalle.com.ar/noticias/2026/11/13/207371-chaco-mantiene-mas-de-2200-evacuados-por-la-crecida-de-los-rios-y-tres-localidades-siguen-en-alerta-roja) · [Infobae, 13 nov](https://www.infobae.com/sociedad/2026/11/13/el-nino-diez-ciudades-del-litoral-continuan-con-el-agua-en-niveles-de-evacuacion-y-son-mas-de-4500-las-personas-afectadas/) · [Examedia (Data Chaco), 13 nov](https://examedia.com.ar/portada/post/88225679) · [Examedia (Data Chaco), 10 nov](https://examedia.com.ar/portada/post/88211893) · [La Voz del Chaco, 9 nov](https://www.diariolavozdelchaco.com/2026/11/09/emergencia-hidrica-aumentaron-a-2-242-los-evacuados-y-autoevacuados-en-chaco-pese-al-descenso-de-los-rios/) · [Charata Chaco, 7 nov](https://charatachaco.net/2026/11/07/sociedad/crecida-de-los-rios-en-chaco-evacuados-puerto-vilelas-noviembre-2026/) · [Examedia, 8 nov](https://examedia.com.ar/portada/post/88198091) · [La Voz del Chaco, 6 nov](https://www.diariolavozdelchaco.com/2026/11/06/emergencia-hidrica-el-parana-bajo-a-686-metros-pero-aumento-la-cantidad-de-personas-alojadas-en-refugios/) · [La Voz del Chaco, 3 nov](https://www.diariolavozdelchaco.com/2026/11/03/emergencia-hidrica-chaco-parana-paraguay-bermejo-3-noviembre/) · [La Voz del Chaco, 1 nov](https://www.diariolavozdelchaco.com/2026/11/01/emergencia-hidrica-en-chaco-continua-el-descenso-de-los-rios-y-se-mantienen-2-239-personas-evacuadas-y-autoevacuadas/) · [Diario Norte](https://www.diarionorte.com/335916-hay-2239-los-evacuados-en-el-chaco-y-tres-localidades-estan-en-alerta-roja-por-la-crecida-del-parana) · [Perfil, 29 oct](https://perfil.com/nea/inundaciones-en-chaco-2.239-personas-dejaron-sus-casas-por-la-crecida-de-los-rios-anGoB6g1QKvC)"
+    "detalle": "**1.695 personas fuera de sus casas (592 hogares): 1.318 evacuadas y 377 autoevacuadas** según el parte del miércoles 2, sin cambios desde el sábado; **136 en los tres centros provinciales** (Kagiva, en Puerto Vilelas, 77; Antequera 32; San Pedro Pescador 27). Siguen en alerta naranja Barranqueras, Basail, Colonia Benítez, Isla del Cerrito y Puerto Vilelas, y en amarilla General Vedia, La Leonesa, Las Palmas, Puerto Bermejo, Puerto Eva Perón y Resistencia. El Paraná volvió a pasar la alerta en Barranqueras. Antes: 2.024 (25 nov).",
+    "fuente": "[La Voz del Chaco, 2 dic](https://www.diariolavozdelchaco.com/2026/12/02/crecida-del-parana-emergencia-hidrica-en-chaco-altura-del-rio-evacuados/) · [La Voz del Chaco, 1 dic](https://www.diariolavozdelchaco.com/2026/12/01/el-parana-supero-los-6-metros-hay-1-695-personas-fuera-de-sus-hogares-y-rige-alerta-por-tormentas/) · [Diario Norte, 1 dic](https://www.diarionorte.com/337609-el-parana-supera-el-nivel-de-alerta-y-las-nuevas-lluvias-preocupan-a-las-zonas-riberenas) · [Diario Chaco, 30 nov](https://www.diariochaco.com/700872-emergencia-hidrica-1695-personas-siguen-evacuadas-y-11-localidades-continuan-bajo-alerta) · [Data Chaco, 28 nov](https://www.datachaco.com/655183-crecida-de-los-rios-hay-1695-evacuados-y-592-hogares-afectados-en-chaco) · [La Voz del Chaco, 28 nov](https://www.diariolavozdelchaco.com/2026/11/28/inundaciones-bajo-a-1-695-el-numero-de-evacuados-en-chaco/) · [Noticias del Paraná (APA), 25 nov](http://www.noticiasdelparana.com.ar/NuevaEdicion/2026/11/25/chaco-2-024-personas-continuan-evacuadas-por-la-emergencia-hidrica/) · [Diario Norte, 24 nov](https://www.diarionorte.com/337172-el-parana-bajo-otros-ocho-centimetros-pero-todavia-hay-2026-evacuados) · [Data Chaco, 21 nov](https://www.datachaco.com/654878-nuevo-parte-oficial-chaco-registra-2026-personas-evacuadas-y-mantiene-tres-localidades-bajo-alerta-roja) · [Data Chaco, 19 nov](https://www.datachaco.com/654788-crecida-de-los-rios-chaco-mantiene-2026-evacuados-y-tres-localidades-siguen-bajo-alerta-roja) · [Examedia (Data Chaco), 18 nov](https://examedia.com.ar/portada/post/88253680) · [Diario Norte, 14 nov](https://diarionorte.com/336617-el-parana-bajo-otros-cinco-centimetros-pero-aun-hay-2236-desplazados) · [Noticias de la Calle, 13 nov](https://www.noticiasdelacalle.com.ar/noticias/2026/11/13/207371-chaco-mantiene-mas-de-2200-evacuados-por-la-crecida-de-los-rios-y-tres-localidades-siguen-en-alerta-roja) · [Infobae, 13 nov](https://www.infobae.com/sociedad/2026/11/13/el-nino-diez-ciudades-del-litoral-continuan-con-el-agua-en-niveles-de-evacuacion-y-son-mas-de-4500-las-personas-afectadas/) · [Examedia (Data Chaco), 13 nov](https://examedia.com.ar/portada/post/88225679) · [Examedia (Data Chaco), 10 nov](https://examedia.com.ar/portada/post/88211893) · [La Voz del Chaco, 9 nov](https://www.diariolavozdelchaco.com/2026/11/09/emergencia-hidrica-aumentaron-a-2-242-los-evacuados-y-autoevacuados-en-chaco-pese-al-descenso-de-los-rios/) · [Charata Chaco, 7 nov](https://charatachaco.net/2026/11/07/sociedad/crecida-de-los-rios-en-chaco-evacuados-puerto-vilelas-noviembre-2026/) · [Examedia, 8 nov](https://examedia.com.ar/portada/post/88198091) · [La Voz del Chaco, 6 nov](https://www.diariolavozdelchaco.com/2026/11/06/emergencia-hidrica-el-parana-bajo-a-686-metros-pero-aumento-la-cantidad-de-personas-alojadas-en-refugios/) · [La Voz del Chaco, 3 nov](https://www.diariolavozdelchaco.com/2026/11/03/emergencia-hidrica-chaco-parana-paraguay-bermejo-3-noviembre/) · [La Voz del Chaco, 1 nov](https://www.diariolavozdelchaco.com/2026/11/01/emergencia-hidrica-en-chaco-continua-el-descenso-de-los-rios-y-se-mantienen-2-239-personas-evacuadas-y-autoevacuadas/) · [Diario Norte](https://www.diarionorte.com/335916-hay-2239-los-evacuados-en-el-chaco-y-tres-localidades-estan-en-alerta-roja-por-la-crecida-del-parana) · [Perfil, 29 oct](https://perfil.com/nea/inundaciones-en-chaco-2.239-personas-dejaron-sus-casas-por-la-crecida-de-los-rios-anGoB6g1QKvC)"
    },
    {
     "prov": "Corrientes",
@@ -12802,10 +12963,10 @@
    },
    {
     "prov": "Formosa",
-    "fecha": "—",
+    "fecha": "2 dic",
     "total": null,
-    "detalle": "Sin cifra de evacuados hallada.",
-    "fuente": ""
+    "detalle": "**Primeros evacuados de esta crecida: unas cinco familias en el Km 11 de Puerto Pilcomayo (Clorinda)**, por la suba del río Paraguay. No hay cifra oficial de personas. La provincia empezó a cerrar las compuertas de su defensa.",
+    "fuente": "[Clorinda al Día, 2 dic](https://clorindaaldia.com/2026/12/02/primeros-evacuados-como-consecuencia-de-la-crecida-de-los-rios/)"
    },
    {
     "prov": "Neuquén",
@@ -12949,6 +13110,10 @@
     ],
     [
      "2026-12-01",
+     1695
+    ],
+    [
+     "2026-12-02",
      1695
     ]
    ],
@@ -13106,83 +13271,23 @@
   "serie_fuente": "Corrientes, según Defensa Civil citada por [Perfil](https://www.perfil.com/noticias/amp/nea/crecida-del-rio-parana-supero-los-6-metros-en-la-capital-y-ya-hay-222-evacuados-en-corrientes.phtml), [Elonce](https://www.elonce.com/uid-889713), [Elonce](https://www.elonce.com/uid-889636), [Elonce](https://www.elonce.com/uid-889762) y [Noticias de la Calle](https://www.noticiasdelacalle.com.ar/noticias/2026/10/21/202420-corrientes-mas-de-mil-personas-fueron-evacuadas-por-la-crecida-de-los-rios-parana-y-uruguay). Chaco, según el Comité Provincial de Emergencia citado por [FARCO](https://agencia.farco.org.ar/2026/10/22/chaco-mas-de-mil-evacuados-crecida-parana/) e [Infobae](https://www.infobae.com/sociedad/2026/10/25/el-nino-habia-1800-los-evacuados-en-chaco-misiones-fue-afectada-por-fuertes-tormentas-y-santa-fe-preve-otra-suba-del-parana/). Misiones, según [iProfesional](https://www.iprofesional.com/actualidad/466769-crecida-rios-misiones-19-evacuados-cerro-pasos-fronterizos) y [Misiones Online](https://misionesonline.net/2026/10/24/temporal-en-misiones-mas-evacuados-viviendas-danadas). Actualización del 26 de octubre: Chaco según el reporte oficial citado por [Perfil](https://www.perfil.com/noticias/nea/la-crecida-en-chaco-mantiene-a-mas-de-2000-personas-fuera-de-sus-viviendas.phtml); Corrientes según [Noticias de la Calle](https://www.noticiasdelacalle.com.ar/noticias/2026/10/25/203175-mas-de-1400-evacuados-en-corrientes-y-la-armada-se-sumo-al-operativo-de-asistencia); Misiones según [Canal 12 Misiones](https://www.canal12misiones.com/informacion-general/crecida-rios-el-nino-14-pasos-fronterizos-evacuados-misiones). Actualización del 30 de octubre: Chaco según el parte oficial citado por [Perfil](https://perfil.com/nea/inundaciones-en-chaco-2.239-personas-dejaron-sus-casas-por-la-crecida-de-los-rios-anGoB6g1QKvC). Actualización del 25 de noviembre: Santa Fe según [UNO Santa Fe](https://www.unosantafe.com.ar/santa-fe/crecida-del-parana-el-rio-descendio-los-577-metros-y-ya-hay-309-personas-alojadas-centros-asistencia-n10294017.html); Misiones según [Misiones Online](https://misionesonline.net/2026/11/24/temporal-misiones-evacuados/)."
  },
  "alertas_smn": {
-  "fecha": "2026-12-02",
-  "texto": "miércoles 2 de diciembre",
+  "fecha": "2026-12-03",
+  "texto": "jueves 3 de diciembre",
   "prov": {
-   "Chaco": {
-    "nivel": "naranja",
-    "fen": "Tormentas fuertes: 20 a 60 mm, granizo ocasional y ráfagas de hasta 90 km/h (en parte de la provincia; amarilla en el resto)"
-   },
-   "Formosa": {
-    "nivel": "naranja",
-    "fen": "Tormentas fuertes: 20 a 60 mm, granizo ocasional y ráfagas de hasta 90 km/h (en parte de la provincia; amarilla en el resto)"
-   },
-   "Tucumán": {
-    "nivel": "naranja",
-    "fen": "Tormentas fuertes: 20 a 60 mm, granizo ocasional y ráfagas de hasta 90 km/h (en parte de la provincia; amarilla en el resto)"
-   },
-   "Catamarca": {
-    "nivel": "naranja",
-    "fen": "Tormentas fuertes: 20 a 60 mm, granizo ocasional y ráfagas de hasta 90 km/h (en parte de la provincia; amarilla en el resto)"
-   },
-   "Salta": {
-    "nivel": "naranja",
-    "fen": "Tormentas fuertes: 20 a 60 mm, granizo ocasional y ráfagas de hasta 90 km/h (en parte de la provincia; amarilla en el resto)"
-   },
    "Jujuy": {
-    "nivel": "naranja",
-    "fen": "Tormentas fuertes: 20 a 60 mm, granizo ocasional y ráfagas de hasta 90 km/h (en parte de la provincia; amarilla en el resto)"
-   },
-   "Mendoza": {
     "nivel": "amarilla",
-    "fen": "Tormentas (norte)"
+    "fen": "Tormentas (siete departamentos)"
    },
-   "Córdoba": {
+   "Tierra del Fuego": {
     "nivel": "amarilla",
-    "fen": "Tormentas y viento"
+    "fen": "Tormentas y lluvias de 10 a 20 mm a la mañana en Río Grande y Ushuaia (zonas no costeras)"
    },
-   "San Luis": {
+   "Chubut": {
     "nivel": "amarilla",
-    "fen": "Tormentas (norte), viento (centro) y calor extremo"
-   },
-   "San Juan": {
-    "nivel": "amarilla",
-    "fen": "Tormentas (este)"
-   },
-   "La Rioja": {
-    "nivel": "amarilla",
-    "fen": "Tormentas (menos el oeste)"
-   },
-   "Santiago del Estero": {
-    "nivel": "amarilla",
-    "fen": "Tormentas (norte y oeste)"
-   },
-   "Corrientes": {
-    "nivel": "amarilla",
-    "fen": "Tormentas (norte)"
-   },
-   "Misiones": {
-    "nivel": "amarilla",
-    "fen": "Tormentas"
-   },
-   "Buenos Aires": {
-    "nivel": "amarilla",
-    "fen": "Viento y tormentas; calor extremo en el noroeste"
-   },
-   "La Pampa": {
-    "nivel": "amarilla",
-    "fen": "Viento (este), tormentas y calor extremo en parte de la provincia"
-   },
-   "Entre Ríos": {
-    "nivel": "amarilla",
-    "fen": "Viento (menos el norte) y tormentas"
-   },
-   "Santa Fe": {
-    "nivel": "amarilla",
-    "fen": "Viento (sur) y tormentas"
+    "fen": "Calor extremo en el oeste de la provincia"
    }
   },
-  "fuente": "[Infobae, 2 dic](https://www.infobae.com/sociedad/2026/12/02/otro-dia-de-tormentas-y-vientos-fuertes-tucuman-mendoza-y-cordoba-registraron-rios-crecidos-caida-de-granizo-y-danos/) · [La Nación (vía Yahoo), 2 dic](https://es-us.noticias.yahoo.com/alerta-naranja-amarilla-tormentas-calor-035358055.html)"
+  "fuente": "[La Nación (SMN), 3 dic](https://www.lanacion.com.ar/sociedad/hay-alerta-amarilla-por-tormentas-y-calor-extremo-para-este-jueves-3-de-noviembre-las-provincias-nid03122026/) · [El Cronista, 2 dic](https://www.cronista.com/informacion-gral/se-aproximan-lluvias-el-jueves-3-de-diciembre-alerta-amarilla-por-fuertes-precipitaciones-y-rafagas-de-viento-de-hasta-70-kmh-en-tierra-del-fuego/)"
  },
  "rutas": {
   "nota": "**No se encontró un parte oficial consolidado de rutas cortadas por la crecida.** Lista armada con notas de prensa; antes de viajar consultá a Vialidad Nacional, Vialidad provincial o la policía caminera.",
@@ -14289,11 +14394,49 @@
    ],
    "muertes": 4,
    "evac": "~3.700"
+  },
+  {
+   "v": 53,
+   "fecha": "2026-12-03",
+   "resumen": "El INA prevé que La Paz pase la evacuación y Goya quede al borde a mediados de diciembre; el río Paraguay sube rápido y deja los primeros evacuados en Formosa, y una sudestada inunda la costa del AMBA.",
+   "prob": [
+    40,
+    45,
+    15
+   ],
+   "muertes": 4,
+   "evac": "~3.700"
   }
  ],
  "tormentas": {
   "tesis": "**El Niño no solo trae agua: en primavera y verano también aumenta el riesgo de tormentas severas, con granizo grande y ráfagas.** Son eventos cortos y locales que golpean cultivos, techos, autos y la red eléctrica. En las ciudades, el mayor riesgo para la vida sigue siendo el anegamiento súbito que dejan esas tormentas.",
   "eventos": [
+   {
+    "f": "2026-12-02",
+    "fecha": "2 dic",
+    "lugar": "Capital, Orán, Aguas Blancas, Valle de Lerma y Anta",
+    "prov": "Salta",
+    "tipos": [
+     "lluvia",
+     "viento"
+    ],
+    "texto": "Tormentas fuertes a la mañana bajo alerta.",
+    "danos": "Cortes de luz en la capital, Orán, Aguas Blancas, Río Blanco, El Quebrachal, Gaona, Joaquín V. González, Chicoana y El Carril; semáforos apagados. EDESA no dio cifra de usuarios.",
+    "fuente": "[El Tribuno, 2 dic](https://www.eltribuno.com/salta/2026-12-2-9-38-0-el-fuerte-temporal-provoco-cortes-de-luz-en-distintos-puntos-de-salta)"
+   },
+   {
+    "f": "2026-12-02",
+    "fecha": "2 dic",
+    "lugar": "San Fernando del Valle de Catamarca",
+    "prov": "Catamarca",
+    "tipos": [
+     "viento",
+     "lluvia"
+    ],
+    "texto": "Temporal con cortes de luz en distintos sectores de la provincia.",
+    "danos": "Más de cinco horas sin luz en algunos barrios hasta que EC SAPEM restableció el servicio.",
+    "fuente": "[Inforama, 2 dic](https://inforama.com.ar/servicios/2026/12/02/despues-de-mas-de-cinco-horas-sin-luz-ec-sapem-restablecio-el-servicio-en-algunos-sectores-y-trabaja-en-las-zonas-afectadas/) · [El Esquiú, 2 dic](https://www.elesquiu.com/sociedad/2026/12/2/el-temporal-provoco-cortes-de-luz-en-distintos-sectores-de-catamarca-605590.html)"
+   },
    {
     "f": "2026-12-01",
     "fecha": "1 dic",
@@ -14355,6 +14498,18 @@
     "texto": "Granizo de gran tamaño en la madrugada (en fotos, comparable con un huevo; sin medición oficial).",
     "danos": "Sin daños informados.",
     "fuente": "[Infobae, 1 dic](https://www.infobae.com/sociedad/2026/12/01/granizo-postes-caidos-y-rutas-cortadas-las-tormentas-golpearon-al-centro-y-norte-del-pais-durante-la-madrugada/)"
+   },
+   {
+    "f": "2026-12-01",
+    "fecha": "1 dic",
+    "lugar": "General Villegas",
+    "prov": "Buenos Aires",
+    "tipos": [
+     "viento"
+    ],
+    "texto": "Temporal de viento en la noche del martes.",
+    "danos": "Techos volados (entre ellos parte del de la Escuela Agropecuaria), un árbol sobre la Escuela N.º 2, postes caídos y cortes de luz; cuatro escuelas sin clases el miércoles.",
+    "fuente": "[La Trocha Digital, 2 dic](https://www.latrochadigital.com.ar/2026/12/02/fuerte-temporal-provoco-danos-y-complicaciones-en-general-villegas/)"
    },
    {
     "f": "2026-11-30",
@@ -15006,6 +15161,7 @@
    }
   ],
   "campo": [
+   "**Denuncias por granizo en Mendoza (2 de diciembre):** tras la granizada del martes, la provincia habilitó denuncias en una decena de distritos de Santa Rosa, Lavalle y General Alvear; la vid es el cultivo más expuesto y no hay hectáreas estimadas todavía. [617.news, 2 dic](https://617.news/temporal-en-mendoza-crece-la-preocupacion-por-los-danos-del-granizo-y-las-perdidas-agricolas/)",
    "**Granizo en Mendoza (1 de diciembre):** tercera granizada en tres días, ahora en Santa Rosa (La Dormida, Colonia San Jorge, La Salada), Lavalle, Luján y Maipú, bajo alerta naranja; los daños en viñedos y frutales todavía no están cuantificados. [Diario Uno, 1 dic](https://www.diariouno.com.ar/sociedad/granizo-mendoza-una-tormenta-golpeo-fuerte-santa-rosa-y-afecto-otros-departamentos-n1621778)",
    "**Granizo en Mendoza (30 de noviembre):** piedra en Luján de Cuyo, San Martín, San Carlos y La Dormida, con **daños en plantaciones del Este** todavía sin cuantificar. En el centro de Santa Fe, la Bolsa de Comercio local informa **pérdidas parciales y totales de trigo, girasol y maíz temprano** (Rafaela, Presidente Roca, Cululú) tras cinco semanas de lluvias, sin superficie relevada. [Diario Uno, 30 nov](https://www.diariouno.com.ar/sociedad/tormentas-mendoza-cayo-granizo-lujan-san-carlos-y-san-martin-y-hubo-demoras-los-vuelos-n1621416) · [Diario Castellanos, 30 nov](https://diariocastellanos.com.ar/agro/2026/11/30/el-nino-pone-en-alerta-a-la-produccion-santafesina.htm)",
    "**Resiembras por granizo y excesos (BCR, 26 de noviembre):** en la zona núcleo hubo que resembrar soja de primera en un 3-5% de los lotes en Carlos Pellegrini y un 10-15% en Pergamino, y hay anegamientos en Corral de Bustos. La Bolsa de Cereales (28 nov) informa daños puntuales por granizo en maíz. [BCR, 26 nov](https://www.bcr.com.ar/es/mercados/gea/seguimiento-de-cultivos/informe-semanal-zona-nucleo) · [Infobae (Bolsa de Cereales), 28 nov](https://www.infobae.com/revista-chacra/2026/11/28/el-trigo-sorprende-con-rindes-de-hasta-75-qqha-y-crecen-las-expectativas-de-una-mayor-cosecha/)",
@@ -15025,6 +15181,7 @@
    "**Seguros:** el 86% de las pólizas agrícolas cubre solo granizo, así que este daño suele estar asegurado; el anegamiento casi nunca. [Bichos de Campo](https://bichosdecampo.com/otro-exito-argentino-los-productores-duplicaron-el-uso-de-seguros-agricolas-desde-2003-pero-las-polizas-multirriesgo-que-los-protegen-de-sequias-o-inundaciones-apenas-representan-el-001/)"
   ],
   "luz": [
+   "El 2 de diciembre las tormentas **cortaron la luz en la capital salteña, Orán, Aguas Blancas, Chicoana, El Carril y el departamento Anta** (EDESA no dio cifra de usuarios) y dejaron **barrios de Catamarca más de cinco horas sin servicio**; la noche anterior hubo cortes en General Villegas (Buenos Aires). [El Tribuno, 2 dic](https://www.eltribuno.com/salta/2026-12-2-9-38-0-el-fuerte-temporal-provoco-cortes-de-luz-en-distintos-puntos-de-salta) · [Inforama, 2 dic](https://inforama.com.ar/servicios/2026/12/02/despues-de-mas-de-cinco-horas-sin-luz-ec-sapem-restablecio-el-servicio-en-algunos-sectores-y-trabaja-en-las-zonas-afectadas/) · [La Trocha Digital, 2 dic](https://www.latrochadigital.com.ar/2026/12/02/fuerte-temporal-provoco-danos-y-complicaciones-en-general-villegas/)",
    "El 1 de diciembre el viento dejó **trece localidades del norte de La Pampa sin luz** (Rancul, Victorica, Winifreda, Intendente Alvear, entre otras) y hubo cortes en Coronel Moldes (Córdoba); en el AMBA, tras el calor del lunes, **677 usuarios seguían sin luz el martes a la mañana** en el sur del Conurbano. No se informó el total de usuarios afectados. [Examedia, 2 dic](https://www.examedia.com.ar/portada/post/88344851) · [Infobae, 2 dic](https://www.infobae.com/sociedad/2026/12/02/otro-dia-de-tormentas-y-vientos-fuertes-tucuman-mendoza-y-cordoba-registraron-rios-crecidos-caida-de-granizo-y-danos/) · [Inforegion, 1 dic](https://www.inforegion.com.ar/2026/12/01/calor-y-cortes-de-luz-un-combo-conocido-en-el-amba/)",
    "El 30 de noviembre los temporales dejaron **cortes de luz en Choya (Santiago del Estero), Astica (San Juan) y La Cocha (Tucumán)**, sin cifra de usuarios; esa noche, con 33 °C, **12.568 usuarios de Edesur y 241 de Edenor** estaban sin servicio en el AMBA por el calor. [Infobae, 1 dic](https://www.infobae.com/sociedad/2026/12/01/granizo-postes-caidos-y-rutas-cortadas-las-tormentas-golpearon-al-centro-y-norte-del-pais-durante-la-madrugada/) · [Perfil, 30 nov](https://www.perfil.com/sociedad/cortes-de-luz-en-el-amba-mas-de-12.500-usuarios-de-edesur-sin-servicio-en-medio-de-la-ola-de-calor-agOdg9b10ndv)",
    "El 29 de noviembre el temporal con granizo en **Viedma** dejó **cortes de luz en varios barrios** (sin cifra de usuarios). [Noticias Net, 29 nov](https://www.noticiasnet.com.ar/noticias/2026/11/29/237282-el-temporal-golpeo-con-granizo-calles-anegadas-y-cortes-de-luz-tras-una-tarde-de-calor-extremo)",
@@ -15464,8 +15621,9 @@
     "provs": "Mendoza, San Juan",
     "estado": "mixto",
     "amenaza": "Tormentas más violentas y granizo; a favor, mucha más nieve para riego",
-    "resumen": "Cuyo gana agua: la nieve duplica a la de un año medio. El riesgo es el granizo en verano, y ya empezó: el 30 de noviembre cayó piedra en el Este y el Valle de Uco de Mendoza, con daños todavía sin cuantificar.",
+    "resumen": "Cuyo gana agua: la nieve duplica a la de un año medio. El riesgo es el granizo en verano, y ya empezó: tres granizadas en tres días en el Este, el Valle de Uco y el norte de Mendoza, con denuncias habilitadas en una decena de distritos y daños todavía sin cuantificar.",
     "hoy": [
+     "**2 de diciembre, Mendoza:** tras la granizada del martes, la provincia habilitó denuncias en San Francisco, Capdevilla, Jocolí Viejo, Tres de Mayo, Villa Santa Rosa, Las Catitas, Real del Padre, General Alvear, Alvear Oeste y Bowen; **la vid es el cultivo más expuesto** y todavía no hay hectáreas estimadas (tasación de Contingencias Climáticas). [617.news, 2 dic](https://617.news/temporal-en-mendoza-crece-la-preocupacion-por-los-danos-del-granizo-y-las-perdidas-agricolas/)",
      "**1 de diciembre, Mendoza:** nueva granizada bajo alerta naranja en Santa Rosa (La Dormida, Colonia San Jorge, La Salada), Lavalle, Luján y Maipú, la tercera en tres días; sin cuantificación de daños en viñedos. [Diario Uno, 1 dic](https://www.diariouno.com.ar/sociedad/granizo-mendoza-una-tormenta-golpeo-fuerte-santa-rosa-y-afecto-otros-departamentos-n1621778)",
      "**30 de noviembre, Mendoza:** granizo en Luján de Cuyo, San Martín, San Carlos y La Dormida (segunda granizada en 24 horas) bajo alerta naranja, con **daños en plantaciones del Este** todavía sin cuantificar. [Diario Uno, 30 nov](https://www.diariouno.com.ar/sociedad/tormentas-mendoza-cayo-granizo-lujan-san-carlos-y-san-martin-y-hubo-demoras-los-vuelos-n1621416) · [Los Primeros, 1 dic](https://losprimeros.tv/actualidad/tormentas-con-granizo-y-fuertes-vientos-golpearon-al-centro-y-norte-del-pais-_a6b0e845cc34cf90c9c254283)",
      "**26 de octubre:** vence el 3 de noviembre el plazo para denunciar daños del granizo del 20 de octubre en distritos de San Rafael (Ley 9083). [Minuto Ya](https://www.minutoya.com.ar/2026/10/26/cierra-el-plazo-para-denunciar-danos-por-la-tormenta-de-granizo-del-20-de-octubre)",
@@ -15847,7 +16005,7 @@
  },
  "rubros": {
   "tesis": "**El agua de más ayuda a las represas y a los barcos, pero complica las obras, las redes eléctricas y la vía navegable cuando el río pasa la alerta.** Cuatro rubros fuera del campo, con su último dato.",
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-03",
   "niveles": {
    "alto": [
     "Riesgo alto",
@@ -15949,7 +16107,7 @@
     "id": "fluvial",
     "rubro": "Transporte fluvial",
     "nivel": "medio",
-    "resumen": "El Paraná en Rosario está en 4,94 m (2 dic), 6 cm debajo de la alerta, oscilando en su pico; el INA prevé nuevas subas desde el viernes 4 por las mareas y una probable superación de la alerta. Los buques salen con 34,06 pies, el máximo habitual; en el río Uruguay siguen cerrados los puertos de San Javier, Alba Posse, Panambí y El Soberbio, y reabrió el paso Puerto Rico–Puerto Triunfo.",
+    "resumen": "El Paraná en Rosario está en 4,94 m (2 dic), 6 cm debajo de la alerta; el pronóstico semanal del INA lo mantiene en 4,94 a 4,96 m hasta mediados de diciembre, con un rango que llega a 5,20 m (sobre la alerta). Los buques salen con 34,06 pies, el máximo habitual; en el río Uruguay siguen cerrados los puertos de San Javier, Alba Posse, Panambí y El Soberbio.",
     "principal": {
      "auto": "rio:Rosario",
      "nombre": "Paraná en Rosario"
@@ -16040,7 +16198,7 @@
     "id": "energia",
     "rubro": "Energía eléctrica",
     "nivel": "medio",
-    "resumen": "El riesgo está en las redes y en los picos: el martes el viento dejó trece localidades del norte de La Pampa sin luz y hubo cortes en el sur de Córdoba; en el AMBA, tras el calor del lunes, 677 usuarios seguían sin luz el martes a la mañana. CAMMESA prevé un pico de 32.000 MW para el verano.",
+    "resumen": "El riesgo está en las redes y en los picos: el miércoles las tormentas cortaron la luz en la capital salteña, Orán y el Valle de Lerma y dejaron barrios de Catamarca más de cinco horas sin servicio; el martes el viento dejó trece localidades pampeanas sin luz. CAMMESA prevé un pico de 32.000 MW para el verano.",
     "principal": {
      "nombre": "Pico de demanda previsto para el verano",
      "valor": "32.000 MW",
@@ -16057,10 +16215,10 @@
      },
      {
       "nombre": "Cortes de luz por temporales",
-      "valor": "Trece localidades del norte de La Pampa sin luz por el viento y cortes en Coronel Moldes (Córdoba), sin cifra de usuarios; en el AMBA, 677 usuarios sin luz el martes a la mañana tras el calor",
-      "fecha": "1 dic",
-      "ref": "Además, 12.809 usuarios sin luz en el AMBA por el calor (30 nov, 21 h). Antes: Viedma (29 nov), San Francisco (20 nov). Ver [Tormentas](#tormentas)",
-      "fuente": "[Examedia, 2 dic](https://www.examedia.com.ar/portada/post/88344851) · [Infobae, 2 dic](https://www.infobae.com/sociedad/2026/12/02/otro-dia-de-tormentas-y-vientos-fuertes-tucuman-mendoza-y-cordoba-registraron-rios-crecidos-caida-de-granizo-y-danos/) · [Inforegion, 1 dic](https://www.inforegion.com.ar/2026/12/01/calor-y-cortes-de-luz-un-combo-conocido-en-el-amba/)"
+      "valor": "Cortes en la capital de Salta, Orán, Aguas Blancas, Chicoana y Anta, y en Catamarca (más de cinco horas en algunos barrios), sin cifra de usuarios; el martes, trece localidades del norte de La Pampa y General Villegas sin luz",
+      "fecha": "2 dic",
+      "ref": "Antes: sur de Córdoba (1 dic), AMBA por calor (30 nov), Viedma (29 nov). Ver [Tormentas](#tormentas)",
+      "fuente": "[El Tribuno, 2 dic](https://www.eltribuno.com/salta/2026-12-2-9-38-0-el-fuerte-temporal-provoco-cortes-de-luz-en-distintos-puntos-de-salta) · [Inforama, 2 dic](https://inforama.com.ar/servicios/2026/12/02/despues-de-mas-de-cinco-horas-sin-luz-ec-sapem-restablecio-el-servicio-en-algunos-sectores-y-trabaja-en-las-zonas-afectadas/) · [Examedia, 2 dic](https://www.examedia.com.ar/portada/post/88344851)"
      },
      {
       "nombre": "Red de alta tensión",
