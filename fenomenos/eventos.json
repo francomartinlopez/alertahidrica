@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-03",
- "desde": "2026-09-04",
+ "actualizado": "2026-12-04",
+ "desde": "2026-09-05",
  "nota": "Fenómenos meteorológicos y climáticos anómalos con al menos un muerto, 1.000 afectados o evacuados, una emergencia declarada, una alerta naranja o roja de GDACS, un récord confirmado o una intensidad física muy inusual o extrema respecto de lo normal del lugar. No se asume relación con El Niño. Áreas y trayectorias aproximadas.",
  "comparacion": {
   "ventana": "1 de septiembre a 30 de noviembre",
@@ -142,7 +142,7 @@
     "90": "capas/anom_temp_90.png"
    }
   },
-  "hasta": "2026-12-01",
+  "hasta": "2026-12-02",
   "nota": "Datos: NOAA CPC (análisis diario con estaciones, grilla de 0,5°, solo sobre tierra). Normal: 1991-2020. En zonas con pocas estaciones, como gran parte de África, el dato es menos confiable."
  },
  "revisados": {
@@ -198,123 +198,6 @@
   ]
  },
  "eventos": [
-  {
-   "id": "pac-003",
-   "tipo": "ciclon",
-   "titulo": "Tifón Saudel: tres llegadas a tierra en el este de China",
-   "lugar": "Taizhou y Wenzhou (Zhejiang), Zhangzhou (Fujian)",
-   "pais": "China",
-   "inicio": "2026-08-15",
-   "fin": "2026-09-04",
-   "geom": {
-    "t": "trayectoria",
-    "pts": [
-     [
-      154.2,
-      8.6
-     ],
-     [
-      149.6,
-      13.7
-     ],
-     [
-      145.8,
-      18.6
-     ],
-     [
-      136.3,
-      23.9
-     ],
-     [
-      128.1,
-      27.5
-     ],
-     [
-      124.2,
-      28.4
-     ],
-     [
-      115.9,
-      26.7
-     ],
-     [
-      110.2,
-      21.2
-     ],
-     [
-      114.4,
-      20
-     ],
-     [
-      117.4,
-      23.8
-     ]
-    ],
-    "src": "eonet"
-   },
-   "impacto": [
-    120.7,
-    28.0
-   ],
-   "muertes": 1,
-   "evacuados": 872000,
-   "texto": "Tocó tierra en Taizhou y Wenzhou el 28 de agosto y en Zhangzhou el 3 de septiembre. Wenzhou evacuó a más de 820.000 personas y Taizhou a 52.000. Un alud en Jiangxi dejó un muerto y 11 desaparecidos.",
-   "danos": {
-    "texto": "Inundó Putian (Fujian) el 4 de septiembre. Sin estimación por tormenta; los tifones fueron la mayor causa de daño en China en 2026.",
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null
-   },
-   "efectos": {
-    "corto": [
-     {
-      "cat": "transporte",
-      "t": "Trenes suspendidos en varias líneas de Zhejiang; 8 rutas de ferry cortadas en Taizhou y 57 en Fujian."
-     }
-    ],
-    "mediano": [],
-    "largo": []
-   },
-   "criterio": "afectados",
-   "fuentes": [
-    {
-     "t": "ThePrint (Reuters), 28 ago",
-     "u": "https://theprint.in/world/typhoon-saudel-makes-landfalls-on-chinas-eastern-coast-disrupts-travel/3027436/"
-    },
-    {
-     "t": "AsiaOne, oct",
-     "u": "https://www.asiaone.com/china/chinas-natural-disaster-losses-hit-38b-first-nine-months-2026"
-    },
-    {
-     "t": "Wikipedia, temporada de tifones 2026",
-     "u": "https://en.wikipedia.org/wiki/2026_Pacific_typhoon_season"
-    },
-    {
-     "t": "GDACS, alerta naranja",
-     "u": "https://www.gdacs.org/report.aspx?eventid=1001305&eventtype=TC"
-    },
-    {
-     "t": "NASA EONET, trayectoria",
-     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_22926"
-    }
-   ],
-   "afectados": null,
-   "origen": "ambos",
-   "gdacs": [
-    {
-     "t": "TC",
-     "id": 1001305,
-     "a": "naranja"
-    }
-   ],
-   "intensidad": {
-    "nivel": 2,
-    "medida": "vientos máximos sostenidos de 213 km/h (categoría 4)",
-    "ref": "pico de la tormenta según NASA EONET; escala Saffir-Simpson",
-    "fuente": null
-   }
-  },
   {
    "id": "pac-006",
    "tipo": "ciclon",
@@ -4527,55 +4410,6 @@
     "nivel": 2,
     "medida": "76 a 203 mm en dos días; 108 mm en un día en Bridgeport",
     "ref": "4.º día de septiembre más lluvioso en Bridgeport; Islip tuvo su septiembre más lluvioso registrado (222 mm; récord anterior 191 mm en 1966)",
-    "fuente": 0
-   }
-  },
-  {
-   "id": "nam-n12",
-   "tipo": "viento",
-   "titulo": "Tormentas con 11 tornados y ráfagas de 145 km/h en Pensilvania y Nueva York",
-   "lugar": "Norte y centro de Pensilvania, oeste y centro de Nueva York, sudeste de Pensilvania y sudoeste de Nueva Jersey",
-   "pais": "EE.UU.",
-   "inicio": "2026-09-01",
-   "fin": "2026-09-04",
-   "geom": {
-    "t": "area",
-    "c": [
-     -77.0,
-     41.8
-    ],
-    "r": 170
-   },
-   "impacto": null,
-   "muertes": null,
-   "afectados": null,
-   "evacuados": 24,
-   "texto": "Entre el 1 y el 4 de septiembre hubo 11 tornados, tres en Pensilvania y ocho en Nueva York, y vientos en línea recta de hasta 145 km/h. El condado de Seneca (Nueva York) tuvo dos tornados en un día, la mayor cifra desde 1950. Hubo al menos cuatro heridos, 24 evacuados por inundación en el condado de Lycoming y 10 rescates en el de Westmoreland.",
-   "danos": {
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null,
-    "texto": ""
-   },
-   "efectos": {
-    "corto": [],
-    "mediano": [],
-    "largo": []
-   },
-   "criterio": "intensidad",
-   "fuentes": [
-    {
-     "t": "Northeast Regional Climate Center (NOAA), oct 2026",
-     "u": "https://w3-test.nrcc.cornell.edu/regional/narrative/narrative.html"
-    }
-   ],
-   "origen": "noticias",
-   "gdacs": [],
-   "intensidad": {
-    "nivel": 2,
-    "medida": "vientos de 145 km/h (90 mph); 11 tornados",
-    "ref": "≥120 km/h; dos tornados en un día en el condado de Seneca, máximo desde 1950",
     "fuente": 0
    }
   },
@@ -9439,7 +9273,7 @@
   {
    "id": "afr-u01",
    "tipo": "inundacion",
-   "titulo": "Lluvias e inundaciones en campamentos de Gaza: cinco muertos",
+   "titulo": "Lluvias e inundaciones en campamentos de Gaza: seis muertos",
    "lugar": "Franja de Gaza",
    "pais": "Palestina",
    "inicio": "2026-11-06",
@@ -9455,10 +9289,10 @@
     "r": 30
    },
    "impacto": null,
-   "muertes": 5,
+   "muertes": 6,
    "afectados": null,
    "evacuados": null,
-   "texto": "Lluvias y viento desde la noche del viernes 6 de noviembre anegaron unas 70.000 carpas de desplazados y derribaron decenas de muros en la Franja de Gaza. Murieron al menos cinco personas, cuatro de ellas niños, según las autoridades sanitarias locales; la Defensa Civil recibió más de 1.500 llamados de emergencia.",
+   "texto": "Lluvias y viento desde el 6 de noviembre anegaron unas 70.000 carpas de desplazados en la Franja de Gaza y murieron cinco personas, cuatro de ellas niños. El 2 de diciembre nuevas lluvias inundaron 67 campamentos y desplazaron a más de 4.900 familias, según el Comité de Emergencia invernal de Gaza; un niño de cinco años se ahogó en un estanque en al-Qarara, al norte de Jan Yunis.",
    "intensidad": {
     "nivel": null,
     "medida": "",
@@ -9477,6 +9311,10 @@
      {
       "cat": "vivienda",
       "t": "Unas 70.000 carpas de desplazados anegadas; la Defensa Civil advierte que más de 2.000 edificios están en riesgo."
+     },
+     {
+      "cat": "salud",
+      "t": "El hospital Nasser de Jan Yunis suspendió la guardia de clínica médica al anegarse su carpa (2 de diciembre)."
      }
     ],
     "mediano": [],
@@ -9487,6 +9325,10 @@
     {
      "t": "Al Jazeera (Anadolu), 8-nov-2026",
      "u": "https://www.aljazeera.com/news/2026/11/8/floods-in-gaza-leave-tens-of-thousands-without-shelter"
+    },
+    {
+     "t": "BBC News (en The Star, Kenia), 3-dic-2026",
+     "u": "https://www.the-star.co.ke/news/world/2026-12-03-boy-drowns-and-thousands-displaced-in-gaza-as-heavy-rain-causes-more-flooding"
     }
    ]
   },
@@ -11665,6 +11507,254 @@
     {
      "t": "GDACS, alerta verde",
      "u": "https://www.gdacs.org/report.aspx?eventid=1104294&eventtype=FL"
+    }
+   ]
+  },
+  {
+   "origen": "noticias",
+   "gdacs": [],
+   "impacto": null,
+   "muertes": 1,
+   "afectados": null,
+   "evacuados": null,
+   "efectos": {
+    "corto": [
+     {
+      "cat": "logistica",
+      "t": "Un tramo de la autopista I-710 junto a los puertos de Los Ángeles y Long Beach siguió cerrado por inundación el 2 de diciembre."
+     },
+     {
+      "cat": "servicios",
+      "t": "Más de 20.000 usuarios sin luz durante la tormenta; unos 5.000 seguían sin servicio el 3 de diciembre."
+     },
+     {
+      "cat": "vivienda",
+      "t": "Unas 200 viviendas en la zona quemada por el incendio Palisades bajo orden de evacuación."
+     }
+    ],
+    "mediano": [],
+    "largo": []
+   },
+   "id": "nam-ak1",
+   "tipo": "lluvia",
+   "titulo": "Lluvia récord en Long Beach y crecidas en el sur de California",
+   "lugar": "Condados de Los Ángeles, Ventura y Orange, California",
+   "pais": "EE.UU.",
+   "inicio": "2026-12-01",
+   "fin": "2026-12-02",
+   "geom": {
+    "t": "area",
+    "c": [
+     -118.6,
+     34.1
+    ],
+    "r": 120
+   },
+   "texto": "Una tormenta dejó el 1 de diciembre 4,06 pulgadas (103 mm) en Long Beach, récord absoluto para un día, 3,61 pulgadas (92 mm) en el centro de Los Ángeles en menos de 24 horas y más de 10 pulgadas (254 mm) en Thousand Oaks. Un hombre murió en un auto sumergido en Oxnard, una persona de 72 años está desaparecida tras un flujo de detritos en el condado de Ventura y los bomberos de Ventura rescataron a más de 200 personas. La alcaldía de Los Ángeles declaró la emergencia local.",
+   "intensidad": {
+    "nivel": 3,
+    "medida": "103 mm en un día en Long Beach",
+    "ref": "Récord absoluto de lluvia en un día de la estación; también superó el récord diario de diciembre de 1974",
+    "fuente": 0
+   },
+   "danos": {
+    "usd": null,
+    "rango": null,
+    "tipo": null,
+    "fuente": null,
+    "texto": "Calles y autopistas anegadas y un flujo de detritos sobre una vivienda en Ventura; sin cifra de daños publicada."
+   },
+   "criterio": "record",
+   "fuentes": [
+    {
+     "t": "The Weather Channel, 3-dic-2026",
+     "u": "https://weather.com/2026/12/03/news/weather/storm-southern-california-tijuana-mexico-deaths"
+    },
+    {
+     "t": "NBC Los Angeles, 2-dic-2026",
+     "u": "https://www.nbclosangeles.com/weather-news/los-angeles-rain-forecast-storm-evacuations-live-updates/3976463/"
+    }
+   ]
+  },
+  {
+   "origen": "ambos",
+   "gdacs": [
+    {
+     "t": "FL",
+     "id": 1104313,
+     "a": "verde"
+    }
+   ],
+   "impacto": null,
+   "muertes": 2,
+   "afectados": null,
+   "evacuados": null,
+   "efectos": {
+    "corto": [
+     {
+      "cat": "logistica",
+      "t": "Cierre temporal de un cruce fronterizo importante con San Diego."
+     },
+     {
+      "cat": "servicios",
+      "t": "Cerca del 60% de Ensenada con problemas de agua potable por fallas eléctricas."
+     },
+     {
+      "cat": "salud",
+      "t": "Quirófanos del Hospital General de Tijuana en reparación por filtraciones."
+     }
+    ],
+    "mediano": [],
+    "largo": []
+   },
+   "id": "cam-ak1",
+   "tipo": "inundacion",
+   "titulo": "Inundaciones en Tijuana y Rosarito: dos muertos",
+   "lugar": "Tijuana y Playas de Rosarito, Baja California",
+   "pais": "México",
+   "inicio": "2026-11-30",
+   "fin": "2026-12-02",
+   "geom": {
+    "t": "punto",
+    "c": [
+     -117.04,
+     32.48
+    ]
+   },
+   "texto": "Las lluvias del 30 de noviembre al 2 de diciembre dejaron dos muertos, en Playas de Rosarito y en Tijuana, y dos desaparecidos en Tijuana, según el gobierno de Baja California. Se rescató a 257 personas; en Rosarito cayeron 52 mm y el agua llegó a 1,5 m en algunos sectores.",
+   "intensidad": {
+    "nivel": null,
+    "medida": "52 mm en Tijuana y Rosarito",
+    "ref": "Sin comparación con lo normal publicada",
+    "fuente": 0
+   },
+   "danos": {
+    "usd": null,
+    "rango": null,
+    "tipo": null,
+    "fuente": null,
+    "texto": "El agua entró en 28 viviendas de Rosarito y GDACS registra 31 edificios dañados; sin cifra de daños publicada."
+   },
+   "criterio": "muertes",
+   "fuentes": [
+    {
+     "t": "Latin Times, 3-dic-2026",
+     "u": "https://www.latintimes.com/baja-california-flooding-two-dead-two-missing-602166"
+    },
+    {
+     "t": "GDACS, alerta verde",
+     "u": "https://www.gdacs.org/report.aspx?eventid=1104313&eventtype=FL"
+    },
+    {
+     "t": "The Weather Channel, 3-dic-2026",
+     "u": "https://weather.com/2026/12/03/news/weather/storm-southern-california-tijuana-mexico-deaths"
+    }
+   ]
+  },
+  {
+   "origen": "noticias",
+   "gdacs": [],
+   "impacto": null,
+   "muertes": 81,
+   "afectados": 97334,
+   "evacuados": null,
+   "efectos": {
+    "corto": [
+     {
+      "cat": "vivienda",
+      "t": "12.985 viviendas derrumbadas."
+     },
+     {
+      "cat": "agro",
+      "t": "1.366 cabezas de ganado perdidas."
+     }
+    ],
+    "mediano": [],
+    "largo": []
+   },
+   "id": "afr-ak1",
+   "tipo": "inundacion",
+   "titulo": "Temporada de inundaciones en Níger: 81 muertos",
+   "lugar": "Níger",
+   "pais": "Níger",
+   "inicio": "2026-06-01",
+   "fin": "2026-10-31",
+   "geom": {
+    "t": "area",
+    "c": [
+     8.0,
+     14.0
+    ],
+    "r": 500
+   },
+   "texto": "El balance oficial de la temporada de lluvias en Níger, cerrado al 31 de octubre y presentado el 24 de noviembre, registra 81 muertos, 131 heridos y 97.334 personas damnificadas en 13.976 hogares.",
+   "intensidad": {
+    "nivel": null,
+    "medida": "Sin dato físico publicado",
+    "ref": "Sin comparación publicada",
+    "fuente": null
+   },
+   "danos": {
+    "usd": null,
+    "rango": null,
+    "tipo": null,
+    "fuente": null,
+    "texto": "12.985 viviendas derrumbadas y 1.366 cabezas de ganado perdidas, según el balance oficial."
+   },
+   "criterio": "muertes",
+   "fuentes": [
+    {
+     "t": "Madar (con datos de la Agence nigérienne de presse), 24-nov-2026",
+     "u": "https://fr.madar.mr/actualites/sahel/niger-2026-floods-toll-81-dead-97334-affected-20261124"
+    }
+   ]
+  },
+  {
+   "origen": "noticias",
+   "gdacs": [],
+   "impacto": null,
+   "muertes": null,
+   "afectados": null,
+   "evacuados": null,
+   "efectos": {
+    "corto": [],
+    "mediano": [],
+    "largo": []
+   },
+   "id": "oce-ak1",
+   "tipo": "calor",
+   "titulo": "Ola de calor con récords de diciembre en Sydney y Wollongong",
+   "lugar": "Sydney y este de Nueva Gales del Sur",
+   "pais": "Australia",
+   "inicio": "2026-12-02",
+   "fin": null,
+   "geom": {
+    "t": "area",
+    "c": [
+     150.9,
+     -33.6
+    ],
+    "r": 250
+   },
+   "texto": "La Oficina de Meteorología mantiene una alerta de ola de calor severa a extrema para gran parte de Sydney y el este de Nueva Gales del Sur hasta el lunes 7. El viernes 4, Bellambi (Wollongong) llegó a 39,8 °C, récord de diciembre, Sydney Harbour a 39,4 °C, el día de diciembre más cálido desde 2005, y Richmond a 41,7 °C.",
+   "intensidad": {
+    "nivel": 2,
+    "medida": "39,8 °C en Bellambi (Wollongong)",
+    "ref": "Récord de diciembre de la estación (el anterior era de 2004)",
+    "fuente": 0
+   },
+   "danos": {
+    "usd": null,
+    "rango": null,
+    "tipo": null,
+    "fuente": null,
+    "texto": "Sin daños informados."
+   },
+   "criterio": "record",
+   "fuentes": [
+    {
+     "t": "ABC News (Australia), 4-dic-2026",
+     "u": "https://www.abc.net.au/news/2026-12-04/nsw-how-people-are-coping-with-summer-heatwave/107451878"
     }
    ]
   }
