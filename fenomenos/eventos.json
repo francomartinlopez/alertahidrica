@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-04",
- "desde": "2026-09-05",
+ "actualizado": "2026-12-05",
+ "desde": "2026-09-06",
  "nota": "Fenómenos meteorológicos y climáticos anómalos con al menos un muerto, 1.000 afectados o evacuados, una emergencia declarada, una alerta naranja o roja de GDACS, un récord confirmado o una intensidad física muy inusual o extrema respecto de lo normal del lugar. No se asume relación con El Niño. Áreas y trayectorias aproximadas.",
  "comparacion": {
   "ventana": "1 de septiembre a 30 de noviembre",
@@ -142,7 +142,7 @@
     "90": "capas/anom_temp_90.png"
    }
   },
-  "hasta": "2026-12-02",
+  "hasta": "2026-12-03",
   "nota": "Datos: NOAA CPC (análisis diario con estaciones, grilla de 0,5°, solo sobre tierra). Normal: 1991-2020. En zonas con pocas estaciones, como gran parte de África, el dato es menos confiable."
  },
  "revisados": {
@@ -2317,8 +2317,8 @@
   {
    "id": "sam-007",
    "tipo": "inundacion",
-   "titulo": "Crecida del Paraná en Paraguay",
-   "lugar": "Alto Paraná, Itapúa, Misiones y Ñeembucú",
+   "titulo": "Crecida del Paraná y del río Paraguay en Paraguay",
+   "lugar": "Asunción, Alto Paraná, Itapúa, Misiones y Ñeembucú",
    "pais": "Paraguay",
    "inicio": "2026-10-08",
    "fin": null,
@@ -2331,7 +2331,7 @@
     "r": 230
    },
    "muertes": 1,
-   "texto": "Unas 4.200 familias evacuadas en cuatro departamentos según la Secretaría de Emergencia Nacional, y un muerto en Ciudad del Este. En Ayolas el río llegó a 6,30 m, un nivel que el intendente calificó de histórico. Itaipú y Yacyretá abrieron compuertas.",
+   "texto": "Unas 4.200 familias evacuadas en cuatro departamentos en octubre según la Secretaría de Emergencia Nacional, y un muerto en Ciudad del Este. En diciembre crece el río Paraguay: el 4 llegó a 4,75 m en Asunción, en alerta naranja, con más de 150 familias (unas 1.000 personas) afectadas y la previsión municipal de unas 3.000 familias la semana siguiente.",
    "efectos": {
     "corto": [
      {
@@ -2344,6 +2344,10 @@
    },
    "criterio": "afectados",
    "fuentes": [
+    {
+     "t": "ABC Color, 4-dic-2026",
+     "u": "https://abc.com.py/nacionales/2026/12/04/crecida-del-rio-paraguay-deja-a-asuncion-al-borde-de-la-alerta-roja-y-amenaza-a-3000-familias"
+    },
     {
      "t": "Diario de Yucatán (EFE), 25 oct",
      "u": "https://www.yucatan.com.mx/mundo/2026/10/25/miles-de-familias-desalojadas-en-paraguay-por-las-inundaciones-causadas-por-la-crecida-del-rio-parana.html"
@@ -2384,7 +2388,7 @@
    "id": "sam-008",
    "tipo": "inundacion",
    "titulo": "Crecida del Paraná y el Uruguay en el Litoral argentino",
-   "lugar": "Corrientes, Chaco, Santa Fe, Entre Ríos y Misiones",
+   "lugar": "Corrientes, Chaco, Formosa, Santa Fe, Entre Ríos y Misiones",
    "pais": "Argentina",
    "inicio": "2026-10-10",
    "fin": null,
@@ -2397,8 +2401,8 @@
     "r": 330
    },
    "muertes": 3,
-   "evacuados": 4025,
-   "texto": "El Paraná sigue sobre el nivel de evacuación en Santa Fe (5,72 m el 26 de noviembre), Paraná y Victoria, y en alerta en Goya, Reconquista y La Paz; a Yacyretá entran 26.000 m³/s. El río Uruguay vuelve a crecer (Santo Tomé 9,36 m) y se prevé alerta en Paso de los Libres desde el 29. Hay unas 4.000 personas evacuadas o autoevacuadas, sobre todo en Chaco (2.024) y Corrientes (1.381). Murieron tres trabajadores rurales que trasladaban hacienda.",
+   "evacuados": 3727,
+   "texto": "El 4 de diciembre el Paraná seguía sobre el nivel de evacuación en Paraná (5,22 m) y Victoria, y en alerta de Itatí a Santa Fe; el río Paraguay subía unos 20 cm por día en Puerto Pilcomayo (5,17 m), con familias evacuadas y compuertas cerradas en Formosa y Clorinda. El río Uruguay baja. Hay unas 3.700 personas evacuadas o autoevacuadas, sobre todo en Chaco (1.695) y Corrientes (1.381). Murieron tres trabajadores rurales que trasladaban hacienda.",
    "danos": {
     "texto": "Sin estimación publicada. El Senasa registra unos 147.500 bovinos y bubalinos evacuados desde agosto en cinco provincias.",
     "usd": null,
@@ -2426,6 +2430,14 @@
    },
    "criterio": "muertes",
    "fuentes": [
+    {
+     "t": "Agrofy (INA/Prefectura), 4-dic-2026",
+     "u": "https://news.agrofy.com.ar/altura-de-los-rios"
+    },
+    {
+     "t": "Diario Norte (Comando de Emergencia de Formosa), 4-dic-2026",
+     "u": "https://www.diarionorte.com/337803-el-comando-de-emergencia-informo-las-alturas-del-rio-paraguay-y-las-acciones-preventivas"
+    },
     {
      "t": "Infobae, 15-nov-2026",
      "u": "https://www.infobae.com/sociedad/2026/11/15/el-rio-parana-alcanzo-el-nivel-de-evacuacion-en-la-ciudad-de-santa-fe-y-comenzaron-los-traslados-de-familias/"
@@ -3011,60 +3023,6 @@
    ],
    "impacto": null,
    "evacuados": null,
-   "intensidad": {
-    "nivel": null,
-    "medida": "",
-    "ref": "",
-    "fuente": null
-   }
-  },
-  {
-   "id": "asi-022",
-   "tipo": "inundacion",
-   "titulo": "Inundación en Malda: 250.000 afectados",
-   "lugar": "Distrito de Malda, Bengala Occidental",
-   "pais": "India",
-   "inicio": "2026-09-03",
-   "fin": "2026-09-05",
-   "origen": "gdacs",
-   "gdacs": [
-    {
-     "t": "FL",
-     "id": 1104162,
-     "a": "verde"
-    }
-   ],
-   "geom": {
-    "t": "punto",
-    "c": [
-     88.1,
-     25.0
-    ]
-   },
-   "muertes": 3,
-   "afectados": 250000,
-   "evacuados": 2014,
-   "texto": "GDACS registra 250.000 afectados, 3 muertos, 4.595 rescatados y 2.014 evacuados en el distrito de Malda.",
-   "danos": {
-    "texto": "Cifras de la recopilación automática de prensa de GDACS; pueden ser parciales.",
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null
-   },
-   "criterio": "afectados",
-   "fuentes": [
-    {
-     "t": "GDACS, alerta verde",
-     "u": "https://www.gdacs.org/report.aspx?eventid=1104162&eventtype=FL"
-    }
-   ],
-   "impacto": null,
-   "efectos": {
-    "corto": [],
-    "mediano": [],
-    "largo": []
-   },
    "intensidad": {
     "nivel": null,
     "medida": "",
