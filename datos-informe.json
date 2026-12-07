@@ -1,7 +1,7 @@
 {
  "web": "Alerta Hídrica",
  "version": "1.3",
- "generado": "2026-12-06T07:04:35-03:00",
+ "generado": "2026-12-07T07:20:40-03:00",
  "indicadores": [
   {
    "id": "estado-enso",
@@ -27,10 +27,10 @@
   },
   {
    "id": "oni",
-   "nombre": "Índice ONI de NOAA (anomalía de Niño-3.4, promedio de tres meses): agosto-octubre de 2026",
-   "valor": 2.46,
+   "nombre": "Índice ONI de NOAA (anomalía de Niño-3.4, promedio de tres meses): septiembre-noviembre de 2026",
+   "valor": 2.73,
    "unidad": "°C",
-   "fecha_dato": "2026-10-31",
+   "fecha_dato": "2026-11-30",
    "fuente_original": "NOAA CPC",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -49,10 +49,10 @@
   },
   {
    "id": "roni",
-   "nombre": "Índice relativo RONI de NOAA (Niño-3.4 menos el resto de los trópicos, promedio de tres meses): agosto-octubre de 2026",
-   "valor": 1.97,
+   "nombre": "Índice relativo RONI de NOAA (Niño-3.4 menos el resto de los trópicos, promedio de tres meses): septiembre-noviembre de 2026",
+   "valor": 2.15,
    "unidad": "°C",
-   "fecha_dato": "2026-10-31",
+   "fecha_dato": "2026-11-30",
    "fuente_original": "NOAA CPC",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -336,14 +336,14 @@
   {
    "id": "altura-rio-itati",
    "nombre": "Altura del río Paraná en Itatí",
-   "valor": 6.81,
+   "valor": 6.69,
    "unidad": "m",
    "variacion": {
-    "valor": -0.03,
+    "valor": -0.12,
     "unidad": "m",
-    "contra": "medición anterior (2026-12-04)"
+    "contra": "medición anterior (2026-12-05)"
    },
-   "fecha_dato": "2026-12-05",
+   "fecha_dato": "2026-12-06",
    "fuente_original": "Prefectura Naval Argentina e INA",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -368,8 +368,8 @@
      "valor": 6.6
     },
     {
-     "fecha": "2026-12-05",
-     "valor": 6.81
+     "fecha": "2026-12-06",
+     "valor": 6.69
     }
    ],
    "comparar": [
@@ -418,14 +418,14 @@
   {
    "id": "altura-rio-corrientes",
    "nombre": "Altura del río Paraná en Corrientes",
-   "valor": 6.36,
+   "valor": 6.3,
    "unidad": "m",
    "variacion": {
-    "valor": 0.0,
+    "valor": -0.06,
     "unidad": "m",
-    "contra": "medición anterior (2026-12-04)"
+    "contra": "medición anterior (2026-12-05)"
    },
-   "fecha_dato": "2026-12-05",
+   "fecha_dato": "2026-12-06",
    "fuente_original": "Prefectura Naval Argentina e INA",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -450,8 +450,8 @@
      "valor": 6.07
     },
     {
-     "fecha": "2026-12-05",
-     "valor": 6.36
+     "fecha": "2026-12-06",
+     "valor": 6.3
     }
    ],
    "comparar": [
@@ -461,14 +461,14 @@
   {
    "id": "altura-rio-barranqueras",
    "nombre": "Altura del río Paraná en Barranqueras",
-   "valor": 6.26,
+   "valor": 6.2,
    "unidad": "m",
    "variacion": {
-    "valor": 0.0,
+    "valor": -0.06,
     "unidad": "m",
-    "contra": "medición anterior (2026-12-04)"
+    "contra": "medición anterior (2026-12-05)"
    },
-   "fecha_dato": "2026-12-05",
+   "fecha_dato": "2026-12-06",
    "fuente_original": "Prefectura Naval Argentina e INA",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -493,8 +493,8 @@
      "valor": 5.96
     },
     {
-     "fecha": "2026-12-05",
-     "valor": 6.26
+     "fecha": "2026-12-06",
+     "valor": 6.2
     }
    ],
    "comparar": [
@@ -507,11 +507,11 @@
    "valor": 5.48,
    "unidad": "m",
    "variacion": {
-    "valor": 0.03,
+    "valor": 0.0,
     "unidad": "m",
-    "contra": "medición anterior (2026-12-04)"
+    "contra": "medición anterior (2026-12-05)"
    },
-   "fecha_dato": "2026-12-05",
+   "fecha_dato": "2026-12-06",
    "fuente_original": "Prefectura Naval Argentina e INA",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -536,7 +536,7 @@
      "valor": 5.33
     },
     {
-     "fecha": "2026-12-05",
+     "fecha": "2026-12-06",
      "valor": 5.48
     }
    ],
@@ -547,14 +547,14 @@
   {
    "id": "altura-rio-reconquista",
    "nombre": "Altura del río Paraná en Reconquista",
-   "valor": 5.15,
+   "valor": 5.21,
    "unidad": "m",
    "variacion": {
-    "valor": 0.0,
+    "valor": 0.06,
     "unidad": "m",
-    "contra": "medición anterior (2026-12-04)"
+    "contra": "medición anterior (2026-12-05)"
    },
-   "fecha_dato": "2026-12-05",
+   "fecha_dato": "2026-12-06",
    "fuente_original": "Prefectura Naval Argentina e INA",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -579,8 +579,8 @@
      "valor": 5.1
     },
     {
-     "fecha": "2026-12-05",
-     "valor": 5.15
+     "fecha": "2026-12-06",
+     "valor": 5.21
     }
    ],
    "comparar": [
@@ -590,14 +590,14 @@
   {
    "id": "altura-rio-la-paz",
    "nombre": "Altura del río Paraná en La Paz",
-   "valor": 5.87,
+   "valor": 5.86,
    "unidad": "m",
    "variacion": {
-    "valor": 0.0,
+    "valor": -0.01,
     "unidad": "m",
-    "contra": "medición anterior (2026-12-04)"
+    "contra": "medición anterior (2026-12-05)"
    },
-   "fecha_dato": "2026-12-05",
+   "fecha_dato": "2026-12-06",
    "fuente_original": "Prefectura Naval Argentina e INA",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -618,8 +618,8 @@
      "valor": 5.92
     },
     {
-     "fecha": "2026-12-05",
-     "valor": 5.87
+     "fecha": "2026-12-06",
+     "valor": 5.86
     }
    ],
    "comparar": [
@@ -629,14 +629,14 @@
   {
    "id": "altura-rio-santa-fe",
    "nombre": "Altura del río Paraná en Santa Fe",
-   "valor": 5.38,
+   "valor": 5.31,
    "unidad": "m",
    "variacion": {
-    "valor": -0.01,
+    "valor": -0.07,
     "unidad": "m",
-    "contra": "medición anterior (2026-12-04)"
+    "contra": "medición anterior (2026-12-05)"
    },
-   "fecha_dato": "2026-12-05",
+   "fecha_dato": "2026-12-06",
    "fuente_original": "Prefectura Naval Argentina e INA",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -661,8 +661,8 @@
      "valor": 5.58
     },
     {
-     "fecha": "2026-12-05",
-     "valor": 5.38
+     "fecha": "2026-12-06",
+     "valor": 5.31
     }
    ],
    "comparar": [
@@ -672,14 +672,14 @@
   {
    "id": "altura-rio-parana",
    "nombre": "Altura del río Paraná en Paraná",
-   "valor": 5.19,
+   "valor": 5.16,
    "unidad": "m",
    "variacion": {
     "valor": -0.03,
     "unidad": "m",
-    "contra": "medición anterior (2026-12-04)"
+    "contra": "medición anterior (2026-12-05)"
    },
-   "fecha_dato": "2026-12-05",
+   "fecha_dato": "2026-12-06",
    "fuente_original": "Prefectura Naval Argentina e INA",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -704,8 +704,8 @@
      "valor": 5.37
     },
     {
-     "fecha": "2026-12-05",
-     "valor": 5.19
+     "fecha": "2026-12-06",
+     "valor": 5.16
     }
    ],
    "comparar": [
@@ -718,11 +718,11 @@
    "valor": 4.94,
    "unidad": "m",
    "variacion": {
-    "valor": 0.02,
+    "valor": 0.0,
     "unidad": "m",
-    "contra": "medición anterior (2026-12-04)"
+    "contra": "medición anterior (2026-12-05)"
    },
-   "fecha_dato": "2026-12-05",
+   "fecha_dato": "2026-12-06",
    "fuente_original": "Prefectura Naval Argentina e INA",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -751,7 +751,7 @@
      "valor": 4.95
     },
     {
-     "fecha": "2026-12-05",
+     "fecha": "2026-12-06",
      "valor": 4.94
     }
    ],
@@ -762,14 +762,14 @@
   {
    "id": "altura-rio-victoria",
    "nombre": "Altura del río Paraná en Victoria",
-   "valor": 5.36,
+   "valor": 5.33,
    "unidad": "m",
    "variacion": {
-    "valor": -0.05,
+    "valor": -0.03,
     "unidad": "m",
-    "contra": "medición anterior (2026-12-04)"
+    "contra": "medición anterior (2026-12-05)"
    },
-   "fecha_dato": "2026-12-05",
+   "fecha_dato": "2026-12-06",
    "fuente_original": "Prefectura Naval Argentina e INA",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -790,8 +790,8 @@
      "valor": 5.41
     },
     {
-     "fecha": "2026-12-05",
-     "valor": 5.36
+     "fecha": "2026-12-06",
+     "valor": 5.33
     }
    ],
    "comparar": [
@@ -801,14 +801,14 @@
   {
    "id": "altura-rio-santo-tome",
    "nombre": "Altura del río Uruguay en Santo Tomé",
-   "valor": 6.13,
+   "valor": 5.56,
    "unidad": "m",
    "variacion": {
-    "valor": -0.44,
+    "valor": -0.57,
     "unidad": "m",
-    "contra": "medición anterior (2026-12-04)"
+    "contra": "medición anterior (2026-12-05)"
    },
-   "fecha_dato": "2026-12-05",
+   "fecha_dato": "2026-12-06",
    "fuente_original": "Prefectura Naval Argentina e INA",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -829,8 +829,8 @@
      "valor": 10.74
     },
     {
-     "fecha": "2026-12-05",
-     "valor": 6.13
+     "fecha": "2026-12-06",
+     "valor": 5.56
     }
    ],
    "comparar": [
@@ -840,14 +840,14 @@
   {
    "id": "altura-rio-paso-de-los-libres",
    "nombre": "Altura del río Uruguay en Paso de los Libres",
-   "valor": 6.41,
+   "valor": 5.69,
    "unidad": "m",
    "variacion": {
-    "valor": -0.68,
+    "valor": -0.72,
     "unidad": "m",
-    "contra": "medición anterior (2026-12-04)"
+    "contra": "medición anterior (2026-12-05)"
    },
-   "fecha_dato": "2026-12-05",
+   "fecha_dato": "2026-12-06",
    "fuente_original": "Prefectura Naval Argentina e INA",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -872,8 +872,8 @@
      "valor": 7.53
     },
     {
-     "fecha": "2026-12-05",
-     "valor": 6.41
+     "fecha": "2026-12-06",
+     "valor": 5.69
     }
    ],
    "comparar": [
@@ -883,14 +883,14 @@
   {
    "id": "altura-rio-concordia",
    "nombre": "Altura del río Uruguay en Concordia",
-   "valor": 8.16,
+   "valor": 8.14,
    "unidad": "m",
    "variacion": {
-    "valor": 0.04,
+    "valor": -0.02,
     "unidad": "m",
-    "contra": "medición anterior (2026-12-04)"
+    "contra": "medición anterior (2026-12-05)"
    },
-   "fecha_dato": "2026-12-05",
+   "fecha_dato": "2026-12-06",
    "fuente_original": "Prefectura Naval Argentina e INA",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -915,8 +915,8 @@
      "valor": 7.74
     },
     {
-     "fecha": "2026-12-05",
-     "valor": 8.16
+     "fecha": "2026-12-06",
+     "valor": 8.14
     }
    ],
    "comparar": [
@@ -926,14 +926,14 @@
   {
    "id": "altura-rio-concepcion-del-uruguay",
    "nombre": "Altura del río Uruguay en Concepción del Uruguay",
-   "valor": 3.96,
+   "valor": 3.85,
    "unidad": "m",
    "variacion": {
-    "valor": -0.04,
+    "valor": -0.11,
     "unidad": "m",
-    "contra": "medición anterior (2026-12-04)"
+    "contra": "medición anterior (2026-12-05)"
    },
-   "fecha_dato": "2026-12-05",
+   "fecha_dato": "2026-12-06",
    "fuente_original": "Prefectura Naval Argentina e INA",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -954,8 +954,8 @@
      "valor": 3.5
     },
     {
-     "fecha": "2026-12-05",
-     "valor": 3.96
+     "fecha": "2026-12-06",
+     "valor": 3.85
     }
    ],
    "comparar": [
@@ -965,14 +965,14 @@
   {
    "id": "altura-rio-puerto-iguazu",
    "nombre": "Altura del río Iguazú en Puerto Iguazú",
-   "valor": 20.8,
+   "valor": 20.7,
    "unidad": "m",
    "variacion": {
-    "valor": -0.3,
+    "valor": -0.1,
     "unidad": "m",
-    "contra": "medición anterior (2026-12-04)"
+    "contra": "medición anterior (2026-12-05)"
    },
-   "fecha_dato": "2026-12-05",
+   "fecha_dato": "2026-12-06",
    "fuente_original": "Prefectura Naval Argentina e INA",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -997,8 +997,8 @@
      "valor": 24.2
     },
     {
-     "fecha": "2026-12-05",
-     "valor": 20.8
+     "fecha": "2026-12-06",
+     "valor": 20.7
     }
    ],
    "comparar": [
@@ -1008,14 +1008,14 @@
   {
    "id": "altura-rio-puerto-pilcomayo",
    "nombre": "Altura del río Paraguay en Puerto Pilcomayo",
-   "valor": 5.49,
+   "valor": 5.63,
    "unidad": "m",
    "variacion": {
-    "valor": 0.32,
+    "valor": 0.14,
     "unidad": "m",
-    "contra": "medición anterior (2026-12-04)"
+    "contra": "medición anterior (2026-12-05)"
    },
-   "fecha_dato": "2026-12-05",
+   "fecha_dato": "2026-12-06",
    "fuente_original": "Prefectura Naval Argentina e INA",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -1036,8 +1036,8 @@
      "valor": 4.27
     },
     {
-     "fecha": "2026-12-05",
-     "valor": 5.49
+     "fecha": "2026-12-06",
+     "valor": 5.63
     }
    ],
    "comparar": [
@@ -1047,14 +1047,14 @@
   {
    "id": "altura-rio-formosa",
    "nombre": "Altura del río Paraguay en Formosa",
-   "valor": 5.89,
+   "valor": 6.05,
    "unidad": "m",
    "variacion": {
-    "valor": 0.14,
+    "valor": 0.16,
     "unidad": "m",
-    "contra": "medición anterior (2026-12-04)"
+    "contra": "medición anterior (2026-12-05)"
    },
-   "fecha_dato": "2026-12-05",
+   "fecha_dato": "2026-12-06",
    "fuente_original": "Prefectura Naval Argentina e INA",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -1075,8 +1075,8 @@
      "valor": 5.12
     },
     {
-     "fecha": "2026-12-05",
-     "valor": 5.89
+     "fecha": "2026-12-06",
+     "valor": 6.05
     }
    ],
    "comparar": [
@@ -1542,7 +1542,7 @@
     "contra": "dato anterior (2026-11-25)"
    },
    "fecha_dato": "2026-12-04",
-   "fuente_original": "La Voz del Chaco",
+   "fuente_original": "Diario Norte",
    "eje": "Clima y riesgo productivo",
    "alcance": {
     "nivel": "provincia",
@@ -1662,8 +1662,8 @@
     "unidad": "personas",
     "contra": "dato anterior (2026-12-01)"
    },
-   "fecha_dato": "2026-12-03",
-   "fuente_original": "Examedia (Defensa Civil de Entre Ríos)",
+   "fecha_dato": "2026-12-05",
+   "fuente_original": "Examedia (Informe Litoral)",
    "eje": "Clima y riesgo productivo",
    "alcance": {
     "nivel": "provincia",
@@ -1683,7 +1683,7 @@
      "valor": 158
     },
     {
-     "fecha": "2026-12-03",
+     "fecha": "2026-12-05",
      "valor": 186
     }
    ],
@@ -1701,8 +1701,8 @@
     "unidad": "personas",
     "contra": "dato anterior (2026-12-04)"
    },
-   "fecha_dato": "2026-12-05",
-   "fuente_original": "Examedia (Aire de Santa Fe)",
+   "fecha_dato": "2026-12-06",
+   "fuente_original": "Examedia (UNO Santa Fe)",
    "eje": "Clima y riesgo productivo",
    "alcance": {
     "nivel": "provincia",
@@ -1726,7 +1726,7 @@
      "valor": 442
     },
     {
-     "fecha": "2026-12-05",
+     "fecha": "2026-12-06",
      "valor": 550
     }
    ],
@@ -1739,7 +1739,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Corrientes",
    "valor": "Emergencia vigente",
    "unidad": "",
-   "fecha_dato": "2026-12-06",
+   "fecha_dato": "2026-12-07",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -1773,7 +1773,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Chaco",
    "valor": "Emergencia vencida",
    "unidad": "",
-   "fecha_dato": "2026-12-06",
+   "fecha_dato": "2026-12-07",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -1807,7 +1807,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Santa Fe",
    "valor": "Emergencia vigente",
    "unidad": "",
-   "fecha_dato": "2026-12-06",
+   "fecha_dato": "2026-12-07",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -1841,7 +1841,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Entre Ríos",
    "valor": "Emergencia vigente",
    "unidad": "",
-   "fecha_dato": "2026-12-06",
+   "fecha_dato": "2026-12-07",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -1875,7 +1875,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Misiones",
    "valor": "Plan sin emergencia",
    "unidad": "",
-   "fecha_dato": "2026-12-06",
+   "fecha_dato": "2026-12-07",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -1909,7 +1909,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Formosa",
    "valor": "Plan sin emergencia",
    "unidad": "",
-   "fecha_dato": "2026-12-06",
+   "fecha_dato": "2026-12-07",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -1943,7 +1943,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Buenos Aires",
    "valor": "Plan sin emergencia",
    "unidad": "",
-   "fecha_dato": "2026-12-06",
+   "fecha_dato": "2026-12-07",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -1977,7 +1977,7 @@
    "nombre": "Emergencia hídrica o climática provincial: CABA",
    "valor": "Plan sin emergencia",
    "unidad": "",
-   "fecha_dato": "2026-12-06",
+   "fecha_dato": "2026-12-07",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2011,7 +2011,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Córdoba",
    "valor": "Plan sin emergencia",
    "unidad": "",
-   "fecha_dato": "2026-12-06",
+   "fecha_dato": "2026-12-07",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2045,7 +2045,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Mendoza",
    "valor": "Emergencia vigente",
    "unidad": "",
-   "fecha_dato": "2026-12-06",
+   "fecha_dato": "2026-12-07",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2079,7 +2079,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Salta",
    "valor": "Plan sin emergencia",
    "unidad": "",
-   "fecha_dato": "2026-12-06",
+   "fecha_dato": "2026-12-07",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2113,7 +2113,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Jujuy",
    "valor": "Sin medidas halladas",
    "unidad": "",
-   "fecha_dato": "2026-12-06",
+   "fecha_dato": "2026-12-07",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2147,7 +2147,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Tucumán",
    "valor": "Sin medidas halladas",
    "unidad": "",
-   "fecha_dato": "2026-12-06",
+   "fecha_dato": "2026-12-07",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2181,7 +2181,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Santiago del Estero",
    "valor": "Sin medidas halladas",
    "unidad": "",
-   "fecha_dato": "2026-12-06",
+   "fecha_dato": "2026-12-07",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2215,7 +2215,7 @@
    "nombre": "Emergencia hídrica o climática provincial: La Pampa",
    "valor": "Sin medidas halladas",
    "unidad": "",
-   "fecha_dato": "2026-12-06",
+   "fecha_dato": "2026-12-07",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2249,7 +2249,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Río Negro",
    "valor": "Sin medidas halladas",
    "unidad": "",
-   "fecha_dato": "2026-12-06",
+   "fecha_dato": "2026-12-07",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2283,7 +2283,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Neuquén",
    "valor": "Emergencia vigente",
    "unidad": "",
-   "fecha_dato": "2026-12-06",
+   "fecha_dato": "2026-12-07",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2317,7 +2317,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Catamarca",
    "valor": "Sin medidas halladas",
    "unidad": "",
-   "fecha_dato": "2026-12-06",
+   "fecha_dato": "2026-12-07",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2351,7 +2351,7 @@
    "nombre": "Emergencia hídrica o climática provincial: La Rioja",
    "valor": "Sin medidas halladas",
    "unidad": "",
-   "fecha_dato": "2026-12-06",
+   "fecha_dato": "2026-12-07",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2385,7 +2385,7 @@
    "nombre": "Emergencia hídrica o climática provincial: San Juan",
    "valor": "Sin medidas halladas",
    "unidad": "",
-   "fecha_dato": "2026-12-06",
+   "fecha_dato": "2026-12-07",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2419,7 +2419,7 @@
    "nombre": "Emergencia hídrica o climática provincial: San Luis",
    "valor": "Sin medidas halladas",
    "unidad": "",
-   "fecha_dato": "2026-12-06",
+   "fecha_dato": "2026-12-07",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2453,7 +2453,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Chubut",
    "valor": "Plan sin emergencia",
    "unidad": "",
-   "fecha_dato": "2026-12-06",
+   "fecha_dato": "2026-12-07",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2487,7 +2487,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Santa Cruz",
    "valor": "Sin medidas halladas",
    "unidad": "",
-   "fecha_dato": "2026-12-06",
+   "fecha_dato": "2026-12-07",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2521,7 +2521,7 @@
    "nombre": "Emergencia hídrica o climática provincial: Tierra del Fuego",
    "valor": "Sin medidas halladas",
    "unidad": "",
-   "fecha_dato": "2026-12-06",
+   "fecha_dato": "2026-12-07",
    "fuente_original": "Boletines oficiales y gobiernos provinciales",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2555,7 +2555,7 @@
    "nombre": "Riesgo climático: Generación hidroeléctrica",
    "valor": "Mixto",
    "unidad": "",
-   "fecha_dato": "2026-12-06",
+   "fecha_dato": "2026-12-07",
    "fuente_original": "Alerta Hídrica, con datos de las fuentes de la sección",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2581,7 +2581,7 @@
    "nombre": "Riesgo climático: Transporte fluvial",
    "valor": "Riesgo medio",
    "unidad": "",
-   "fecha_dato": "2026-12-06",
+   "fecha_dato": "2026-12-07",
    "fuente_original": "Alerta Hídrica, con datos de las fuentes de la sección",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2610,7 +2610,7 @@
    "nombre": "Riesgo climático: Construcción",
    "valor": "Riesgo bajo",
    "unidad": "",
-   "fecha_dato": "2026-12-06",
+   "fecha_dato": "2026-12-07",
    "fuente_original": "Alerta Hídrica, con datos de las fuentes de la sección",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2634,7 +2634,7 @@
    "nombre": "Riesgo climático: Energía eléctrica",
    "valor": "Riesgo medio",
    "unidad": "",
-   "fecha_dato": "2026-12-06",
+   "fecha_dato": "2026-12-07",
    "fuente_original": "Alerta Hídrica, con datos de las fuentes de la sección",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2658,118 +2658,10 @@
  ],
  "novedades": [
   {
-   "id": "2026-12-06-alerta-smn-formosa",
-   "fecha_dato": "2026-12-06",
-   "titulo": "Alerta naranja del SMN en Formosa",
-   "resumen": "Tormentas fuertes con lluvia intensa en poco tiempo, granizo de diversos tamaños, ráfagas fuertes y actividad eléctrica frecuente; acumulados de más de 50 mm",
-   "tipo": "clima",
-   "eje": "Clima y riesgo productivo",
-   "alcance": {
-    "nivel": "provincia",
-    "provincia": "Formosa",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "subrubros": [],
-   "exposicion": [],
-   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-calor-extremo-para-este-domingo-6-de-diciembre-las-nid06122026/"
-  },
-  {
-   "id": "2026-12-06-alerta-smn-chaco",
-   "fecha_dato": "2026-12-06",
-   "titulo": "Alerta amarilla del SMN en Chaco",
-   "resumen": "Tormentas fuertes con granizo ocasional, ráfagas y actividad eléctrica frecuente",
-   "tipo": "clima",
-   "eje": "Clima y riesgo productivo",
-   "alcance": {
-    "nivel": "provincia",
-    "provincia": "Chaco",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "subrubros": [],
-   "exposicion": [],
-   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-calor-extremo-para-este-domingo-6-de-diciembre-las-nid06122026/"
-  },
-  {
-   "id": "2026-12-06-alerta-smn-misiones",
-   "fecha_dato": "2026-12-06",
-   "titulo": "Alerta amarilla del SMN en Misiones",
-   "resumen": "Tormentas fuertes con granizo ocasional, ráfagas y actividad eléctrica frecuente (toda la provincia)",
-   "tipo": "clima",
-   "eje": "Clima y riesgo productivo",
-   "alcance": {
-    "nivel": "provincia",
-    "provincia": "Misiones",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "subrubros": [],
-   "exposicion": [],
-   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-calor-extremo-para-este-domingo-6-de-diciembre-las-nid06122026/"
-  },
-  {
-   "id": "2026-12-06-alerta-smn-corrientes",
-   "fecha_dato": "2026-12-06",
-   "titulo": "Alerta amarilla del SMN en Corrientes",
-   "resumen": "Tormentas fuertes con granizo ocasional, ráfagas y actividad eléctrica frecuente",
-   "tipo": "clima",
-   "eje": "Clima y riesgo productivo",
-   "alcance": {
-    "nivel": "provincia",
-    "provincia": "Corrientes",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "subrubros": [],
-   "exposicion": [],
-   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-calor-extremo-para-este-domingo-6-de-diciembre-las-nid06122026/"
-  },
-  {
-   "id": "2026-12-06-alerta-smn-santa-fe",
-   "fecha_dato": "2026-12-06",
-   "titulo": "Alerta amarilla del SMN en Santa Fe",
-   "resumen": "Tormentas fuertes con granizo ocasional, ráfagas y actividad eléctrica frecuente",
-   "tipo": "clima",
-   "eje": "Clima y riesgo productivo",
-   "alcance": {
-    "nivel": "provincia",
-    "provincia": "Santa Fe",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "subrubros": [],
-   "exposicion": [],
-   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-calor-extremo-para-este-domingo-6-de-diciembre-las-nid06122026/"
-  },
-  {
-   "id": "2026-12-06-alerta-smn-cordoba",
-   "fecha_dato": "2026-12-06",
-   "titulo": "Alerta amarilla del SMN en Córdoba",
-   "resumen": "Tormentas fuertes con granizo ocasional, ráfagas y actividad eléctrica frecuente (oeste y sur, sobre todo a la noche)",
-   "tipo": "clima",
-   "eje": "Clima y riesgo productivo",
-   "alcance": {
-    "nivel": "provincia",
-    "provincia": "Córdoba",
-    "localidad": "",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "subrubros": [],
-   "exposicion": [],
-   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-calor-extremo-para-este-domingo-6-de-diciembre-las-nid06122026/"
-  },
-  {
-   "id": "2026-12-06-alerta-smn-san-luis",
-   "fecha_dato": "2026-12-06",
-   "titulo": "Alerta amarilla del SMN en San Luis",
-   "resumen": "Tormentas fuertes con granizo ocasional, ráfagas y actividad eléctrica frecuente",
+   "id": "2026-12-07-alerta-smn-san-luis",
+   "fecha_dato": "2026-12-07",
+   "titulo": "Alerta naranja del SMN en San Luis",
+   "resumen": "Tormentas fuertes, algunas localmente severas: 50 a 90 mm, granizo y ráfagas de más de 90 km/h (norte y parte del oeste, a la tarde); amarilla en el resto de la provincia",
    "tipo": "clima",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2781,13 +2673,67 @@
    "rubros": [],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-calor-extremo-para-este-domingo-6-de-diciembre-las-nid06122026/"
+   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-para-este-lunes-7-de-diciembre-las-provincias-afectadas-nid06122026/"
   },
   {
-   "id": "2026-12-06-alerta-smn-mendoza",
-   "fecha_dato": "2026-12-06",
+   "id": "2026-12-07-alerta-smn-cordoba",
+   "fecha_dato": "2026-12-07",
+   "titulo": "Alerta naranja del SMN en Córdoba",
+   "resumen": "Tormentas fuertes, algunas localmente severas: 50 a 90 mm, granizo y ráfagas de más de 90 km/h; amarilla en el noreste. La extensión de la naranja varía según la fuente",
+   "tipo": "clima",
+   "eje": "Clima y riesgo productivo",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Córdoba",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-para-este-lunes-7-de-diciembre-las-provincias-afectadas-nid06122026/"
+  },
+  {
+   "id": "2026-12-07-alerta-smn-la-rioja",
+   "fecha_dato": "2026-12-07",
+   "titulo": "Alerta naranja del SMN en La Rioja",
+   "resumen": "Tormentas fuertes, algunas localmente severas: 50 a 90 mm, granizo y ráfagas de más de 90 km/h (sur). Otra fuente la da en amarilla",
+   "tipo": "clima",
+   "eje": "Clima y riesgo productivo",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "La Rioja",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-para-este-lunes-7-de-diciembre-las-provincias-afectadas-nid06122026/"
+  },
+  {
+   "id": "2026-12-07-alerta-smn-la-pampa",
+   "fecha_dato": "2026-12-07",
+   "titulo": "Alerta amarilla del SMN en La Pampa",
+   "resumen": "Tormentas con granizo, 30 a 70 mm y ráfagas de hasta 90 km/h (centro y este, a la noche)",
+   "tipo": "clima",
+   "eje": "Clima y riesgo productivo",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "La Pampa",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-para-este-lunes-7-de-diciembre-las-provincias-afectadas-nid06122026/"
+  },
+  {
+   "id": "2026-12-07-alerta-smn-mendoza",
+   "fecha_dato": "2026-12-07",
    "titulo": "Alerta amarilla del SMN en Mendoza",
-   "resumen": "Tormentas fuertes con granizo ocasional, ráfagas y actividad eléctrica frecuente (noroeste)",
+   "resumen": "Tormentas con granizo ocasional, 20 a 40 mm y ráfagas de más de 60 km/h (este)",
    "tipo": "clima",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2799,67 +2745,49 @@
    "rubros": [],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-calor-extremo-para-este-domingo-6-de-diciembre-las-nid06122026/"
+   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-para-este-lunes-7-de-diciembre-las-provincias-afectadas-nid06122026/"
   },
   {
-   "id": "2026-12-06-alerta-smn-buenos-aires",
-   "fecha_dato": "2026-12-06",
-   "titulo": "Alerta amarilla del SMN en Buenos Aires",
-   "resumen": "Tormentas fuertes con granizo ocasional, ráfagas y actividad eléctrica frecuente; 20 a 50 mm (centro y sudeste: Bragado, Chivilcoy, 9 de Julio, 25 de Mayo, Saladillo, Las Flores, Azul, Olavarría, Tapalqué, Rauch, Ayacucho, Balcarce y zonas bajas de Tandil y Benito Juárez)",
+   "id": "2026-12-07-alerta-smn-san-juan",
+   "fecha_dato": "2026-12-07",
+   "titulo": "Alerta amarilla del SMN en San Juan",
+   "resumen": "Tormentas con granizo ocasional, 20 a 40 mm y ráfagas de más de 60 km/h (sur)",
    "tipo": "clima",
    "eje": "Clima y riesgo productivo",
    "alcance": {
     "nivel": "provincia",
-    "provincia": "Buenos Aires",
+    "provincia": "San Juan",
     "localidad": "",
     "pais": "Argentina"
    },
    "rubros": [],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-calor-extremo-para-este-domingo-6-de-diciembre-las-nid06122026/"
+   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-para-este-lunes-7-de-diciembre-las-provincias-afectadas-nid06122026/"
   },
   {
-   "id": "2026-12-06-alerta-smn-santa-cruz",
-   "fecha_dato": "2026-12-06",
-   "titulo": "Alerta amarilla del SMN en Santa Cruz",
-   "resumen": "Calor extremo (cordillera y noroeste)",
+   "id": "2026-12-07-alerta-smn-chubut",
+   "fecha_dato": "2026-12-07",
+   "titulo": "Alerta amarilla del SMN en Chubut",
+   "resumen": "Lluvias de 10 a 20 mm (centro, meseta y sur, a la noche)",
    "tipo": "clima",
    "eje": "Clima y riesgo productivo",
    "alcance": {
     "nivel": "provincia",
-    "provincia": "Santa Cruz",
+    "provincia": "Chubut",
     "localidad": "",
     "pais": "Argentina"
    },
    "rubros": [],
    "subrubros": [],
    "exposicion": [],
-   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-calor-extremo-para-este-domingo-6-de-diciembre-las-nid06122026/"
-  },
-  {
-   "id": "rio-itati-alerta",
-   "fecha_dato": "2026-12-05",
-   "titulo": "El río Paraná en Itatí está sobre la cota de alerta",
-   "resumen": "El Paraná marcó 6,81 m en Itatí (Corrientes) el 5 de diciembre; la cota de alerta es 6,80 m y la de evacuación, 7,50 m.",
-   "tipo": "clima",
-   "eje": "Clima y riesgo productivo",
-   "alcance": {
-    "nivel": "localidad",
-    "provincia": "Corrientes",
-    "localidad": "Itatí",
-    "pais": "Argentina"
-   },
-   "rubros": [],
-   "subrubros": [],
-   "exposicion": [],
-   "url": "https://francomartinlopez.github.io/alertahidrica/#rios"
+   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-para-este-lunes-7-de-diciembre-las-provincias-afectadas-nid06122026/"
   },
   {
    "id": "rio-barranqueras-alerta",
-   "fecha_dato": "2026-12-05",
+   "fecha_dato": "2026-12-06",
    "titulo": "El río Paraná en Barranqueras está sobre la cota de alerta",
-   "resumen": "El Paraná marcó 6,26 m en Barranqueras (Chaco) el 5 de diciembre; la cota de alerta es 6,00 m y la de evacuación, 6,50 m.",
+   "resumen": "El Paraná marcó 6,20 m en Barranqueras (Chaco) el 6 de diciembre; la cota de alerta es 6,00 m y la de evacuación, 6,50 m.",
    "tipo": "clima",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2875,9 +2803,9 @@
   },
   {
    "id": "rio-goya-alerta",
-   "fecha_dato": "2026-12-05",
+   "fecha_dato": "2026-12-06",
    "titulo": "El río Paraná en Goya está sobre la cota de alerta",
-   "resumen": "El Paraná marcó 5,48 m en Goya (Corrientes) el 5 de diciembre; la cota de alerta es 5,20 m y la de evacuación, 5,70 m.",
+   "resumen": "El Paraná marcó 5,48 m en Goya (Corrientes) el 6 de diciembre; la cota de alerta es 5,20 m y la de evacuación, 5,70 m.",
    "tipo": "clima",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2893,9 +2821,9 @@
   },
   {
    "id": "rio-reconquista-alerta",
-   "fecha_dato": "2026-12-05",
+   "fecha_dato": "2026-12-06",
    "titulo": "El río Paraná en Reconquista está sobre la cota de alerta",
-   "resumen": "El Paraná marcó 5,15 m en Reconquista (Santa Fe) el 5 de diciembre; la cota de alerta es 5,10 m y la de evacuación, 5,30 m.",
+   "resumen": "El Paraná marcó 5,21 m en Reconquista (Santa Fe) el 6 de diciembre; la cota de alerta es 5,10 m y la de evacuación, 5,30 m.",
    "tipo": "clima",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2911,9 +2839,9 @@
   },
   {
    "id": "rio-la-paz-alerta",
-   "fecha_dato": "2026-12-05",
+   "fecha_dato": "2026-12-06",
    "titulo": "El río Paraná en La Paz está sobre la cota de alerta",
-   "resumen": "El Paraná marcó 5,87 m en La Paz (Entre Ríos) el 5 de diciembre; la cota de alerta es 5,80 m y la de evacuación, 6,15 m.",
+   "resumen": "El Paraná marcó 5,86 m en La Paz (Entre Ríos) el 6 de diciembre; la cota de alerta es 5,80 m y la de evacuación, 6,15 m.",
    "tipo": "clima",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2929,9 +2857,9 @@
   },
   {
    "id": "rio-santa-fe-alerta",
-   "fecha_dato": "2026-12-05",
+   "fecha_dato": "2026-12-06",
    "titulo": "El río Paraná en Santa Fe está sobre la cota de alerta",
-   "resumen": "El Paraná marcó 5,38 m en Santa Fe el 5 de diciembre; la cota de alerta es 5,30 m y la de evacuación, 5,70 m.",
+   "resumen": "El Paraná marcó 5,31 m en Santa Fe el 6 de diciembre; la cota de alerta es 5,30 m y la de evacuación, 5,70 m.",
    "tipo": "clima",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2947,9 +2875,9 @@
   },
   {
    "id": "rio-parana-evacuacion",
-   "fecha_dato": "2026-12-05",
+   "fecha_dato": "2026-12-06",
    "titulo": "El río Paraná en Paraná está sobre la cota de evacuación",
-   "resumen": "El Paraná marcó 5,19 m en Paraná (Entre Ríos) el 5 de diciembre; la cota de alerta es 4,70 m y la de evacuación, 5,00 m.",
+   "resumen": "El Paraná marcó 5,16 m en Paraná (Entre Ríos) el 6 de diciembre; la cota de alerta es 4,70 m y la de evacuación, 5,00 m.",
    "tipo": "clima",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2965,9 +2893,9 @@
   },
   {
    "id": "rio-victoria-evacuacion",
-   "fecha_dato": "2026-12-05",
+   "fecha_dato": "2026-12-06",
    "titulo": "El río Paraná en Victoria está sobre la cota de evacuación",
-   "resumen": "El Paraná marcó 5,36 m en Victoria (Entre Ríos) el 5 de diciembre; la cota de alerta es 4,60 m y la de evacuación, 4,90 m.",
+   "resumen": "El Paraná marcó 5,33 m en Victoria (Entre Ríos) el 6 de diciembre; la cota de alerta es 4,60 m y la de evacuación, 4,90 m.",
    "tipo": "clima",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2983,9 +2911,9 @@
   },
   {
    "id": "rio-puerto-pilcomayo-alerta",
-   "fecha_dato": "2026-12-05",
+   "fecha_dato": "2026-12-06",
    "titulo": "El río Paraguay en Puerto Pilcomayo está sobre la cota de alerta",
-   "resumen": "El Paraguay marcó 5,49 m en Puerto Pilcomayo (Formosa) el 5 de diciembre; la cota de alerta es 5,35 m y la de evacuación, 6,00 m.",
+   "resumen": "El Paraguay marcó 5,63 m en Puerto Pilcomayo (Formosa) el 6 de diciembre; la cota de alerta es 5,35 m y la de evacuación, 6,00 m.",
    "tipo": "clima",
    "eje": "Clima y riesgo productivo",
    "alcance": {
@@ -2998,6 +2926,24 @@
    "subrubros": [],
    "exposicion": [],
    "url": "https://francomartinlopez.github.io/alertahidrica/#rios"
+  },
+  {
+   "id": "2026-12-06-temporal-necochea-quequen-y-mar-del-plata",
+   "fecha_dato": "2026-12-06",
+   "titulo": "Temporal con granizo, viento y lluvia intensa en Necochea, Quequén y Mar del Plata (Buenos Aires)",
+   "resumen": "Temporal con granizo y ráfagas a la tarde, bajo alerta amarilla; sin medición de viento ni de lluvia publicada. En Necochea, una vivienda sin techo (48 y 129), árboles caídos, calles anegadas, vehículos golpeados por el granizo y puestos destruidos en la plaza Dardo Rocha; cortes de luz en Necochea y Quequén, sin cifra de usuarios.",
+   "tipo": "clima",
+   "eje": "Clima y riesgo productivo",
+   "alcance": {
+    "nivel": "provincia",
+    "provincia": "Buenos Aires",
+    "localidad": "",
+    "pais": "Argentina"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [],
+   "url": "https://www.diario3.com.ar/un-violento-temporal-azoto-necochea-y-quequen-granizo-destrozos-y-cortes-de-energia/"
   },
   {
    "id": "2026-12-03-temporal-perico",
@@ -4081,6 +4027,19 @@
    },
    "rubros": [],
    "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
+  },
+  {
+   "fecha": "2027-02-05",
+   "evento": "Pronóstico estacional del ECMWF (SEAS5): Niño-3.4 y lluvias de los próximos meses",
+   "eje": "Clima y riesgo productivo",
+   "alcance": {
+    "nivel": "mundo",
+    "provincia": "",
+    "localidad": "",
+    "pais": ""
+   },
+   "rubros": [],
+   "url": "https://www.ecmwf.int/en/forecasts/datasets/nino-plumes-seasonal-forecast-seas5"
   }
  ],
  "faltantes": [

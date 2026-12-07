@@ -1,16 +1,16 @@
 {
- "actualizado": "2026-12-06",
- "desde": "2026-09-07",
+ "actualizado": "2026-12-07",
+ "desde": "2026-09-08",
  "nota": "Fenómenos meteorológicos y climáticos anómalos con al menos un muerto, 1.000 afectados o evacuados, una emergencia declarada, una alerta naranja o roja de GDACS, un récord confirmado o una intensidad física muy inusual o extrema respecto de lo normal del lugar. No se asume relación con El Niño. Áreas y trayectorias aproximadas.",
  "comparacion": {
-  "ventana": "1 de septiembre a 30 de noviembre",
+  "ventana": "8 de septiembre a 7 de diciembre",
   "fuente": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH",
   "nota": "Alertas naranja y roja de GDACS que se superponen con la ventana de cada año. GDACS cubre ciclones e inundaciones desde antes de 2012, sequías desde 2018 con cambios de método e incendios desde 2021, así que las barras no son del todo comparables entre años. Las alertas de GDACS combinan la fuerza del fenómeno con la población expuesta y su vulnerabilidad, así que también miden impacto posible, no solo intensidad.",
   "anios": [
    {
     "a": 2012,
     "TC": 5,
-    "FL": 6,
+    "FL": 5,
     "DR": 0,
     "WF": 0,
     "rojas": 3
@@ -25,16 +25,16 @@
    },
    {
     "a": 2014,
-    "TC": 4,
+    "TC": 5,
     "FL": 6,
     "DR": 0,
     "WF": 0,
-    "rojas": 3
+    "rojas": 4
    },
    {
     "a": 2015,
     "TC": 6,
-    "FL": 3,
+    "FL": 5,
     "DR": 0,
     "WF": 0,
     "rojas": 3
@@ -45,7 +45,7 @@
     "FL": 6,
     "DR": 0,
     "WF": 0,
-    "rojas": 5
+    "rojas": 6
    },
    {
     "a": 2017,
@@ -59,25 +59,25 @@
     "a": 2018,
     "TC": 10,
     "FL": 2,
-    "DR": 16,
+    "DR": 15,
     "WF": 0,
     "rojas": 7
    },
    {
     "a": 2019,
-    "TC": 0,
-    "FL": 0,
-    "DR": 0,
+    "TC": 8,
+    "FL": 7,
+    "DR": 9,
     "WF": 0,
-    "rojas": 0
+    "rojas": 4
    },
    {
     "a": 2020,
-    "TC": 0,
-    "FL": 0,
-    "DR": 0,
+    "TC": 12,
+    "FL": 6,
+    "DR": 5,
     "WF": 0,
-    "rojas": 0
+    "rojas": 7
    },
    {
     "a": 2021,
@@ -89,43 +89,43 @@
    },
    {
     "a": 2022,
-    "TC": 0,
-    "FL": 0,
-    "DR": 0,
+    "TC": 12,
+    "FL": 5,
+    "DR": 1,
     "WF": 0,
-    "rojas": 0
+    "rojas": 6
    },
    {
     "a": 2023,
-    "TC": 11,
+    "TC": 8,
     "FL": 5,
     "DR": 3,
-    "WF": 2,
-    "rojas": 10
+    "WF": 1,
+    "rojas": 8
    },
    {
     "a": 2024,
-    "TC": 18,
+    "TC": 16,
     "FL": 8,
     "DR": 2,
     "WF": 3,
-    "rojas": 8
+    "rojas": 7
    },
    {
     "a": 2025,
     "TC": 11,
-    "FL": 11,
+    "FL": 12,
     "DR": 3,
     "WF": 0,
-    "rojas": 7
+    "rojas": 8
    },
    {
     "a": 2026,
-    "TC": 0,
-    "FL": 0,
-    "DR": 0,
+    "TC": 7,
+    "FL": 2,
+    "DR": 5,
     "WF": 0,
-    "rojas": 0
+    "rojas": 4
    }
   ]
  },
@@ -142,7 +142,7 @@
     "90": "capas/anom_temp_90.png"
    }
   },
-  "hasta": "2026-12-04",
+  "hasta": "2026-12-05",
   "nota": "Datos: NOAA CPC (análisis diario con estaciones, grilla de 0,5°, solo sobre tierra). Normal: 1991-2020. En zonas con pocas estaciones, como gran parte de África, el dato es menos confiable."
  },
  "revisados": {
@@ -1996,9 +1996,9 @@
     ],
     "r": 280
    },
-   "muertes": 35,
-   "afectados": 135865,
-   "texto": "Casi tres meses de lluvia desbordaron ríos en la costa. Según la Secretaría Nacional de Gestión de Riesgos, desde el 29 de agosto hubo 1.716 eventos en las 24 provincias (60% inundaciones y 17% deslizamientos) y 102.187 personas afectadas al 19 de noviembre; el corte del 17 contaba 14 muertos. La OPS registraba al 13 de noviembre 20.312 viviendas afectadas y 93 destruidas. Al 27 de noviembre, la Secretaría de Gestión de Riesgos suma más de 121.000 afectados o damnificados en casi tres meses y la prensa internacional informa 34 muertos; en Manta se desbordaron dos ríos y hubo inundaciones en Machala, Daule, Durán y Samborondón, con un puente caído en Los Ríos. El informe N° 114 de la Secretaría Nacional de Gestión de Riesgos (corte al 29 de noviembre) suma **35 muertos, 23 heridos y 135.865 afectados o damnificados**, 2.323 eventos en las 24 provincias, 36.056 viviendas afectadas y 130 destruidas; en el aeropuerto de Guayaquil cayeron 529,5 mm en noviembre hasta el 27, contra un promedio mensual de 22,2 mm.",
+   "muertes": 40,
+   "afectados": 155000,
+   "texto": "Casi tres meses de lluvia desbordaron ríos en la costa. Según la Secretaría Nacional de Gestión de Riesgos, desde el 29 de agosto hubo 1.716 eventos en las 24 provincias (60% inundaciones y 17% deslizamientos) y 102.187 personas afectadas al 19 de noviembre; el corte del 17 contaba 14 muertos. La OPS registraba al 13 de noviembre 20.312 viviendas afectadas y 93 destruidas. Al 27 de noviembre, la Secretaría de Gestión de Riesgos suma más de 121.000 afectados o damnificados en casi tres meses y la prensa internacional informa 34 muertos; en Manta se desbordaron dos ríos y hubo inundaciones en Machala, Daule, Durán y Samborondón, con un puente caído en Los Ríos. El informe N° 114 de la Secretaría Nacional de Gestión de Riesgos (corte al 29 de noviembre) suma **35 muertos, 23 heridos y 135.865 afectados o damnificados**, 2.323 eventos en las 24 provincias, 36.056 viviendas afectadas y 130 destruidas; en el aeropuerto de Guayaquil cayeron 529,5 mm en noviembre hasta el 27, contra un promedio mensual de 22,2 mm. El 5 y 6 de diciembre, un aluvión en San Vicente (Manabí) dejó cinco muertos y unas 9.300 personas afectadas, y un deslizamiento en Nuevo Israel (Santo Domingo) mató a cinco niños de una familia. El balance nacional difundido el 5 de diciembre sumaba unos 40 muertos desde fines de agosto y más de 155.000 afectados; no está claro si incluye a todas las víctimas de esos dos días.",
    "danos": {
     "texto": "36.056 viviendas afectadas y 130 destruidas y más de 10.490 ha de cultivos perdidas (SNGR, corte del 29 de noviembre); pérdidas agrícolas de USD 60,8 millones según el balance difundido el 27 de octubre.",
     "usd": 60.8,
@@ -2015,6 +2015,10 @@
      {
       "cat": "vivienda",
       "t": "En Milagro, 283 personas quedaron albergadas en dos escuelas tras la inundación del 14 de noviembre."
+     },
+     {
+      "cat": "agro",
+      "t": "Más de 500 ha de camaroneras destruidas en el estuario del río Chone, según el gremio (6 de diciembre)."
      }
     ],
     "mediano": [],
@@ -2101,6 +2105,30 @@
     {
      "t": "Infobae (SNGR), 30-nov-2026",
      "u": "https://www.infobae.com/america/america-latina/2026/11/30/el-nino-alcanzo-su-fase-madura-en-ecuador-y-cientificos-advierten-que-las-lluvias-podrian-intensificarse-en-2027/"
+    },
+    {
+     "t": "El Diario (Ecuador), 6-dic-2026",
+     "u": "https://www.eldiario.ec/manabi/aumenta-a-cinco-la-cifra-de-fallecidos-por-las-inundaciones-en-san-vicente-06122026/"
+    },
+    {
+     "t": "Primicias, 6-dic-2026",
+     "u": "https://www.primicias.ec/sociedad/elnino-ecuador-lluvias-emergencias-inundaciones-afectados-sanvicente-manabi-6diciembre-138757/"
+    },
+    {
+     "t": "The Weather Channel (AP), 6-dic-2026",
+     "u": "https://weather.com/2026/12/06/news/weather/children-killed-as-heavy-rains-in-ecuador-unleash-landslide-and-floods"
+    },
+    {
+     "t": "Infobae, 6-dic-2026",
+     "u": "https://www.infobae.com/america/america-latina/2026/12/06/las-intensas-lluvias-en-el-centro-de-ecuador-provocaron-inundaciones-que-dejaron-al-menos-dos-muertos-y-danos-en-mas-de-400-casas/"
+    },
+    {
+     "t": "Filo News, 6-dic-2026",
+     "u": "https://www.filo.news/noticia/2026/12/06/inundaciones-en-ecuador-al-menos-40-muertos-por-las-lluvias-asociadas-al-fenomeno-de-el-nino"
+    },
+    {
+     "t": "El Diario (Ecuador), camaroneras, 6-dic-2026",
+     "u": "https://www.eldiario.ec/manabi/mas-de-500-hectareas-de-camaroneras-destruidas-por-inundaciones-en-el-estuario-del-rio-chone-06122026/"
     }
    ],
    "impacto": null,
@@ -2331,7 +2359,7 @@
     "r": 230
    },
    "muertes": 1,
-   "texto": "Unas 4.200 familias evacuadas en cuatro departamentos en octubre según la Secretaría de Emergencia Nacional, y un muerto en Ciudad del Este. En diciembre crece el río Paraguay: el 4 llegó a 4,75 m en Asunción, en alerta naranja, con más de 150 familias (unas 1.000 personas) afectadas y la previsión municipal de unas 3.000 familias la semana siguiente.",
+   "texto": "Unas 4.200 familias evacuadas en cuatro departamentos en octubre según la Secretaría de Emergencia Nacional, y un muerto en Ciudad del Este. En diciembre crece el río Paraguay: el 6 llegó a 5,12 m en Asunción, a 38 cm de la alerta roja municipal, y Puerto Antequera igualó su máximo histórico (6,30 m); la ciudad contaba el 4 más de 150 familias (unas 1.000 personas) afectadas y la previsión municipal de unas 3.000 familias la semana siguiente.",
    "efectos": {
     "corto": [
      {
@@ -2363,6 +2391,14 @@
     {
      "t": "ABC Color, 19 oct",
      "u": "https://www.abc.com.py/nacionales/2026/10/19/el-rio-paraguay-casi-llega-a-los-tres-metros-en-la-bahia-de-asuncion/"
+    },
+    {
+     "t": "ABC Color, 6-dic-2026",
+     "u": "https://www.abc.com.py/clima/2026/12/06/rio-paraguay-sube-18-cm-en-asuncion-y-esta-al-borde-de-la-alerta-roja/"
+    },
+    {
+     "t": "GDACS, alerta verde",
+     "u": "https://www.gdacs.org/report.aspx?eventid=1104311&eventtype=FL"
     }
    ],
    "impacto": null,
@@ -2375,13 +2411,19 @@
     "fuente": null,
     "texto": ""
    },
-   "origen": "noticias",
-   "gdacs": [],
+   "origen": "ambos",
+   "gdacs": [
+    {
+     "t": "FL",
+     "id": 1104311,
+     "a": "verde"
+    }
+   ],
    "intensidad": {
-    "nivel": 1,
-    "medida": "el río Paraguay subió más de 1 m en Asunción en 15 días",
-    "ref": "crecida importante, con apertura de compuertas en Itaipú y Yacyretá",
-    "fuente": null
+    "nivel": 3,
+    "medida": "río Paraguay en 6,30 m en Puerto Antequera (6 de diciembre)",
+    "ref": "Iguala el máximo histórico de la serie de Meteorología e Hidrología",
+    "fuente": 5
    }
   },
   {
@@ -2401,8 +2443,8 @@
     "r": 330
    },
    "muertes": 3,
-   "evacuados": 3727,
-   "texto": "El 4 de diciembre el Paraná seguía sobre el nivel de evacuación en Paraná (5,22 m) y Victoria, y en alerta de Itatí a Santa Fe; el río Paraguay subía unos 20 cm por día en Puerto Pilcomayo (5,17 m), con familias evacuadas y compuertas cerradas en Formosa y Clorinda. El río Uruguay baja. Hay unas 3.700 personas evacuadas o autoevacuadas, sobre todo en Chaco (1.695) y Corrientes (1.381). Murieron tres trabajadores rurales que trasladaban hacienda.",
+   "evacuados": 3832,
+   "texto": "El 6 de diciembre el Paraná seguía sobre el nivel de evacuación en Paraná (5,16 m) y Victoria (5,33 m), y en alerta en Barranqueras, Goya, Reconquista, La Paz y Santa Fe; el río Paraguay seguía subiendo en Puerto Pilcomayo (5,63 m, a 37 cm de la evacuación), con familias evacuadas y compuertas cerradas en Formosa y Clorinda. El río Uruguay baja. Hay unas 3.800 personas evacuadas o autoevacuadas, sobre todo en Chaco (1.695) y Corrientes (1.381). Murieron tres trabajadores rurales que trasladaban hacienda.",
    "danos": {
     "texto": "Sin estimación publicada. El Senasa registra unos 147.500 bovinos y bubalinos evacuados desde agosto en cinco provincias.",
     "usd": null,
@@ -2431,7 +2473,7 @@
    "criterio": "muertes",
    "fuentes": [
     {
-     "t": "Agrofy (INA/Prefectura), 4-dic-2026",
+     "t": "Agrofy (INA/Prefectura), 6-dic-2026",
      "u": "https://news.agrofy.com.ar/altura-de-los-rios"
     },
     {
@@ -5066,76 +5108,6 @@
     "medida": "83 mm, y cerca de 100 mm en zonas altas, en menos de 40 minutos",
     "ref": "Copeco; no se publicó comparación con lo normal",
     "fuente": 1
-   }
-  },
-  {
-   "id": "oce-n02",
-   "tipo": "calor",
-   "titulo": "Calor récord al inicio de la primavera en el este",
-   "lugar": "Sídney (Nueva Gales del Sur) y sudeste de Queensland",
-   "pais": "Australia",
-   "inicio": "2026-09-01",
-   "fin": "2026-09-07",
-   "geom": {
-    "t": "area",
-    "c": [
-     152.0,
-     -30.0
-    ],
-    "r": 500
-   },
-   "impacto": null,
-   "muertes": null,
-   "afectados": null,
-   "evacuados": null,
-   "texto": "Las temperaturas llegaron a 12 °C sobre lo normal y se batieron récords de comienzo de temporada, como 32,4 °C en el aeropuerto de Sídney el 5 de septiembre y 34,5 °C en Gympie. Sídney tuvo el inicio de primavera más cálido desde 1858. Se declararon prohibiciones totales de fuego y el 6 de septiembre había 78 incendios activos en el sudeste de Queensland.",
-   "danos": {
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null,
-    "texto": ""
-   },
-   "efectos": {
-    "corto": [
-     {
-      "cat": "servicios",
-      "t": "Prohibición total de fuego en el Gran Sídney (5-sep) y en Ipswich y Lockyer Valley (6-sep)."
-     },
-     {
-      "cat": "transporte",
-      "t": "Un incendio en Plainland cortó temporalmente la autopista Warrego entre Brisbane y Toowoomba."
-     }
-    ],
-    "mediano": [],
-    "largo": []
-   },
-   "criterio": "record",
-   "fuentes": [
-    {
-     "t": "Bureau of Meteorology, resumen mensual de septiembre 2026 (1-oct-2026)",
-     "u": "https://www.bom.gov.au/clim_data/IDCKGC1AR0/202609.summary.shtml"
-    },
-    {
-     "t": "Illawarra Mercury, 5-sep-2026",
-     "u": "https://www.illawarramercury.com.au/story/9344317/hot-weather-breaks-spring-records-triggers-fire-ban/"
-    },
-    {
-     "t": "The New Daily, 7-sep-2026",
-     "u": "https://www.thenewdaily.com.au/news/weather/2026/09/07/bushfires-spring-temperatures-soar"
-    },
-    {
-     "t": "UA.News, 6-sep-2026",
-     "u": "https://ua.news/en/world/na-pivdennomu-skhodi-kvinslendu-zafiksuvali-78-lisovikh-pozhezh"
-    }
-   ],
-   "origen": "noticias",
-   "gdacs": [],
-   "intensidad": {
-    "nivel": 2,
-    "medida": "32,4 °C en el aeropuerto de Sídney el 5-sep; hasta 12 °C sobre lo normal",
-    "ref": "récords de comienzo de temporada; el inicio de primavera más cálido en Sídney (Observatory Hill) desde 1858",
-    "fuente": 0
    }
   },
   {
@@ -11046,7 +11018,7 @@
    "muertes": 1,
    "afectados": null,
    "evacuados": null,
-   "texto": "El río Tumbes superó el umbral naranja en la estación El Tigre (811,93 m³/s el 24 de noviembre) y el Ministerio de Desarrollo Agrario habló de un caudal inédito en un siglo; hubo evacuaciones en Puerto Perú por el río Zarumilla. En Piura, declarada en emergencia, cayeron 134 mm en Tambogrande y 118 mm en Las Lomas. El 26 y 27 de noviembre, unas 12 horas de lluvia inundaron el centro de Piura, con unas 2.000 familias afectadas según el balance preliminar de Defensa Civil y pacientes del hospital José Cayetano Heredia trasladados. En Piura cayeron 143 mm en 24 horas, un récord, y el 28 de noviembre había unas 400 personas rescatadas de casas inundadas y una docena todavía atrapadas; el río Tumbes cubrió parte de la Panamericana. El 28 de noviembre murió una mujer en Piura. Al 30 de noviembre, Indeci contaba unas 2.000 familias afectadas en Piura y, en Tumbes, 324 damnificados y 625 afectados, con 893 distritos del país en estado de emergencia.",
+   "texto": "El río Tumbes superó el umbral naranja en la estación El Tigre (811,93 m³/s el 24 de noviembre) y el Ministerio de Desarrollo Agrario habló de un caudal inédito en un siglo; hubo evacuaciones en Puerto Perú por el río Zarumilla. En Piura, declarada en emergencia, cayeron 134 mm en Tambogrande y 118 mm en Las Lomas. El 26 y 27 de noviembre, unas 12 horas de lluvia inundaron el centro de Piura, con unas 2.000 familias afectadas según el balance preliminar de Defensa Civil y pacientes del hospital José Cayetano Heredia trasladados. En Piura cayeron 143 mm en 24 horas, un récord, y el 28 de noviembre había unas 400 personas rescatadas de casas inundadas y una docena todavía atrapadas; el río Tumbes cubrió parte de la Panamericana. El 28 de noviembre murió una mujer en Piura. Al 30 de noviembre, Indeci contaba unas 2.000 familias afectadas en Piura y, en Tumbes, 324 damnificados y 625 afectados, con 893 distritos del país en estado de emergencia. Al 2 de diciembre, Piura contaba 947 damnificados y 539 viviendas inhabitables. El 5 de diciembre, cinco horas de lluvia volvieron a inundar Tumbes y Piura, con más de un metro de agua en dos urbanizaciones piuranas.",
    "intensidad": {
     "nivel": 3,
     "medida": "143 mm en 24 horas en Piura",
@@ -11091,6 +11063,14 @@
     {
      "t": "Infobae Perú, 30-nov-2026",
      "u": "https://www.infobae.com/peru/2026/11/30/el-papa-leon-xiv-expresa-solidaridad-con-las-familias-afectadas-por-las-inundaciones-en-el-norte-de-peru/"
+    },
+    {
+     "t": "Infobae Perú, 3-dic-2026",
+     "u": "https://www.infobae.com/peru/2026/12/03/fenomeno-el-nino-golpea-piura-casi-1000-damnificados-y-mas-de-500-viviendas-inhabitables-tras-las-inundaciones/"
+    },
+    {
+     "t": "Prensa Mercosur, 6-dic-2026",
+     "u": "https://prensamercosur.org/2026/12/06/peru-peru-cinco-horas-de-lluvia-inundan-tumbes-y-piura-y-obligan-al-ejercito-a-intervenir/"
     }
    ]
   },
@@ -11694,7 +11674,7 @@
     ],
     "r": 250
    },
-   "texto": "La Oficina de Meteorología mantiene una alerta de ola de calor severa a extrema para gran parte de Sydney y el este de Nueva Gales del Sur hasta el lunes 7. El viernes 4, Bellambi (Wollongong) llegó a 39,8 °C, récord de diciembre, Sydney Harbour a 39,4 °C, el día de diciembre más cálido desde 2005, y Richmond a 41,7 °C.",
+   "texto": "La Oficina de Meteorología mantiene una alerta de ola de calor severa a extrema para gran parte de Sydney y el este de Nueva Gales del Sur hasta el lunes 7. El viernes 4, Bellambi (Wollongong) llegó a 39,8 °C, récord de diciembre, Sydney Harbour a 39,4 °C, el día de diciembre más cálido desde 2005, y Richmond a 41,7 °C. En Australia Occidental, Marble Bar llegó a 47,0 °C el miércoles 2; la isla Gabo (Victoria) tuvo su día de diciembre más cálido en 51 años (37,5 °C). La masa de calor seguiría sobre el interior al menos hasta mediados de la semana del 7.",
    "intensidad": {
     "nivel": 2,
     "medida": "39,8 °C en Bellambi (Wollongong)",
@@ -11713,6 +11693,169 @@
     {
      "t": "ABC News (Australia), 4-dic-2026",
      "u": "https://www.abc.net.au/news/2026-12-04/nsw-how-people-are-coping-with-summer-heatwave/107451878"
+    },
+    {
+     "t": "ABC News (Australia), 5-dic-2026",
+     "u": "https://www.abc.net.au/news/2026-12-05/heatwave-weather-intensifies-across-australia/107463152"
+    }
+   ]
+  },
+  {
+   "origen": "noticias",
+   "gdacs": [],
+   "impacto": null,
+   "muertes": null,
+   "afectados": null,
+   "evacuados": null,
+   "efectos": {
+    "corto": [
+     {
+      "cat": "servicios",
+      "t": "Más de 25.000 usuarios sin luz en Texas, Arkansas, Misisipi y Luisiana el domingo a la mañana."
+     }
+    ],
+    "mediano": [],
+    "largo": []
+   },
+   "id": "nam-am1",
+   "tipo": "tornado",
+   "titulo": "Tornado EF3 en Siloam Springs, Arkansas: 36 heridos",
+   "lugar": "Siloam Springs, Arkansas",
+   "pais": "EE.UU.",
+   "inicio": "2026-12-06",
+   "fin": "2026-12-06",
+   "geom": {
+    "t": "punto",
+    "c": [
+     -94.54,
+     36.19
+    ]
+   },
+   "texto": "Un tornado golpeó Siloam Springs (unos 20.000 habitantes) en la madrugada del domingo 6, con al menos 36 heridos y sin muertes confirmadas. La gobernadora de Arkansas declaró el estado de emergencia. Hubo unos diez reportes de tornados en Texas, Oklahoma y Arkansas.",
+   "intensidad": {
+    "nivel": 2,
+    "medida": "EF3 (clasificación preliminar)",
+    "ref": "Escala Fujita mejorada, de 0 a 5; inspección del Servicio Meteorológico Nacional de EE.UU.",
+    "fuente": 0
+   },
+   "danos": {
+    "usd": null,
+    "rango": null,
+    "tipo": null,
+    "fuente": null,
+    "texto": "Decenas de edificios destruidos."
+   },
+   "criterio": "emergencia",
+   "fuentes": [
+    {
+     "t": "The Weather Channel, 6-dic-2026",
+     "u": "https://weather.com/2026/12/06/news/weather/severe-storms-tornado-impacts-siloam-springs-arkansas"
+    },
+    {
+     "t": "USA Today (Yahoo), 6-dic-2026",
+     "u": "https://www.yahoo.com/news/weather-news/articles/damaging-tornadoes-flooding-reported-major-161923281.html"
+    },
+    {
+     "t": "ABC News, 6-dic-2026",
+     "u": "https://abcnews.com/US/severe-weather-heads-east-after-tornadoes-hit-south/story?id=138701454"
+    }
+   ]
+  },
+  {
+   "origen": "noticias",
+   "gdacs": [],
+   "impacto": null,
+   "muertes": 3,
+   "afectados": null,
+   "evacuados": null,
+   "efectos": {
+    "corto": [],
+    "mediano": [],
+    "largo": []
+   },
+   "id": "sam-am1",
+   "tipo": "lluvia",
+   "titulo": "Temporal en el interior de San Pablo: tres muertos",
+   "lugar": "Jaú, Lins, Pederneiras y Piracicaba, San Pablo",
+   "pais": "Brasil",
+   "inicio": "2026-11-30",
+   "fin": "2026-12-01",
+   "geom": {
+    "t": "area",
+    "c": [
+     -48.9,
+     -22.2
+    ],
+    "r": 120
+   },
+   "texto": "El temporal del lunes 30 de noviembre dejó tres muertos: uno en Jaú y dos trabajadores de una planta azucarera en Lins. Unas 50 personas dejaron sus casas en Guarulhos y el río Piracicaba pasó los 5 metros.",
+   "intensidad": {
+    "nivel": null,
+    "medida": "río Piracicaba sobre los 5 m",
+    "ref": "Sin comparación con lo normal publicada",
+    "fuente": 0
+   },
+   "danos": {
+    "usd": null,
+    "rango": null,
+    "tipo": null,
+    "fuente": null,
+    "texto": "Árboles caídos y cortes de luz en Tremembé."
+   },
+   "criterio": "muertes",
+   "fuentes": [
+    {
+     "t": "O Tempo (Folhapress), 1-dic-2026",
+     "u": "https://www.otempo.com.br/brasil/2026/12/1/temporal-mata-tres-pessoas-e-causa-estragos-em-cidades-do-interior-de-sao-paulo"
+    }
+   ]
+  },
+  {
+   "origen": "noticias",
+   "gdacs": [],
+   "impacto": null,
+   "muertes": 3,
+   "afectados": 11000,
+   "evacuados": 2897,
+   "efectos": {
+    "corto": [],
+    "mediano": [],
+    "largo": []
+   },
+   "id": "sam-am2",
+   "tipo": "lluvia",
+   "titulo": "Temporada de lluvias en Minas Gerais: tres muertos y 11.000 afectados",
+   "lugar": "110 municipios de Minas Gerais",
+   "pais": "Brasil",
+   "inicio": "2026-10-30",
+   "fin": null,
+   "geom": {
+    "t": "area",
+    "c": [
+     -44.0,
+     -19.2
+    ],
+    "r": 330
+   },
+   "texto": "La Defensa Civil estatal contaba al 1 de diciembre tres muertos (en Guarará, Belo Horizonte y Lagoa dos Patos, entre el 30 de octubre y el 20 de noviembre), unas 11.000 personas afectadas, unas 2.700 desalojadas y 197 sin hogar, con 129 eventos en 110 municipios y 52 decretos de emergencia.",
+   "intensidad": {
+    "nivel": null,
+    "medida": "129 eventos en 110 municipios",
+    "ref": "Sin dato de lluvia comparado con lo normal",
+    "fuente": 0
+   },
+   "danos": {
+    "usd": null,
+    "rango": null,
+    "tipo": null,
+    "fuente": null,
+    "texto": "Sin estimación publicada."
+   },
+   "criterio": "muertes",
+   "fuentes": [
+    {
+     "t": "Metrópoles (Defensa Civil), 2-dic-2026",
+     "u": "https://www.metropoles.com/minas-gerais/dezembro-tera-mais-chuva-e-calor-em-minas-estado-ja-soma-3-mortes"
     }
    ]
   }
