@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-07",
- "desde": "2026-09-08",
+ "actualizado": "2026-12-08",
+ "desde": "2026-09-09",
  "nota": "Fenómenos meteorológicos y climáticos anómalos con al menos un muerto, 1.000 afectados o evacuados, una emergencia declarada, una alerta naranja o roja de GDACS, un récord confirmado o una intensidad física muy inusual o extrema respecto de lo normal del lugar. No se asume relación con El Niño. Áreas y trayectorias aproximadas.",
  "comparacion": {
   "ventana": "8 de septiembre a 7 de diciembre",
@@ -142,7 +142,7 @@
     "90": "capas/anom_temp_90.png"
    }
   },
-  "hasta": "2026-12-05",
+  "hasta": "2026-12-06",
   "nota": "Datos: NOAA CPC (análisis diario con estaciones, grilla de 0,5°, solo sobre tierra). Normal: 1991-2020. En zonas con pocas estaciones, como gran parte de África, el dato es menos confiable."
  },
  "revisados": {
@@ -184,7 +184,9 @@
    "EONET_26157",
    "EONET_26158",
    "EONET_26159",
-   "EONET_26463"
+   "EONET_26463",
+   "EONET_26788",
+   "EONET_23738"
   ],
   "gdacs": [
    1103888,
@@ -198,105 +200,6 @@
   ]
  },
  "eventos": [
-  {
-   "id": "pac-006",
-   "tipo": "ciclon",
-   "titulo": "Tormenta Krovanh: lluvia récord en Kagoshima",
-   "lugar": "Kagoshima (Japón) y Jeju (Corea del Sur)",
-   "pais": "Japón, Corea del Sur",
-   "inicio": "2026-08-29",
-   "fin": "2026-09-08",
-   "geom": {
-    "t": "trayectoria",
-    "pts": [
-     [
-      131.5,
-      22.4
-     ],
-     [
-      132.9,
-      22.7
-     ],
-     [
-      130.9,
-      24.8
-     ],
-     [
-      128.2,
-      29
-     ],
-     [
-      127.1,
-      28.4
-     ],
-     [
-      128.2,
-      25.5
-     ],
-     [
-      131,
-      25.7
-     ],
-     [
-      132.9,
-      28.2
-     ],
-     [
-      132.8,
-      31.1
-     ],
-     [
-      135.9,
-      34.3
-     ]
-    ],
-    "src": "eonet"
-   },
-   "impacto": [
-    130.6,
-    31.4
-   ],
-   "muertes": 1,
-   "texto": "Tocó tierra en Isen, Kagoshima, el 3 de septiembre. Junto con un frente otoñal dejó lluvia récord: 576,5 mm en 48 horas en Yakushima. Japón emitió su alerta máxima de aludes. Un muerto en Jeju por la caída de una grúa.",
-   "efectos": {
-    "corto": [
-     {
-      "cat": "logistica",
-      "t": "China emitió alertas de marejada de 50 a 80 cm en la bahía de Bohai."
-     }
-    ],
-    "mediano": [],
-    "largo": []
-   },
-   "criterio": "record",
-   "fuentes": [
-    {
-     "t": "Wikipedia, temporada de tifones 2026",
-     "u": "https://en.wikipedia.org/wiki/2026_Pacific_typhoon_season"
-    },
-    {
-     "t": "NASA EONET, trayectoria",
-     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_23738"
-    }
-   ],
-   "afectados": null,
-   "evacuados": null,
-   "danos": {
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null,
-    "texto": ""
-   },
-   "origen": "noticias",
-   "gdacs": [],
-   "intensidad": {
-    "nivel": 3,
-    "medida": "576,5 mm en 48 horas en Yakushima; vientos máximos de 83 km/h",
-    "ref": "lluvia récord en Kagoshima según el texto de la temporada; alerta máxima de aludes",
-    "fuente": 0
-   }
-  },
   {
    "id": "pac-007",
    "tipo": "ciclon",
@@ -1996,11 +1899,11 @@
     ],
     "r": 280
    },
-   "muertes": 40,
-   "afectados": 155000,
-   "texto": "Casi tres meses de lluvia desbordaron ríos en la costa. Según la Secretaría Nacional de Gestión de Riesgos, desde el 29 de agosto hubo 1.716 eventos en las 24 provincias (60% inundaciones y 17% deslizamientos) y 102.187 personas afectadas al 19 de noviembre; el corte del 17 contaba 14 muertos. La OPS registraba al 13 de noviembre 20.312 viviendas afectadas y 93 destruidas. Al 27 de noviembre, la Secretaría de Gestión de Riesgos suma más de 121.000 afectados o damnificados en casi tres meses y la prensa internacional informa 34 muertos; en Manta se desbordaron dos ríos y hubo inundaciones en Machala, Daule, Durán y Samborondón, con un puente caído en Los Ríos. El informe N° 114 de la Secretaría Nacional de Gestión de Riesgos (corte al 29 de noviembre) suma **35 muertos, 23 heridos y 135.865 afectados o damnificados**, 2.323 eventos en las 24 provincias, 36.056 viviendas afectadas y 130 destruidas; en el aeropuerto de Guayaquil cayeron 529,5 mm en noviembre hasta el 27, contra un promedio mensual de 22,2 mm. El 5 y 6 de diciembre, un aluvión en San Vicente (Manabí) dejó cinco muertos y unas 9.300 personas afectadas, y un deslizamiento en Nuevo Israel (Santo Domingo) mató a cinco niños de una familia. El balance nacional difundido el 5 de diciembre sumaba unos 40 muertos desde fines de agosto y más de 155.000 afectados; no está claro si incluye a todas las víctimas de esos dos días.",
+   "muertes": 46,
+   "afectados": 178979,
+   "texto": "Casi tres meses de lluvia desbordaron ríos en la costa. Según la Secretaría Nacional de Gestión de Riesgos, desde el 29 de agosto hubo 1.716 eventos en las 24 provincias (60% inundaciones y 17% deslizamientos) y 102.187 personas afectadas al 19 de noviembre; el corte del 17 contaba 14 muertos. La OPS registraba al 13 de noviembre 20.312 viviendas afectadas y 93 destruidas. Al 27 de noviembre, la Secretaría de Gestión de Riesgos suma más de 121.000 afectados o damnificados en casi tres meses y la prensa internacional informa 34 muertos; en Manta se desbordaron dos ríos y hubo inundaciones en Machala, Daule, Durán y Samborondón, con un puente caído en Los Ríos. El informe N° 114 de la Secretaría Nacional de Gestión de Riesgos (corte al 29 de noviembre) suma **35 muertos, 23 heridos y 135.865 afectados o damnificados**, 2.323 eventos en las 24 provincias, 36.056 viviendas afectadas y 130 destruidas; en el aeropuerto de Guayaquil cayeron 529,5 mm en noviembre hasta el 27, contra un promedio mensual de 22,2 mm. El 5 y 6 de diciembre, un aluvión en San Vicente (Manabí) dejó cinco muertos y unas 9.300 personas afectadas, y un deslizamiento en Nuevo Israel (Santo Domingo) mató a cinco niños de una familia. El informe N° 129 de la Secretaría Nacional de Gestión de Riesgos (6 de diciembre) suma 46 muertos, 178.979 afectados o damnificados y 2.767 eventos desde el 29 de agosto; en San Vicente la prensa cuenta al menos siete muertos y el balance oficial, cuatro.",
    "danos": {
-    "texto": "36.056 viviendas afectadas y 130 destruidas y más de 10.490 ha de cultivos perdidas (SNGR, corte del 29 de noviembre); pérdidas agrícolas de USD 60,8 millones según el balance difundido el 27 de octubre.",
+    "texto": "51.064 viviendas con daños y 204 destruidas (SNGR, corte del 6 de diciembre) y más de 10.490 ha de cultivos perdidas (corte del 29 de noviembre); pérdidas agrícolas de USD 60,8 millones según el balance difundido el 27 de octubre.",
     "usd": 60.8,
     "rango": null,
     "tipo": "prensa",
@@ -2129,6 +2032,18 @@
     {
      "t": "El Diario (Ecuador), camaroneras, 6-dic-2026",
      "u": "https://www.eldiario.ec/manabi/mas-de-500-hectareas-de-camaroneras-destruidas-por-inundaciones-en-el-estuario-del-rio-chone-06122026/"
+    },
+    {
+     "t": "Infobae (SNGR), 7-dic-2026",
+     "u": "https://www.infobae.com/america/america-latina/2026/12/07/un-aluvion-dejo-siete-muertos-y-mas-de-9000-afectados-en-una-ciudad-costera-de-ecuador/"
+    },
+    {
+     "t": "Elonce (SNGR), 7-dic-2026",
+     "u": "https://www.elonce.com/internacionales/las-intensas-lluvias-en-ecuador-dejaron-46-muertos-y-casi-179-000-afectados.htm"
+    },
+    {
+     "t": "GDACS, alerta verde (El Oro)",
+     "u": "https://www.gdacs.org/report.aspx?eventid=1104315&eventtype=FL"
     }
    ],
    "impacto": null,
@@ -2138,6 +2053,11 @@
     {
      "t": "FL",
      "id": 1104167,
+     "a": "verde"
+    },
+    {
+     "t": "FL",
+     "id": 1104315,
      "a": "verde"
     }
    ],
@@ -2304,7 +2224,7 @@
     ],
     "r": 550
    },
-   "texto": "Los focos de incendio subieron 253% a comienzos de octubre. Hay emergencia en más de 36 municipios y el Ministerio de Salud desplegó bases de la Fuerza Nacional del SUS.",
+   "texto": "Los focos de incendio subieron 253% a comienzos de octubre. Hay emergencia en más de 36 municipios y el Ministerio de Salud desplegó bases de la Fuerza Nacional del SUS. A fines de noviembre había emergencia por sequía en 55 de los 62 municipios del estado, y en noviembre se detectaron unos 22.000 focos de calor en la Amazonia, la cifra más alta para ese mes en 22 años según el INPE.",
    "efectos": {
     "corto": [
      {
@@ -2320,6 +2240,10 @@
     {
      "t": "Emol, 16 oct",
      "u": "https://www.emol.com/noticias/Internacional/2026/10/16/1214258/el-nino-efectos-paises-sudamerica.html"
+    },
+    {
+     "t": "SBS (The Wall Street Journal), 8-dic-2026",
+     "u": "https://news.sbs.co.kr/english/article.do?news_id=N1008883338"
     }
    ],
    "impacto": null,
@@ -2336,10 +2260,10 @@
    "origen": "noticias",
    "gdacs": [],
    "intensidad": {
-    "nivel": null,
-    "medida": "",
-    "ref": "",
-    "fuente": null
+    "nivel": 2,
+    "medida": "unos 22.000 focos de calor en la Amazonia en noviembre",
+    "ref": "El noviembre más alto en 22 años (INPE)",
+    "fuente": 1
    }
   },
   {
@@ -2359,7 +2283,7 @@
     "r": 230
    },
    "muertes": 1,
-   "texto": "Unas 4.200 familias evacuadas en cuatro departamentos en octubre según la Secretaría de Emergencia Nacional, y un muerto en Ciudad del Este. En diciembre crece el río Paraguay: el 6 llegó a 5,12 m en Asunción, a 38 cm de la alerta roja municipal, y Puerto Antequera igualó su máximo histórico (6,30 m); la ciudad contaba el 4 más de 150 familias (unas 1.000 personas) afectadas y la previsión municipal de unas 3.000 familias la semana siguiente.",
+   "texto": "Unas 4.200 familias evacuadas en cuatro departamentos en octubre según la Secretaría de Emergencia Nacional, y un muerto en Ciudad del Este. En diciembre crece el río Paraguay: el 7 llegó a 5,32 m en Asunción, a 18 cm de la alerta roja, con más de 2.000 familias asistidas o evacuadas en la ciudad; Puerto Antequera había igualado el 6 su máximo histórico (6,30 m).",
    "efectos": {
     "corto": [
      {
@@ -2399,6 +2323,10 @@
     {
      "t": "GDACS, alerta verde",
      "u": "https://www.gdacs.org/report.aspx?eventid=1104311&eventtype=FL"
+    },
+    {
+     "t": "ABC Color, 7-dic-2026",
+     "u": "https://www.abc.com.py/clima/2026/12/07/nivel-del-rio-paraguay-en-asuncion-sube-20-centimetros-y-roza-alerta-roja/"
     }
    ],
    "impacto": null,
@@ -2444,7 +2372,7 @@
    },
    "muertes": 3,
    "evacuados": 3832,
-   "texto": "El 6 de diciembre el Paraná seguía sobre el nivel de evacuación en Paraná (5,16 m) y Victoria (5,33 m), y en alerta en Barranqueras, Goya, Reconquista, La Paz y Santa Fe; el río Paraguay seguía subiendo en Puerto Pilcomayo (5,63 m, a 37 cm de la evacuación), con familias evacuadas y compuertas cerradas en Formosa y Clorinda. El río Uruguay baja. Hay unas 3.800 personas evacuadas o autoevacuadas, sobre todo en Chaco (1.695) y Corrientes (1.381). Murieron tres trabajadores rurales que trasladaban hacienda.",
+   "texto": "El 7 de diciembre el Paraná seguía sobre el nivel de evacuación en Paraná (5,14 m) y Victoria (5,32 m), y en alerta en Barranqueras, Goya, Reconquista y La Paz; Santa Fe salió de la alerta (5,28 m). El río Paraguay llegó a 5,95 m en Puerto Pilcomayo, a 5 cm de la evacuación, con unas 10 familias mudadas y compuertas cerradas en Formosa y Clorinda. El río Uruguay baja. Hay unas 3.800 personas evacuadas o autoevacuadas, sobre todo en Chaco (1.695) y Corrientes (1.381). Murieron tres trabajadores rurales que trasladaban hacienda.",
    "danos": {
     "texto": "Sin estimación publicada. El Senasa registra unos 147.500 bovinos y bubalinos evacuados desde agosto en cinco provincias.",
     "usd": null,
@@ -2473,7 +2401,7 @@
    "criterio": "muertes",
    "fuentes": [
     {
-     "t": "Agrofy (INA/Prefectura), 6-dic-2026",
+     "t": "Agrofy (INA/Prefectura), 7-dic-2026",
      "u": "https://news.agrofy.com.ar/altura-de-los-rios"
     },
     {
@@ -2559,6 +2487,18 @@
     {
      "t": "Infobae, 26 nov",
      "u": "https://www.infobae.com/sociedad/2026/11/26/el-nino-la-crecida-del-rio-iguazu-obligo-a-cerrar-el-acceso-en-el-lado-brasileno-y-misiones-esta-en-alerta-por-lluvias/"
+    },
+    {
+     "t": "Clorinda al Día, 7-dic-2026",
+     "u": "https://clorindaaldia.com/2026/12/07/registro-de-las-18-hs-del-lunes-marca-5-95-mts-la-altura-del-rio/"
+    },
+    {
+     "t": "El Litoral, 7-dic-2026",
+     "u": "https://www.ellitoral.com/area-metropolitana/rioparana-puertodesantafe-altoverde-colastinesur-riosalado-techo-recreo-niveldealerta-prefecturanavalargentina_0_os297wsdWv.html"
+    },
+    {
+     "t": "Algo Está Pasando, 7-dic-2026",
+     "u": "https://algoestapasando.com.ar/crecida-del-rio-paraguay-en-clorinda-unas-10-familias-ya-levantan-casillas-junto-a-la-ruta-y-el-municipio-preve-hasta-250-afectadas/"
     }
    ],
    "impacto": null,
@@ -11452,7 +11392,7 @@
    "origen": "noticias",
    "gdacs": [],
    "impacto": null,
-   "muertes": 1,
+   "muertes": 2,
    "afectados": null,
    "evacuados": null,
    "efectos": {
@@ -11488,7 +11428,7 @@
     ],
     "r": 120
    },
-   "texto": "Una tormenta dejó el 1 de diciembre 4,06 pulgadas (103 mm) en Long Beach, récord absoluto para un día, 3,61 pulgadas (92 mm) en el centro de Los Ángeles en menos de 24 horas y más de 10 pulgadas (254 mm) en Thousand Oaks. Un hombre murió en un auto sumergido en Oxnard, una persona de 72 años está desaparecida tras un flujo de detritos en el condado de Ventura y los bomberos de Ventura rescataron a más de 200 personas. La alcaldía de Los Ángeles declaró la emergencia local.",
+   "texto": "Una tormenta dejó el 1 de diciembre 4,06 pulgadas (103 mm) en Long Beach, récord absoluto para un día, 3,61 pulgadas (92 mm) en el centro de Los Ángeles en menos de 24 horas y más de 10 pulgadas (254 mm) en Thousand Oaks. Un hombre murió en un auto sumergido en Oxnard, otro de 72 años fue hallado muerto el 4 de diciembre tras un flujo de detritos en Lake Sherwood (condado de Ventura) y los bomberos de Ventura rescataron a más de 200 personas. La alcaldía de Los Ángeles declaró la emergencia local.",
    "intensidad": {
     "nivel": 3,
     "medida": "103 mm en un día en Long Beach",
@@ -11511,6 +11451,10 @@
     {
      "t": "NBC Los Angeles, 2-dic-2026",
      "u": "https://www.nbclosangeles.com/weather-news/los-angeles-rain-forecast-storm-evacuations-live-updates/3976463/"
+    },
+    {
+     "t": "Fox Weather, 5-dic-2026",
+     "u": "https://www.foxweather.com/weather-news/body-missing-man-recovered-southern-california-debris-flow-historic-flooding-2026"
     }
    ]
   },
@@ -11856,6 +11800,161 @@
     {
      "t": "Metrópoles (Defensa Civil), 2-dic-2026",
      "u": "https://www.metropoles.com/minas-gerais/dezembro-tera-mais-chuva-e-calor-em-minas-estado-ja-soma-3-mortes"
+    }
+   ]
+  },
+  {
+   "id": "oce-an1",
+   "tipo": "ciclon",
+   "titulo": "Ciclón Bertrand en el Índico central",
+   "lugar": "Océano Índico, a unos 3.500 km de Reunión",
+   "pais": "Aguas internacionales",
+   "inicio": "2026-12-03",
+   "fin": null,
+   "origen": "ambos",
+   "gdacs": [
+    {
+     "t": "TC",
+     "id": 1001353,
+     "a": "verde"
+    }
+   ],
+   "geom": {
+    "t": "trayectoria",
+    "pts": [
+     [
+      91.1,
+      -5.9
+     ],
+     [
+      89.3,
+      -5.8
+     ],
+     [
+      87.8,
+      -5.4
+     ],
+     [
+      87.1,
+      -5.2
+     ],
+     [
+      86.3,
+      -5.0
+     ],
+     [
+      85.5,
+      -5.2
+     ],
+     [
+      84.2,
+      -5.1
+     ],
+     [
+      83.3,
+      -4.8
+     ],
+     [
+      83.3,
+      -4.6
+     ],
+     [
+      82.8,
+      -5.5
+     ]
+    ],
+    "src": "eonet"
+   },
+   "impacto": null,
+   "muertes": null,
+   "afectados": null,
+   "evacuados": null,
+   "texto": "El ciclón se intensificó a unos 5° de latitud sur, muy cerca del ecuador, y llegó el 7 de diciembre a 222 km/h de viento sostenido. El servicio Weathernews califica de excepcional esa intensidad tan cerca del ecuador y prevé que siga lejos de tierra habitada hasta el 12 de diciembre.",
+   "intensidad": {
+    "nivel": 2,
+    "medida": "vientos máximos sostenidos de 222 km/h (categoría 4)",
+    "ref": "pico de la tormenta según NASA EONET; escala Saffir-Simpson",
+    "fuente": 0
+   },
+   "danos": {
+    "usd": null,
+    "rango": null,
+    "tipo": null,
+    "fuente": null,
+    "texto": "Sin daños: está en mar abierto."
+   },
+   "efectos": {
+    "corto": [],
+    "mediano": [],
+    "largo": []
+   },
+   "criterio": "intensidad",
+   "fuentes": [
+    {
+     "t": "NASA EONET",
+     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869"
+    },
+    {
+     "t": "Weathernews, 7-dic-2026",
+     "u": "https://sea.weathernews.com/resources/202612/307"
+    },
+    {
+     "t": "GDACS, alerta verde",
+     "u": "https://www.gdacs.org/report.aspx?eventid=1001353&eventtype=TC"
+    }
+   ]
+  },
+  {
+   "id": "afr-an1",
+   "tipo": "inundacion",
+   "titulo": "Inundaciones en el este y oeste de Uganda: cuatro muertos",
+   "lugar": "Busia, Mbale y Kasese",
+   "pais": "Uganda",
+   "inicio": "2026-11-22",
+   "fin": "2026-11-30",
+   "origen": "gdacs",
+   "gdacs": [
+    {
+     "t": "FL",
+     "id": 1104299,
+     "a": "verde"
+    }
+   ],
+   "geom": {
+    "t": "punto",
+    "c": [
+     34.09,
+     0.47
+    ]
+   },
+   "impacto": null,
+   "muertes": 4,
+   "afectados": 143,
+   "evacuados": null,
+   "texto": "GDACS registra cuatro muertos en el distrito de Busia, 143 personas afectadas y un herido en Mbale y siete rescatados en Kasese, entre el 22 y el 30 de noviembre.",
+   "intensidad": {
+    "nivel": null,
+    "medida": "",
+    "ref": "",
+    "fuente": null
+   },
+   "danos": {
+    "usd": null,
+    "rango": null,
+    "tipo": null,
+    "fuente": null,
+    "texto": "Dos edificios destruidos en Mbale. Cifras de la recopilación automática de prensa de GDACS."
+   },
+   "efectos": {
+    "corto": [],
+    "mediano": [],
+    "largo": []
+   },
+   "criterio": "muertes",
+   "fuentes": [
+    {
+     "t": "GDACS, alerta verde",
+     "u": "https://www.gdacs.org/report.aspx?eventid=1104299&eventtype=FL"
     }
    ]
   }
