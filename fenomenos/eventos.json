@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-09",
- "desde": "2026-09-10",
+ "actualizado": "2026-12-10",
+ "desde": "2026-09-11",
  "nota": "Fenómenos meteorológicos y climáticos anómalos con al menos un muerto, 1.000 afectados o evacuados, una emergencia declarada, una alerta naranja o roja de GDACS, un récord confirmado o una intensidad física muy inusual o extrema respecto de lo normal del lugar. No se asume relación con El Niño. Áreas y trayectorias aproximadas.",
  "comparacion": {
   "ventana": "8 de septiembre a 7 de diciembre",
@@ -142,7 +142,7 @@
     "90": "capas/anom_temp_90.png"
    }
   },
-  "hasta": "2026-12-07",
+  "hasta": "2026-12-08",
   "nota": "Datos: NOAA CPC (análisis diario con estaciones, grilla de 0,5°, solo sobre tierra). Normal: 1991-2020. En zonas con pocas estaciones, como gran parte de África, el dato es menos confiable."
  },
  "revisados": {
@@ -3975,90 +3975,6 @@
    }
   },
   {
-   "id": "asi-e-n03",
-   "tipo": "lluvia",
-   "titulo": "Lluvia récord en Nagoya: 104,5 mm en una hora",
-   "lugar": "Nagoya y cuenca del río Shonai (Aichi y Gifu); Izu Oshima",
-   "pais": "Japón",
-   "inicio": "2026-09-08",
-   "fin": "2026-09-10",
-   "geom": {
-    "t": "area",
-    "c": [
-     136.91,
-     35.18
-    ],
-    "r": 60
-   },
-   "impacto": null,
-   "muertes": null,
-   "afectados": null,
-   "evacuados": 2700,
-   "texto": "El 8 de septiembre cayeron 104,5 mm en una hora en Nagoya, récord de esa estación. Se emitió la alerta máxima (nivel 5) de inundación para el río Shonai y hubo órdenes de evacuación para unos 2,65 millones de personas en Aichi, Mie y Gifu. En Izu Oshima se acumularon 757,5 mm en 48 horas, el máximo para un septiembre.",
-   "danos": {
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null,
-    "texto": "43 viviendas inundadas en Aichi, unos 200 vehículos dañados en Nagoya y cinco heridos (cuatro en Aichi y uno en Mie). Entró agua en varias sedes de los Juegos Asiáticos."
-   },
-   "efectos": {
-    "corto": [
-     {
-      "cat": "transporte",
-      "t": "Se suspendieron el metro de Nagoya, JR Central, Meitetsu y el Tokaido Shinkansen entre Okayama y Tokio."
-     },
-     {
-      "cat": "servicios",
-      "t": "Nagoya cerró todas las escuelas públicas y jardines de infantes el 9 de septiembre."
-     }
-    ],
-    "mediano": [],
-    "largo": []
-   },
-   "criterio": "record",
-   "fuentes": [
-    {
-     "t": "Adnkronos (Jiji Press), 8-sep-2026",
-     "u": "https://english.adnkronos.com/2026/09/08/level-5-flood-warning-issued-for-central-japan-river/"
-    },
-    {
-     "t": "The Star (Japan News), 9-sep-2026",
-     "u": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/09/09/evacuation-orders-issued-for-265-million-people-as-record-breaking-rain-hits-tokai-region"
-    },
-    {
-     "t": "The Nation, 9-sep-2026",
-     "u": "https://www.nationthailand.com/news/40070821"
-    },
-    {
-     "t": "The Herald Business, 10-sep-2026",
-     "u": "https://mbiz.heraldcorp.com/article/10869508"
-    },
-    {
-     "t": "The Daily Pioneer, 9-sep-2026",
-     "u": "https://dailypioneer.com/news/slug-lite/nagoya-torrential-rain-flooding-japan-evacuation?year=2026"
-    },
-    {
-     "t": "GDACS, alerta verde",
-     "u": "https://www.gdacs.org/report.aspx?eventid=1104140&eventtype=FL"
-    }
-   ],
-   "origen": "ambos",
-   "gdacs": [
-    {
-     "t": "FL",
-     "id": 1104140,
-     "a": "verde"
-    }
-   ],
-   "intensidad": {
-    "nivel": 3,
-    "medida": "104,5 mm en 1 h en Nagoya; 757,5 mm en 48 h en Izu Oshima",
-    "ref": "récord histórico horario de la estación de Nagoya y récord de septiembre en Oshima; alerta máxima (nivel 5) de inundación en el río Shonai",
-    "fuente": 0
-   }
-  },
-  {
    "id": "asi-s-n01",
    "tipo": "inundacion",
    "titulo": "Crecida récord del Ganges en Bihar: 4,9 millones de afectados",
@@ -6109,64 +6025,6 @@
     "nivel": 2,
     "medida": "14.374 ha (35.520 acres)",
     "ref": "entre 10.000 y 49.999 ha",
-    "fuente": 0
-   }
-  },
-  {
-   "id": "eur-m05",
-   "tipo": "inundacion",
-   "titulo": "Tormentas en el norte y centro de Italia: dos muertas",
-   "lugar": "Latisana y Bajo Friuli, Lignano Sabbiadoro, Milán, zona de Brescia, Viareggio, Sinalunga y Roma",
-   "pais": "Italia",
-   "inicio": "2026-09-09",
-   "fin": "2026-09-10",
-   "geom": {
-    "t": "area",
-    "c": [
-     11.5,
-     44.2
-    ],
-    "r": 330
-   },
-   "impacto": null,
-   "muertes": 2,
-   "afectados": null,
-   "evacuados": null,
-   "texto": "El Tagliamento se desbordó en el Bajo Friuli y una mujer de 83 años murió atrapada en su auto en un paso bajo inundado en Latisana. En Sinalunga (Toscana) murió una mujer de unos 80 años cuando una ráfaga rompió una ventana, según la RAI. Hubo tornados en la zona de Brescia, una tromba marina en Viareggio y casi 100 mm en 24 horas en Milán.",
-   "danos": {
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": 0,
-    "texto": "Techos arrancados por un tornado en la zona de Brescia; casas y balnearios dañados por una tromba marina en Viareggio; calles y garajes inundados en Lignano Sabbiadoro."
-   },
-   "efectos": {
-    "corto": [
-     {
-      "cat": "transporte",
-      "t": "Se interrumpió el tren entre Portogruaro y Trieste."
-     },
-     {
-      "cat": "transporte",
-      "t": "En Roma la policía hizo más de 350 intervenciones para liberar autos de pasos bajos inundados."
-     }
-    ],
-    "mediano": [],
-    "largo": []
-   },
-   "criterio": "muertes",
-   "fuentes": [
-    {
-     "t": "leinetal24 (dpa), 14-sep-2026",
-     "u": "https://www.leinetal24.de/welt/unwettern-in-italien-adria-orte-ueberflutet-tote-bei-schweren-zr-94486386.html"
-    }
-   ],
-   "origen": "noticias",
-   "gdacs": [],
-   "intensidad": {
-    "nivel": null,
-    "medida": "casi 100 mm en 24 h en Milán",
-    "ref": "la fuente no compara con lo normal del lugar",
     "fuente": 0
    }
   },
@@ -11772,20 +11630,16 @@
       -5.9
      ],
      [
-      89.3,
-      -5.8
+      88.4,
+      -5.9
      ],
      [
-      87.5,
-      -5.4
-     ],
-     [
-      86.7,
-      -5
-     ],
-     [
-      85.5,
+      87.1,
       -5.2
+     ],
+     [
+      85.9,
+      -5
      ],
      [
       84.2,
@@ -11796,16 +11650,20 @@
       -4.5
      ],
      [
-      83.2,
-      -5.1
+      82.8,
+      -5.5
      ],
      [
-      81.2,
-      -6.5
+      80.7,
+      -6.6
      ],
      [
-      80.4,
-      -6.9
+      79.8,
+      -7.4
+     ],
+     [
+      79.1,
+      -7.8
      ]
     ],
     "src": "eonet"
@@ -11817,7 +11675,7 @@
    "texto": "El ciclón se intensificó a unos 5° de latitud sur, muy cerca del ecuador, y llegó el 7 de diciembre a 222 km/h de viento sostenido. El servicio Weathernews califica de excepcional esa intensidad tan cerca del ecuador y prevé que siga lejos de tierra habitada hasta el 12 de diciembre.",
    "intensidad": {
     "nivel": 2,
-    "medida": "vientos máximos sostenidos de 232 km/h (categoría 4)",
+    "medida": "vientos máximos sostenidos de 241 km/h (categoría 4)",
     "ref": "pico de la tormenta según NASA EONET; escala Saffir-Simpson",
     "fuente": null
    },
@@ -11900,6 +11758,68 @@
     {
      "t": "GDACS, alerta verde",
      "u": "https://www.gdacs.org/report.aspx?eventid=1104299&eventtype=FL"
+    }
+   ]
+  },
+  {
+   "id": "sam-ap1",
+   "tipo": "viento",
+   "titulo": "Temporal en Asunción y el Chaco paraguayo: 11 muertos",
+   "lugar": "Asunción, Central y Cordillera (Paraguay); Clorinda y Posadas (Argentina)",
+   "pais": "Paraguay, Argentina",
+   "inicio": "2026-12-08",
+   "fin": "2026-12-09",
+   "origen": "noticias",
+   "gdacs": [],
+   "geom": {
+    "t": "area",
+    "c": [
+     -57.6,
+     -25.3
+    ],
+    "r": 150
+   },
+   "impacto": null,
+   "muertes": 11,
+   "afectados": 800000,
+   "evacuados": null,
+   "texto": "Entre la noche del 8 y la madrugada del 9 de diciembre una tormenta con ráfagas de hasta 120 km/h en Asunción dejó 11 muertos, cerca del 80% de los usuarios de ANDE sin luz y unas 800.000 personas sin agua de ESSAP. En Argentina hubo ráfagas de 100 km/h en Clorinda, techos volados y barrios sin luz.",
+   "intensidad": {
+    "nivel": 1,
+    "medida": "Ráfagas de hasta 120 km/h en Asunción",
+    "ref": "Escala de viento del esquema (≥90 km/h)",
+    "fuente": 0
+   },
+   "danos": {
+    "usd": null,
+    "rango": null,
+    "tipo": null,
+    "fuente": null,
+    "texto": "Árboles y paneles caídos sobre casas y autos, red eléctrica dañada en Asunción y Central; techos volados y postes caídos en Clorinda y Puerto Elsa (Formosa)."
+   },
+   "efectos": {
+    "corto": [
+     {
+      "cat": "servicios",
+      "t": "Cerca del 80% de los usuarios de ANDE sin luz y unas 800.000 personas sin agua de ESSAP."
+     },
+     {
+      "cat": "vivienda",
+      "t": "29 refugios abiertos por la Municipalidad de Asunción."
+     }
+    ],
+    "mediano": [],
+    "largo": []
+   },
+   "criterio": "muertes",
+   "fuentes": [
+    {
+     "t": "La Nación, 9 dic 2026",
+     "u": "https://www.lanacion.com.ar/sociedad/emergencia-sobre-emergencia-el-temporal-que-golpeo-a-paraguay-provoco-fuertes-danos-en-formosa-nid09122026/"
+    },
+    {
+     "t": "Los Primeros TV, 9 dic 2026",
+     "u": "https://www.losprimeros.tv/actualidad/el-temporal-dejo-danos--inundaciones-y-cortes-de-luz-en-el-nordeste-argentino_a6b19c7f3e87555fbe9a98dda"
     }
    ]
   }
