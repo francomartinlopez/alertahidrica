@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-10",
- "desde": "2026-09-11",
+ "actualizado": "2026-12-11",
+ "desde": "2026-09-12",
  "nota": "Fenómenos meteorológicos y climáticos anómalos con al menos un muerto, 1.000 afectados o evacuados, una emergencia declarada, una alerta naranja o roja de GDACS, un récord confirmado o una intensidad física muy inusual o extrema respecto de lo normal del lugar. No se asume relación con El Niño. Áreas y trayectorias aproximadas.",
  "comparacion": {
   "ventana": "8 de septiembre a 7 de diciembre",
@@ -444,122 +444,6 @@
    "intensidad": {
     "nivel": 3,
     "medida": "vientos máximos sostenidos de 296 km/h (categoría 5)",
-    "ref": "pico de la tormenta según NASA EONET; escala Saffir-Simpson",
-    "fuente": null
-   }
-  },
-  {
-   "id": "pac-010",
-   "tipo": "ciclon",
-   "titulo": "Huracán Lowell golpea Kauai",
-   "lugar": "Kauai, Lanai, Oahu y Maui",
-   "pais": "EE.UU. (Hawái)",
-   "inicio": "2026-08-27",
-   "fin": "2026-09-11",
-   "geom": {
-    "t": "trayectoria",
-    "pts": [
-     [
-      -134,
-      11.2
-     ],
-     [
-      -134.5,
-      12.6
-     ],
-     [
-      -142.8,
-      13.2
-     ],
-     [
-      -149,
-      13.4
-     ],
-     [
-      -154.7,
-      13.3
-     ],
-     [
-      -160.4,
-      13.2
-     ],
-     [
-      -163.5,
-      14
-     ],
-     [
-      -162.2,
-      18
-     ],
-     [
-      -161.7,
-      27.7
-     ],
-     [
-      -169.5,
-      29
-     ]
-    ],
-    "src": "eonet"
-   },
-   "impacto": [
-    -159.5,
-    21.95
-   ],
-   "muertes": 2,
-   "texto": "Pasó frente a las islas en la noche del 8 de septiembre sin tocar tierra. La marejada arrasó rutas y paredes y entró en hoteles de Kauai. Murieron dos personas, una en Kauai y otra en Oahu.",
-   "danos": {
-    "usd": 400,
-    "tipo": "oficial",
-    "fuente": 1,
-    "texto": "Más de USD 400 M solo en Kauai según el gobernador. Es el peor daño por tormenta desde el huracán Iniki (1992). Hawái pidió una declaración de desastre mayor.",
-    "rango": null
-   },
-   "efectos": {
-    "corto": [
-     {
-      "cat": "servicios",
-      "t": "Un 84% de Kauai quedó sin luz y los hospitales funcionaron con generadores; en zonas aisladas la reposición puede tardar un mes."
-     },
-     {
-      "cat": "logistica",
-      "t": "El puerto principal de Lanai, por donde llega la mayor parte de su comida y combustible, quedó inoperable por unas dos semanas."
-     }
-    ],
-    "mediano": [
-     {
-      "cat": "economia",
-      "t": "El turismo, que en Kauai explica cerca de 4 de cada 10 empleos, pidió a los visitantes reprogramar viajes."
-     }
-    ],
-    "largo": []
-   },
-   "criterio": "muertes",
-   "fuentes": [
-    {
-     "t": "AJC (AP), 10-11 sep",
-     "u": "https://www.ajc.com/news/2026/09/hurricane-lowell-battered-hawaiis-western-islands-and-is-linked-to-at-least-2-deaths/"
-    },
-    {
-     "t": "Hawaii News Now, 9 sep",
-     "u": "https://www.hawaiinewsnow.com/2026/09/09/gov-green-warns-hurricane-lowell-damage-kauai-will-exceed-400m/"
-    },
-    {
-     "t": "Artemis (Gallagher Re), 21 oct",
-     "u": "https://www.artemis.bm/news/gallagher-re-estimates-global-insured-cat-losses-at-92bn-for-9m26-lowest-since-2019/"
-    },
-    {
-     "t": "NASA EONET, trayectoria",
-     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_23612"
-    }
-   ],
-   "afectados": null,
-   "evacuados": null,
-   "origen": "noticias",
-   "gdacs": [],
-   "intensidad": {
-    "nivel": 3,
-    "medida": "vientos máximos sostenidos de 259 km/h (categoría 5)",
     "ref": "pico de la tormenta según NASA EONET; escala Saffir-Simpson",
     "fuente": null
    }
@@ -1899,11 +1783,11 @@
     ],
     "r": 280
    },
-   "muertes": 47,
-   "afectados": 180026,
-   "texto": "Casi tres meses de lluvia desbordaron ríos en la costa. Según la Secretaría Nacional de Gestión de Riesgos, desde el 29 de agosto hubo 1.716 eventos en las 24 provincias (60% inundaciones y 17% deslizamientos) y 102.187 personas afectadas al 19 de noviembre; el corte del 17 contaba 14 muertos. La OPS registraba al 13 de noviembre 20.312 viviendas afectadas y 93 destruidas. Al 27 de noviembre, la Secretaría de Gestión de Riesgos suma más de 121.000 afectados o damnificados en casi tres meses y la prensa internacional informa 34 muertos; en Manta se desbordaron dos ríos y hubo inundaciones en Machala, Daule, Durán y Samborondón, con un puente caído en Los Ríos. El informe N° 114 de la Secretaría Nacional de Gestión de Riesgos (corte al 29 de noviembre) suma **35 muertos, 23 heridos y 135.865 afectados o damnificados**, 2.323 eventos en las 24 provincias, 36.056 viviendas afectadas y 130 destruidas; en el aeropuerto de Guayaquil cayeron 529,5 mm en noviembre hasta el 27, contra un promedio mensual de 22,2 mm. El 5 y 6 de diciembre, un aluvión en San Vicente (Manabí) dejó cinco muertos y unas 9.300 personas afectadas, y un deslizamiento en Nuevo Israel (Santo Domingo) mató a cinco niños de una familia. El informe N° 129 de la Secretaría Nacional de Gestión de Riesgos (6 de diciembre) suma 46 muertos, 178.979 afectados o damnificados y 2.767 eventos desde el 29 de agosto; en San Vicente la prensa cuenta al menos siete muertos y el balance oficial, cuatro. Al 8 de diciembre la Secretaría Nacional de Gestión de Riesgos suma **47 muertos, 74 heridos y 180.026 afectados**, 207 viviendas destruidas, 51.456 afectadas y 30 ríos desbordados; las provincias con más afectados son Guayas (50.412), Esmeraldas (35.347), Los Ríos (35.040) y Manabí (19.896).",
+   "muertes": 55,
+   "afectados": 197038,
+   "texto": "Casi tres meses de lluvia desbordaron ríos en la costa. Según la Secretaría Nacional de Gestión de Riesgos, desde el 29 de agosto hubo 1.716 eventos en las 24 provincias (60% inundaciones y 17% deslizamientos) y 102.187 personas afectadas al 19 de noviembre; el corte del 17 contaba 14 muertos. La OPS registraba al 13 de noviembre 20.312 viviendas afectadas y 93 destruidas. Al 27 de noviembre, la Secretaría de Gestión de Riesgos suma más de 121.000 afectados o damnificados en casi tres meses y la prensa internacional informa 34 muertos; en Manta se desbordaron dos ríos y hubo inundaciones en Machala, Daule, Durán y Samborondón, con un puente caído en Los Ríos. El informe N° 114 de la Secretaría Nacional de Gestión de Riesgos (corte al 29 de noviembre) suma **35 muertos, 23 heridos y 135.865 afectados o damnificados**, 2.323 eventos en las 24 provincias, 36.056 viviendas afectadas y 130 destruidas; en el aeropuerto de Guayaquil cayeron 529,5 mm en noviembre hasta el 27, contra un promedio mensual de 22,2 mm. El 5 y 6 de diciembre, un aluvión en San Vicente (Manabí) dejó cinco muertos y unas 9.300 personas afectadas, y un deslizamiento en Nuevo Israel (Santo Domingo) mató a cinco niños de una familia. El informe N° 129 de la Secretaría Nacional de Gestión de Riesgos (6 de diciembre) suma 46 muertos, 178.979 afectados o damnificados y 2.767 eventos desde el 29 de agosto; en San Vicente la prensa cuenta al menos siete muertos y el balance oficial, cuatro. Al 8 de diciembre la Secretaría Nacional de Gestión de Riesgos suma **47 muertos, 74 heridos y 180.026 afectados**, 207 viviendas destruidas, 51.456 afectadas y 30 ríos desbordados; las provincias con más afectados son Guayas (50.412), Esmeraldas (35.347), Los Ríos (35.040) y Manabí (19.896). Al 10 de diciembre la Secretaría Nacional de Gestión de Riesgos suma **55 muertos, 88.073 damnificados y 197.038 afectados** desde el 29 de agosto, 56.424 viviendas dañadas, 221 destruidas y 67 puentes afectados.",
    "danos": {
-    "texto": "51.064 viviendas con daños y 204 destruidas (SNGR, corte del 6 de diciembre) y más de 10.490 ha de cultivos perdidas (corte del 29 de noviembre); pérdidas agrícolas de USD 60,8 millones según el balance difundido el 27 de octubre.",
+    "texto": "56.424 viviendas con daños y 221 destruidas y 67 puentes afectados (SNGR, 10 de diciembre); más de 10.490 ha de cultivos perdidas (corte del 29 de noviembre); pérdidas agrícolas de USD 60,8 millones según el balance difundido el 27 de octubre.",
     "usd": 60.8,
     "rango": null,
     "tipo": "prensa",
@@ -2048,6 +1932,10 @@
     {
      "t": "Infobae (SNGR), 8-dic-2026",
      "u": "https://www.infobae.com/america/america-latina/2026/12/08/la-emergencia-por-el-nino-se-agrava-en-ecuador-las-muertes-casi-se-cuadruplicaron-en-menos-de-un-mes/"
+    },
+    {
+     "t": "Primicias (SNGR), 10-dic-2026",
+     "u": "https://www.primicias.ec/sociedad/ecuador-fenomeno-elnino-fuertes-lluvias-manabi-esmeraldas-guayas-loja-10diciembre-139098/"
     }
    ],
    "impacto": null,
@@ -3807,54 +3695,6 @@
    }
   },
   {
-   "id": "sam-011",
-   "tipo": "tornado",
-   "titulo": "Tornado en San Pedro, Misiones",
-   "lugar": "San Pedro, Misiones",
-   "pais": "Argentina",
-   "inicio": "2026-09-11",
-   "fin": "2026-09-11",
-   "geom": {
-    "t": "punto",
-    "c": [
-     -54.11,
-     -26.62
-    ]
-   },
-   "muertes": 1,
-   "texto": "Un tornado de 300 m de recorrido destruyó una casa de madera; murió un hombre cuando se derrumbó su vivienda.",
-   "criterio": "muertes",
-   "fuentes": [
-    {
-     "t": "Wikipedia, tornados en Sudamérica 2026",
-     "u": "https://en.wikipedia.org/wiki/List_of_South_American_tornadoes_in_2026"
-    }
-   ],
-   "impacto": null,
-   "afectados": null,
-   "evacuados": null,
-   "danos": {
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null,
-    "texto": ""
-   },
-   "efectos": {
-    "corto": [],
-    "mediano": [],
-    "largo": []
-   },
-   "origen": "noticias",
-   "gdacs": [],
-   "intensidad": {
-    "nivel": null,
-    "medida": "",
-    "ref": "tornado sin clasificar en la escala Fujita",
-    "fuente": 0
-   }
-  },
-  {
    "id": "afr-n04",
    "tipo": "inundacion",
    "titulo": "Desborde del río Dayi en Hohoe",
@@ -4104,76 +3944,6 @@
     "medida": "91,25 m en Bagaha",
     "ref": "récord; el máximo anterior era 90,90 m en 2024",
     "fuente": 0
-   }
-  },
-  {
-   "id": "asi-s-n03",
-   "tipo": "monzon",
-   "titulo": "Monzón en Himachal Pradesh: 119 muertos",
-   "lugar": "Mandi, Shimla, Kullu, Chamba, Kangra y Lahaul y Spiti",
-   "pais": "India",
-   "inicio": "2026-06-30",
-   "fin": "2026-09-11",
-   "geom": {
-    "t": "area",
-    "c": [
-     77.1,
-     31.7
-    ],
-    "r": 130
-   },
-   "impacto": null,
-   "muertes": 119,
-   "afectados": null,
-   "evacuados": null,
-   "texto": "Entre el 30 de junio y el 11 de septiembre las lluvias, aludes y crecidas dejaron 119 muertos y 520 heridos en Himachal Pradesh, según el centro estatal de emergencias; en el mismo período hubo otras 177 muertes en accidentes viales. Al 1 de septiembre había 460 viviendas destruidas y 150 caminos cortados.",
-   "danos": {
-    "usd": null,
-    "rango": null,
-    "tipo": "oficial",
-    "fuente": 1,
-    "texto": "Pérdidas de 1.661,97 crore de rupias (16.619,7 millones de rupias) al 11 de septiembre: 1.231,59 crore en obras públicas y 368,68 crore en electricidad. 460 viviendas destruidas al 1 de septiembre."
-   },
-   "efectos": {
-    "corto": [
-     {
-      "cat": "transporte",
-      "t": "150 caminos bloqueados el 1 de septiembre, 78 de ellos en Mandi."
-     },
-     {
-      "cat": "servicios",
-      "t": "374 centros de transformación eléctrica fuera de servicio y 40 sistemas de agua interrumpidos el 1 de septiembre."
-     },
-     {
-      "cat": "agro",
-      "t": "521 animales domésticos muertos al 11 de septiembre."
-     }
-    ],
-    "mediano": [],
-    "largo": []
-   },
-   "criterio": "muertes",
-   "fuentes": [
-    {
-     "t": "Republic World (ANI), 2-sep-2026",
-     "u": "https://www.republicworld.com/india/himachal-monsoon-fury-death-toll-rises-to-259-in-64-days-150-roads-blocked-damage-crosses-rs-1200-crore-2026-09-02-136104"
-    },
-    {
-     "t": "Asianet Newsable, 12-sep-2026",
-     "u": "https://newsable.asianetnews.com/india/himachal-pradesh-monsoon-fury-296-dead-rs-1-661-cr-in-damages-articleshow-cahf2kt"
-    },
-    {
-     "t": "ETV Bharat (ANI), 15-ago-2026",
-     "u": "https://www.etvbharat.com/en/state/himachal-monsoon-death-toll-rises-loss-cross-rs-972-crore-enn26081506403"
-    }
-   ],
-   "origen": "noticias",
-   "gdacs": [],
-   "intensidad": {
-    "nivel": null,
-    "medida": "",
-    "ref": "",
-    "fuente": null
    }
   },
   {
@@ -8934,7 +8704,7 @@
   {
    "id": "afr-u01",
    "tipo": "inundacion",
-   "titulo": "Lluvias e inundaciones en campamentos de Gaza: seis muertos",
+   "titulo": "Lluvias, frío e inundaciones en campamentos de Gaza: 13 muertos",
    "lugar": "Franja de Gaza",
    "pais": "Palestina",
    "inicio": "2026-11-06",
@@ -8950,10 +8720,10 @@
     "r": 30
    },
    "impacto": null,
-   "muertes": 6,
+   "muertes": 13,
    "afectados": 220000,
    "evacuados": null,
-   "texto": "Lluvias y viento desde el 6 de noviembre anegaron unas 70.000 carpas de desplazados en la Franja de Gaza y murieron cinco personas, cuatro de ellas niños. El 2 de diciembre nuevas lluvias inundaron 67 campamentos y desplazaron a más de 4.900 familias, según el Comité de Emergencia invernal de Gaza; un niño de cinco años se ahogó en un estanque en al-Qarara, al norte de Jan Yunis. Un nuevo temporal llegó el 6 de diciembre, el cuarto desde el 7 de noviembre: según la Oficina de Medios del gobierno local, al 5 de diciembre había más de 220.000 desplazados afectados y 103.630 carpas inundadas o dañadas.",
+   "texto": "Lluvias y viento desde el 6 de noviembre anegaron unas 70.000 carpas de desplazados en la Franja de Gaza y murieron cinco personas, cuatro de ellas niños. El 2 de diciembre nuevas lluvias inundaron 67 campamentos y desplazaron a más de 4.900 familias, según el Comité de Emergencia invernal de Gaza; un niño de cinco años se ahogó en un estanque en al-Qarara, al norte de Jan Yunis. Un nuevo temporal llegó el 6 de diciembre, el cuarto desde el 7 de noviembre: según la Oficina de Medios del gobierno local, al 5 de diciembre había más de 220.000 desplazados afectados y 103.630 carpas inundadas o dañadas. Al 8 de diciembre el Ministerio de Salud contaba 13 muertes en el último mes relacionadas con el frío y las tormentas (diez por frío y enfermedades asociadas, una por ahogamiento, una por humo de un calefactor y una por el derrumbe de una pared); la Oficina de Medios cuenta nueve por efectos directos. En las 24 horas al 8 de diciembre llovieron 45,5 mm en Nuseirat.",
    "intensidad": {
     "nivel": null,
     "medida": "",
@@ -8994,6 +8764,10 @@
     {
      "t": "Al Jazeera, 7-dic-2026",
      "u": "https://www.aljazeera.com/features/2026/12/7/no-respite-gaza-families-struggle-as-rain-floods-their-tents-again"
+    },
+    {
+     "t": "The Watchers, 8-dic-2026",
+     "u": "https://watchers.news/2026/12/08/over-103-000-tents-damaged-after-3-successive-storms-flood-gaza/"
     }
    ]
   },
@@ -11634,24 +11408,20 @@
       -5.9
      ],
      [
-      87.1,
-      -5.2
-     ],
-     [
-      85.9,
+      86.7,
       -5
      ],
      [
-      84.2,
+      85.5,
+      -5.2
+     ],
+     [
+      83.3,
+      -4.8
+     ],
+     [
+      83.2,
       -5.1
-     ],
-     [
-      83.4,
-      -4.5
-     ],
-     [
-      82.8,
-      -5.5
      ],
      [
       80.7,
@@ -11662,8 +11432,12 @@
       -7.4
      ],
      [
-      79.1,
-      -7.8
+      78.6,
+      -8.1
+     ],
+     [
+      76.7,
+      -9
      ]
     ],
     "src": "eonet"
@@ -11820,6 +11594,117 @@
     {
      "t": "Los Primeros TV, 9 dic 2026",
      "u": "https://www.losprimeros.tv/actualidad/el-temporal-dejo-danos--inundaciones-y-cortes-de-luz-en-el-nordeste-argentino_a6b19c7f3e87555fbe9a98dda"
+    }
+   ]
+  },
+  {
+   "id": "sam-aq1",
+   "tipo": "inundacion",
+   "titulo": "Crecidas repentinas de ríos serranos en Córdoba: tres muertos",
+   "lugar": "Ríos Anisacate y San Antonio, Córdoba",
+   "pais": "Argentina",
+   "inicio": "2026-12-08",
+   "fin": "2026-12-10",
+   "origen": "noticias",
+   "gdacs": [],
+   "geom": {
+    "t": "area",
+    "c": [
+     -64.45,
+     -31.65
+    ],
+    "r": 40
+   },
+   "impacto": null,
+   "muertes": 3,
+   "afectados": null,
+   "evacuados": null,
+   "texto": "Tras las tormentas en las sierras de Córdoba, una crecida del río San Antonio mató a una niña de 3 años el martes 8. El miércoles 9 el río Anisacate arrastró a un grupo de una excursión religiosa: una religiosa de 43 años y una niña de 9 fueron halladas muertas el jueves 10 y otros once chicos fueron rescatados.",
+   "intensidad": {
+    "nivel": null,
+    "medida": "Sin dato físico publicado",
+    "ref": "",
+    "fuente": null
+   },
+   "danos": {
+    "usd": null,
+    "rango": null,
+    "tipo": null,
+    "fuente": null,
+    "texto": "Sin daños materiales informados."
+   },
+   "efectos": {
+    "corto": [],
+    "mediano": [],
+    "largo": []
+   },
+   "criterio": "muertes",
+   "fuentes": [
+    {
+     "t": "ABC Color (EFE), 10-dic-2026",
+     "u": "https://www.abc.com.py/internacionales/2026/12/10/inundaciones-en-argentina-dejan-tres-muertos-y-unos-4000-evacuados-en-cinco-provincias/"
+    }
+   ]
+  },
+  {
+   "id": "sam-aq2",
+   "tipo": "viento",
+   "titulo": "Temporal en la provincia de Buenos Aires: 43.000 usuarios sin luz",
+   "lugar": "AMBA, Tres Arroyos, Coronel Suárez y Necochea, Buenos Aires",
+   "pais": "Argentina",
+   "inicio": "2026-12-08",
+   "fin": "2026-12-10",
+   "origen": "noticias",
+   "gdacs": [],
+   "geom": {
+    "t": "area",
+    "c": [
+     -59.5,
+     -36.5
+    ],
+    "r": 350
+   },
+   "impacto": null,
+   "muertes": null,
+   "afectados": 43000,
+   "evacuados": null,
+   "texto": "Entre el 8 y el 10 de diciembre hubo ráfagas de 101,4 km/h en Tres Arroyos y 94 mm en Coronel Suárez, donde un canal desbordado afectó un barrio de unas 150 casas. En el AMBA, ráfagas de hasta 90 km/h dejaron más de 43.000 usuarios sin luz en el pico y 57 árboles caídos en la Ciudad de Buenos Aires.",
+   "intensidad": {
+    "nivel": 1,
+    "medida": "Ráfagas de 101,4 km/h en Tres Arroyos",
+    "ref": "Escala de viento del esquema (≥90 km/h)",
+    "fuente": 0
+   },
+   "danos": {
+    "usd": null,
+    "rango": null,
+    "tipo": null,
+    "fuente": null,
+    "texto": "Árboles y postes caídos, anegamientos en Quilmes, Ezeiza y Berisso, daños en el Metrobús de Villa Crespo y viviendas afectadas en Santa Trinidad (Coronel Suárez)."
+   },
+   "efectos": {
+    "corto": [
+     {
+      "cat": "servicios",
+      "t": "Más de 43.000 usuarios de Edenor y Edesur sin luz en el pico; cortes de más de 10 horas en La Plata."
+     }
+    ],
+    "mediano": [],
+    "largo": []
+   },
+   "criterio": "afectados",
+   "fuentes": [
+    {
+     "t": "La Voz del Pueblo, 9-dic-2026",
+     "u": "https://www.lavozdelpueblo.com.ar/temporal-en-el-sudoeste-bonaerense-llovieron-150-milimetros-hubo-inundaciones-y-familias-evacuadas"
+    },
+    {
+     "t": "Lomas Conectado, 10-dic-2026",
+     "u": "https://lomasconectado.com/2026/12/10/temporal-amba-anegamientos-cortes-luz-10-diciembre/"
+    },
+    {
+     "t": "Examedia, 10-dic-2026",
+     "u": "https://www.examedia.com.ar/portada/post/88397965"
     }
    ]
   }
