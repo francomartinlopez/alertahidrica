@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-11",
- "desde": "2026-09-12",
+ "actualizado": "2026-12-12",
+ "desde": "2026-09-13",
  "nota": "Fenómenos meteorológicos y climáticos anómalos con al menos un muerto, 1.000 afectados o evacuados, una emergencia declarada, una alerta naranja o roja de GDACS, un récord confirmado o una intensidad física muy inusual o extrema respecto de lo normal del lugar. No se asume relación con El Niño. Áreas y trayectorias aproximadas.",
  "comparacion": {
   "ventana": "8 de septiembre a 7 de diciembre",
@@ -2897,61 +2897,6 @@
    ],
    "impacto": null,
    "evacuados": null,
-   "intensidad": {
-    "nivel": null,
-    "medida": "",
-    "ref": "",
-    "fuente": null
-   }
-  },
-  {
-   "id": "asi-023",
-   "tipo": "inundacion",
-   "titulo": "Crecidas en el oeste de Bangladés",
-   "lugar": "Kushtia, Rajshahi y Chapainawabganj",
-   "pais": "Bangladés",
-   "inicio": "2026-09-10",
-   "fin": "2026-09-12",
-   "origen": "gdacs",
-   "gdacs": [
-    {
-     "t": "FL",
-     "id": 1104156,
-     "a": "verde"
-    }
-   ],
-   "geom": {
-    "t": "area",
-    "c": [
-     88.9,
-     24.2
-    ],
-    "r": 90
-   },
-   "afectados": 80000,
-   "texto": "GDACS registra 60.000 afectados en Kushtia y 20.000 en Rajshahi, además de 4.350 hogares afectados en Chapainawabganj.",
-   "danos": {
-    "texto": "Cifras de la recopilación automática de prensa de GDACS; pueden ser parciales.",
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null
-   },
-   "criterio": "afectados",
-   "fuentes": [
-    {
-     "t": "GDACS, alerta verde",
-     "u": "https://www.gdacs.org/report.aspx?eventid=1104156&eventtype=FL"
-    }
-   ],
-   "impacto": null,
-   "muertes": null,
-   "evacuados": null,
-   "efectos": {
-    "corto": [],
-    "mediano": [],
-    "largo": []
-   },
    "intensidad": {
     "nivel": null,
     "medida": "",
@@ -6439,60 +6384,6 @@
    }
   },
   {
-   "id": "afr-g03",
-   "tipo": "inundacion",
-   "titulo": "Inundaciones en Bepanda Bonabo Cuvette",
-   "lugar": "Bepanda Bonabo Cuvette, Douala; Douala",
-   "pais": "Camerún",
-   "inicio": "2026-09-10",
-   "fin": "2026-09-12",
-   "origen": "gdacs",
-   "gdacs": [
-    {
-     "t": "FL",
-     "id": 1104165,
-     "a": "verde"
-    }
-   ],
-   "geom": {
-    "t": "punto",
-    "c": [
-     9.72,
-     4.06
-    ]
-   },
-   "muertes": 1,
-   "afectados": null,
-   "evacuados": null,
-   "texto": "GDACS registra 1 muerto en Bepanda Bonabo Cuvette, Douala.",
-   "criterio": "muertes",
-   "impacto": null,
-   "danos": {
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null,
-    "texto": "Cifras de la recopilación automática de prensa de GDACS; pueden ser parciales."
-   },
-   "efectos": {
-    "corto": [],
-    "mediano": [],
-    "largo": []
-   },
-   "fuentes": [
-    {
-     "t": "GDACS, alerta verde",
-     "u": "https://www.gdacs.org/report.aspx?eventid=1104165&eventtype=FL"
-    }
-   ],
-   "intensidad": {
-    "nivel": null,
-    "medida": "",
-    "ref": "",
-    "fuente": null
-   }
-  },
-  {
    "id": "asi-g05",
    "tipo": "inundacion",
    "titulo": "Inundaciones en Pa Phlu",
@@ -9765,7 +9656,7 @@
    "lugar": "San Francisco y área de la Bahía, California",
    "pais": "EE.UU.",
    "inicio": "2026-11-18",
-   "fin": null,
+   "fin": "2026-11-18",
    "origen": "noticias",
    "gdacs": [],
    "geom": {
@@ -10297,7 +10188,7 @@
    "lugar": "Khuan Khanun y otros distritos de Phatthalung",
    "pais": "Tailandia",
    "inicio": "2026-11-22",
-   "fin": null,
+   "fin": "2026-12-01",
    "origen": "gdacs",
    "gdacs": [
     {
@@ -10400,7 +10291,7 @@
    "lugar": "Sudoeste de Paraná (Francisco Beltrão, Pato Branco), Campo Largo y Mato Rico y São Paulo",
    "pais": "Brasil",
    "inicio": "2026-11-23",
-   "fin": null,
+   "fin": "2026-11-28",
    "origen": "noticias",
    "gdacs": [],
    "geom": {
@@ -10752,7 +10643,7 @@
    "lugar": "Abu Salim, Trípoli",
    "pais": "Libia",
    "inicio": "2026-11-27",
-   "fin": null,
+   "fin": "2026-11-29",
    "origen": "gdacs",
    "gdacs": [
     {
@@ -10860,7 +10751,7 @@
    "lugar": "Capalonga, Daet y Labo, Camarines Norte (Bicol)",
    "pais": "Filipinas",
    "inicio": "2026-11-29",
-   "fin": null,
+   "fin": "2026-12-01",
    "origen": "gdacs",
    "gdacs": [
     {
@@ -11182,7 +11073,7 @@
    "lugar": "Sydney y este de Nueva Gales del Sur",
    "pais": "Australia",
    "inicio": "2026-12-02",
-   "fin": null,
+   "fin": "2026-12-07",
    "geom": {
     "t": "area",
     "c": [
@@ -11191,7 +11082,7 @@
     ],
     "r": 250
    },
-   "texto": "La Oficina de Meteorología mantiene una alerta de ola de calor severa a extrema para gran parte de Sydney y el este de Nueva Gales del Sur hasta el lunes 7. El viernes 4, Bellambi (Wollongong) llegó a 39,8 °C, récord de diciembre, Sydney Harbour a 39,4 °C, el día de diciembre más cálido desde 2005, y Richmond a 41,7 °C. En Australia Occidental, Marble Bar llegó a 47,0 °C el miércoles 2; la isla Gabo (Victoria) tuvo su día de diciembre más cálido en 51 años (37,5 °C). La masa de calor seguiría sobre el interior al menos hasta mediados de la semana del 7.",
+   "texto": "La Oficina de Meteorología mantiene una alerta de ola de calor severa a extrema para gran parte de Sydney y el este de Nueva Gales del Sur hasta el lunes 7. El viernes 4, Bellambi (Wollongong) llegó a 39,8 °C, récord de diciembre, Sydney Harbour a 39,4 °C, el día de diciembre más cálido desde 2005, y Richmond a 41,7 °C. En Australia Occidental, Marble Bar llegó a 47,0 °C el miércoles 2; la isla Gabo (Victoria) tuvo su día de diciembre más cálido en 51 años (37,5 °C). La masa de calor seguiría sobre el interior al menos hasta mediados de la semana del 7. Según The Nightly, Sydney llegó a 41 °C el viernes 4 y las temperaturas bajaron a valores de 28 a 29 °C el fin de semana, con la llegada de un frente frío y tormentas al este de Nueva Gales del Sur y Queensland.",
    "intensidad": {
     "nivel": 2,
     "medida": "39,8 °C en Bellambi (Wollongong)",
@@ -11214,6 +11105,10 @@
     {
      "t": "ABC News (Australia), 5-dic-2026",
      "u": "https://www.abc.net.au/news/2026-12-05/heatwave-weather-intensifies-across-australia/107463152"
+    },
+    {
+     "t": "The Nightly, 7-dic-2026",
+     "u": "https://thenightly.com.au/australia/damaging-winds-and-storms-lash-nsw-and-queensland-as-cold-front-sweeps-heat-ravaged-east-coast-c-23263358"
     }
    ]
   },
@@ -11384,7 +11279,7 @@
    "id": "oce-an1",
    "tipo": "ciclon",
    "titulo": "Ciclón Bertrand en el Índico central",
-   "lugar": "Océano Índico, a unos 3.500 km de Reunión",
+   "lugar": "Océano Índico central, al este-nordeste de Reunión",
    "pais": "Aguas internacionales",
    "inicio": "2026-12-03",
    "fin": null,
@@ -11404,40 +11299,40 @@
       -5.9
      ],
      [
-      88.4,
-      -5.9
+      87.8,
+      -5.4
      ],
      [
-      86.7,
+      86.3,
       -5
      ],
      [
-      85.5,
-      -5.2
-     ],
-     [
-      83.3,
-      -4.8
-     ],
-     [
-      83.2,
+      84.2,
       -5.1
      ],
      [
-      80.7,
-      -6.6
+      83.3,
+      -4.6
      ],
      [
-      79.8,
-      -7.4
+      82.2,
+      -6.2
      ],
      [
-      78.6,
-      -8.1
+      80.1,
+      -7.1
+     ],
+     [
+      79.1,
+      -7.8
      ],
      [
       76.7,
       -9
+     ],
+     [
+      73.3,
+      -11.4
      ]
     ],
     "src": "eonet"
@@ -11446,7 +11341,7 @@
    "muertes": null,
    "afectados": null,
    "evacuados": null,
-   "texto": "El ciclón se intensificó a unos 5° de latitud sur, muy cerca del ecuador, y llegó el 7 de diciembre a 222 km/h de viento sostenido. El servicio Weathernews califica de excepcional esa intensidad tan cerca del ecuador y prevé que siga lejos de tierra habitada hasta el 12 de diciembre.",
+   "texto": "El ciclón se intensificó a unos 5° de latitud sur, muy cerca del ecuador, y llegó el 7 de diciembre a 222 km/h de viento sostenido. El servicio Weathernews califica de excepcional esa intensidad tan cerca del ecuador. Según NASA EONET tuvo su pico el 9 de diciembre, con 241 km/h, se debilitó a 148 km/h el 10 y volvió a intensificarse hasta 232 km/h el 11 y el 12, todavía en mar abierto; Météo-France prevé que siga lejos de tierra habitada y se debilite desde el 13 de diciembre.",
    "intensidad": {
     "nivel": 2,
     "medida": "vientos máximos sostenidos de 241 km/h (categoría 4)",
@@ -11478,6 +11373,10 @@
     {
      "t": "GDACS, alerta verde",
      "u": "https://www.gdacs.org/report.aspx?eventid=1001353&eventtype=TC"
+    },
+    {
+     "t": "Weathernews (Météo-France), 9-dic-2026",
+     "u": "https://sea.weathernews.com/resources/202612/309"
     }
    ]
   },
@@ -11705,6 +11604,175 @@
     {
      "t": "Examedia, 10-dic-2026",
      "u": "https://www.examedia.com.ar/portada/post/88397965"
+    }
+   ]
+  },
+  {
+   "id": "asi-ar1",
+   "tipo": "ciclon",
+   "titulo": "Ciclón Kaani: desastre nacional en Maldivas",
+   "lugar": "Atolones del centro y el sur de Maldivas; 14 distritos de Sri Lanka",
+   "pais": "Maldivas, Sri Lanka",
+   "inicio": "2026-12-08",
+   "fin": "2026-12-11",
+   "origen": "noticias",
+   "gdacs": [],
+   "geom": {
+    "t": "trayectoria",
+    "pts": [
+     [
+      80.8,
+      3.6
+     ],
+     [
+      79.6,
+      3.3
+     ],
+     [
+      78.9,
+      1.4
+     ],
+     [
+      77.3,
+      1.4
+     ],
+     [
+      76.5,
+      1.5
+     ],
+     [
+      75.4,
+      1.5
+     ],
+     [
+      74.3,
+      1.5
+     ],
+     [
+      73.7,
+      1.9
+     ],
+     [
+      72.8,
+      2.1
+     ],
+     [
+      72.8,
+      2.3
+     ]
+    ],
+    "src": "eonet"
+   },
+   "impacto": [
+    73.5,
+    1.9
+   ],
+   "muertes": null,
+   "afectados": 23713,
+   "evacuados": 2400,
+   "texto": "El ciclón Kaani se formó el 8 de diciembre al sur de Sri Lanka y llegó a 120 km/h de viento sostenido el 10, según NASA EONET; el pronóstico anunciaba una marea de tormenta de 1,5 a 2,5 metros al cruzar Maldivas el 11. El 10 de diciembre el presidente de Maldivas declaró el estado de desastre nacional, con alerta naranja en todo el país, escuelas cerradas y usadas como refugios, navegación suspendida y traslado de habitantes de islas en la trayectoria; según News On AIR, sería el primer ciclón que cruza directamente el país desde 1878. En Sri Lanka, el Centro de Gestión de Desastres contaba al 9 de diciembre 23.713 personas afectadas en 14 distritos y más de 2.400 evacuadas a 42 refugios.",
+   "intensidad": {
+    "nivel": 1,
+    "medida": "vientos máximos sostenidos de 120 km/h",
+    "ref": "pico de la tormenta según NASA EONET; escala Saffir-Simpson",
+    "fuente": 0
+   },
+   "danos": {
+    "usd": null,
+    "rango": null,
+    "tipo": null,
+    "fuente": null,
+    "texto": "Sin balance de daños publicado al momento."
+   },
+   "efectos": {
+    "corto": [
+     {
+      "cat": "transporte",
+      "t": "Navegación entre islas y vuelos de hidroavión suspendidos en Maldivas."
+     },
+     {
+      "cat": "servicios",
+      "t": "Escuelas cerradas hasta el 12 de diciembre y usadas como refugios."
+     }
+    ],
+    "mediano": [],
+    "largo": []
+   },
+   "criterio": "emergencia",
+   "fuentes": [
+    {
+     "t": "NASA EONET",
+     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968"
+    },
+    {
+     "t": "News On AIR, 10-dic-2026",
+     "u": "https://newsonair.gov.in/cyclone-kaani-maldives-declares-national-disaster-issues-orange-alert-nationwide/"
+    },
+    {
+     "t": "The Irish News (AP), 10-dic-2026",
+     "u": "https://www.irishnews.com/news/world/maldives-president-declares-state-of-disaster-as-cyclone-kaani-approaches-SPD7OFPZCNO3ZFIKY6J3J4XRJI/"
+    },
+    {
+     "t": "Business News Today (DMC Sri Lanka), 10-dic-2026",
+     "u": "https://business-news-today.com/cyclone-kaani-affects-23713-people-in-sri-lanka-as-maldives-braces-for-severe-storm-with-130-kmph-gusts/"
+    },
+    {
+     "t": "Weathernews (IMD), 10-dic-2026",
+     "u": "https://sea.weathernews.com/resources/202612/310"
+    }
+   ]
+  },
+  {
+   "id": "asi-ar2",
+   "tipo": "inundacion",
+   "titulo": "Inundaciones en Ozamiz y Bukidnon",
+   "lugar": "Ozamiz (Misamis Occidental), Valencia, San Fernando, Cabanglasan e Impasug-ong (Bukidnon), Mindanao",
+   "pais": "Filipinas",
+   "inicio": "2026-12-06",
+   "fin": "2026-12-07",
+   "origen": "noticias",
+   "gdacs": [],
+   "geom": {
+    "t": "area",
+    "c": [
+     124.5,
+     8.0
+    ],
+    "r": 80
+   },
+   "impacto": null,
+   "muertes": null,
+   "afectados": null,
+   "evacuados": 1279,
+   "texto": "Lluvias de los vientos del este inundaron el domingo 6 de diciembre el norte de Mindanao. En Ozamiz, la Guardia Costera evacuó a 1.332 familias del barrio Maningcol, y en Valencia (Bukidnon) 399 familias, 1.279 personas, pasaron a centros de evacuación; unas 350 personas quedaron aisladas en San Fernando y un alud destruyó una casa en Impasug-ong. No se informaron víctimas.",
+   "intensidad": {
+    "nivel": null,
+    "medida": "",
+    "ref": "",
+    "fuente": null
+   },
+   "danos": {
+    "usd": null,
+    "rango": null,
+    "tipo": null,
+    "fuente": null,
+    "texto": "Una casa destruida en Impasug-ong y un puente peatonal cerrado en San Fernando."
+   },
+   "efectos": {
+    "corto": [
+     {
+      "cat": "vivienda",
+      "t": "Más de 1.700 familias en centros de evacuación en Ozamiz y Valencia."
+     }
+    ],
+    "mediano": [],
+    "largo": []
+   },
+   "criterio": "afectados",
+   "fuentes": [
+    {
+     "t": "Nature World News, 7-dic-2026",
+     "u": "https://www.natureworldnews.com/articles/74269/20261207/easterlies-flood-northern-mindanao-forcing-more-1300-families-their-homes-ozamiz-city.htm"
     }
    ]
   }
