@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-12",
- "desde": "2026-09-13",
+ "actualizado": "2026-12-13",
+ "desde": "2026-09-14",
  "nota": "Fenómenos meteorológicos y climáticos anómalos con al menos un muerto, 1.000 afectados o evacuados, una emergencia declarada, una alerta naranja o roja de GDACS, un récord confirmado o una intensidad física muy inusual o extrema respecto de lo normal del lugar. No se asume relación con El Niño. Áreas y trayectorias aproximadas.",
  "comparacion": {
   "ventana": "8 de septiembre a 7 de diciembre",
@@ -2175,7 +2175,7 @@
     "r": 230
    },
    "muertes": 1,
-   "texto": "Unas 4.200 familias evacuadas en cuatro departamentos en octubre según la Secretaría de Emergencia Nacional, y un muerto en Ciudad del Este. En diciembre crece el río Paraguay: el 7 llegó a 5,32 m en Asunción, a 18 cm de la alerta roja, con más de 2.000 familias asistidas o evacuadas en la ciudad; Puerto Antequera había igualado el 6 su máximo histórico (6,30 m).",
+   "texto": "Unas 4.200 familias evacuadas en cuatro departamentos en octubre según la Secretaría de Emergencia Nacional, y un muerto en Ciudad del Este. En diciembre crece el río Paraguay: el viernes 11 llegó a 6,08 m en Asunción, con subas de unos 20 cm por día; la Municipalidad cuenta unas 4.000 familias afectadas y 65 refugios, y la intendenta estima que podrían superar las 20.000 si el río sigue subiendo. Puerto Antequera había igualado el 6 su máximo histórico (6,30 m).",
    "efectos": {
     "corto": [
      {
@@ -2219,6 +2219,10 @@
     {
      "t": "ABC Color, 7-dic-2026",
      "u": "https://www.abc.com.py/clima/2026/12/07/nivel-del-rio-paraguay-en-asuncion-sube-20-centimetros-y-roza-alerta-roja/"
+    },
+    {
+     "t": "Última Hora, 11-dic-2026",
+     "u": "https://www.ultimahora.com/un-exodo-lento-doloroso-y-sin-tierra-prometida"
     }
    ],
    "impacto": null,
@@ -3936,55 +3940,6 @@
     "nivel": null,
     "medida": "unos 230 ha (570 acres)",
     "ref": "por debajo del umbral de 1.000 ha",
-    "fuente": 0
-   }
-  },
-  {
-   "id": "nam-n11",
-   "tipo": "lluvia",
-   "titulo": "Lluvias de hasta 200 mm en Long Island y Connecticut",
-   "lugar": "Área de Nueva York, noreste de Nueva Jersey, Long Island y sur de Connecticut",
-   "pais": "EE.UU.",
-   "inicio": "2026-09-12",
-   "fin": "2026-09-13",
-   "geom": {
-    "t": "area",
-    "c": [
-     -73.2,
-     41.0
-    ],
-    "r": 90
-   },
-   "impacto": null,
-   "muertes": null,
-   "afectados": null,
-   "evacuados": null,
-   "texto": "El 12 y 13 de septiembre cayeron de 76 a 203 mm cerca de Nueva York y en el sur de Connecticut, con casas y calles inundadas y numerosos rescates en el agua. Bridgeport registró 108 mm en un día e Islip 78 mm. Islip cerró el septiembre más lluvioso de su registro, con 222 mm.",
-   "danos": {
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null,
-    "texto": "Casas y calles inundadas (sin cifras publicadas)."
-   },
-   "efectos": {
-    "corto": [],
-    "mediano": [],
-    "largo": []
-   },
-   "criterio": "record",
-   "fuentes": [
-    {
-     "t": "Northeast Regional Climate Center (NOAA), oct 2026",
-     "u": "https://w3-test.nrcc.cornell.edu/regional/narrative/narrative.html"
-    }
-   ],
-   "origen": "noticias",
-   "gdacs": [],
-   "intensidad": {
-    "nivel": 2,
-    "medida": "76 a 203 mm en dos días; 108 mm en un día en Bridgeport",
-    "ref": "4.º día de septiembre más lluvioso en Bridgeport; Islip tuvo su septiembre más lluvioso registrado (222 mm; récord anterior 191 mm en 1966)",
     "fuente": 0
    }
   },
@@ -11303,36 +11258,36 @@
       -5.4
      ],
      [
-      86.3,
+      85.9,
       -5
      ],
      [
-      84.2,
+      83.7,
+      -4.9
+     ],
+     [
+      83.2,
       -5.1
      ],
      [
-      83.3,
-      -4.6
+      80.4,
+      -6.9
      ],
      [
-      82.2,
-      -6.2
+      79.3,
+      -7.6
      ],
      [
-      80.1,
-      -7.1
-     ],
-     [
-      79.1,
-      -7.8
-     ],
-     [
-      76.7,
-      -9
+      77.4,
+      -8.6
      ],
      [
       73.3,
       -11.4
+     ],
+     [
+      69.7,
+      -14.1
      ]
     ],
     "src": "eonet"
@@ -11625,15 +11580,19 @@
       3.6
      ],
      [
-      79.6,
-      3.3
+      80.1,
+      3.4
+     ],
+     [
+      79.1,
+      2.8
      ],
      [
       78.9,
       1.4
      ],
      [
-      77.3,
+      78.1,
       1.4
      ],
      [
@@ -11647,10 +11606,6 @@
      [
       74.3,
       1.5
-     ],
-     [
-      73.7,
-      1.9
      ],
      [
       72.8,
@@ -11673,9 +11628,9 @@
    "texto": "El ciclón Kaani se formó el 8 de diciembre al sur de Sri Lanka y llegó a 120 km/h de viento sostenido el 10, según NASA EONET; el pronóstico anunciaba una marea de tormenta de 1,5 a 2,5 metros al cruzar Maldivas el 11. El 10 de diciembre el presidente de Maldivas declaró el estado de desastre nacional, con alerta naranja en todo el país, escuelas cerradas y usadas como refugios, navegación suspendida y traslado de habitantes de islas en la trayectoria; según News On AIR, sería el primer ciclón que cruza directamente el país desde 1878. En Sri Lanka, el Centro de Gestión de Desastres contaba al 9 de diciembre 23.713 personas afectadas en 14 distritos y más de 2.400 evacuadas a 42 refugios.",
    "intensidad": {
     "nivel": 1,
-    "medida": "vientos máximos sostenidos de 120 km/h",
+    "medida": "vientos máximos sostenidos de 120 km/h (categoría 1)",
     "ref": "pico de la tormenta según NASA EONET; escala Saffir-Simpson",
-    "fuente": 0
+    "fuente": null
    },
    "danos": {
     "usd": null,
