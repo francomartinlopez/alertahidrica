@@ -1,19 +1,19 @@
 {
- "actualizado": "2026-12-13",
- "desde": "2026-09-14",
+ "actualizado": "2026-12-14",
+ "desde": "2026-09-15",
  "nota": "Fenómenos meteorológicos y climáticos anómalos con al menos un muerto, 1.000 afectados o evacuados, una emergencia declarada, una alerta naranja o roja de GDACS, un récord confirmado o una intensidad física muy inusual o extrema respecto de lo normal del lugar. No se asume relación con El Niño. Áreas y trayectorias aproximadas.",
  "comparacion": {
-  "ventana": "8 de septiembre a 7 de diciembre",
+  "ventana": "15 de septiembre a 14 de diciembre",
   "fuente": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH",
   "nota": "Alertas naranja y roja de GDACS que se superponen con la ventana de cada año. GDACS cubre ciclones e inundaciones desde antes de 2012, sequías desde 2018 con cambios de método e incendios desde 2021, así que las barras no son del todo comparables entre años. Las alertas de GDACS combinan la fuerza del fenómeno con la población expuesta y su vulnerabilidad, así que también miden impacto posible, no solo intensidad.",
   "anios": [
    {
     "a": 2012,
-    "TC": 5,
+    "TC": 6,
     "FL": 5,
     "DR": 0,
     "WF": 0,
-    "rojas": 3
+    "rojas": 4
    },
    {
     "a": 2013,
@@ -26,71 +26,71 @@
    {
     "a": 2014,
     "TC": 5,
-    "FL": 6,
+    "FL": 3,
     "DR": 0,
     "WF": 0,
     "rojas": 4
    },
    {
     "a": 2015,
-    "TC": 6,
-    "FL": 5,
+    "TC": 7,
+    "FL": 4,
     "DR": 0,
     "WF": 0,
-    "rojas": 3
+    "rojas": 4
    },
    {
     "a": 2016,
-    "TC": 11,
+    "TC": 10,
     "FL": 6,
-    "DR": 0,
-    "WF": 0,
-    "rojas": 6
-   },
-   {
-    "a": 2017,
-    "TC": 9,
-    "FL": 0,
     "DR": 0,
     "WF": 0,
     "rojas": 5
    },
    {
+    "a": 2017,
+    "TC": 7,
+    "FL": 0,
+    "DR": 0,
+    "WF": 0,
+    "rojas": 4
+   },
+   {
     "a": 2018,
-    "TC": 10,
+    "TC": 9,
     "FL": 2,
-    "DR": 15,
+    "DR": 14,
     "WF": 0,
     "rojas": 7
    },
    {
     "a": 2019,
-    "TC": 8,
+    "TC": 6,
     "FL": 7,
-    "DR": 9,
+    "DR": 8,
     "WF": 0,
     "rojas": 4
    },
    {
     "a": 2020,
-    "TC": 12,
+    "TC": 13,
     "FL": 6,
     "DR": 5,
     "WF": 0,
-    "rojas": 7
+    "rojas": 8
    },
    {
     "a": 2021,
     "TC": 7,
-    "FL": 7,
+    "FL": 6,
     "DR": 0,
     "WF": 0,
-    "rojas": 2
+    "rojas": 3
    },
    {
     "a": 2022,
     "TC": 12,
-    "FL": 5,
+    "FL": 7,
     "DR": 1,
     "WF": 0,
     "rojas": 6
@@ -98,23 +98,23 @@
    {
     "a": 2023,
     "TC": 8,
-    "FL": 5,
+    "FL": 4,
     "DR": 3,
     "WF": 1,
-    "rojas": 8
-   },
-   {
-    "a": 2024,
-    "TC": 16,
-    "FL": 8,
-    "DR": 2,
-    "WF": 3,
     "rojas": 7
    },
    {
+    "a": 2024,
+    "TC": 17,
+    "FL": 8,
+    "DR": 2,
+    "WF": 3,
+    "rojas": 8
+   },
+   {
     "a": 2025,
-    "TC": 11,
-    "FL": 12,
+    "TC": 10,
+    "FL": 13,
     "DR": 3,
     "WF": 0,
     "rojas": 8
@@ -142,7 +142,7 @@
     "90": "capas/anom_temp_90.png"
    }
   },
-  "hasta": "2026-12-08",
+  "hasta": "2026-12-12",
   "nota": "Datos: NOAA CPC (análisis diario con estaciones, grilla de 0,5°, solo sobre tierra). Normal: 1991-2020. En zonas con pocas estaciones, como gran parte de África, el dato es menos confiable."
  },
  "revisados": {
@@ -896,96 +896,6 @@
    }
   },
   {
-   "id": "asi-009",
-   "tipo": "inundacion",
-   "titulo": "Monzón y tormentas en Filipinas: 9,6 millones de afectados",
-   "lugar": "Luzón (Benguet, Rizal, Batangas, Metro Manila) y otras 6 regiones",
-   "pais": "Filipinas",
-   "inicio": "2026-08-01",
-   "fin": "2026-09-14",
-   "geom": {
-    "t": "area",
-    "c": [
-     121.0,
-     15.3
-    ],
-    "r": 420
-   },
-   "muertes": 44,
-   "afectados": 9600000,
-   "texto": "El monzón del suroeste reforzado por las tormentas Luis, Maymay y Neneng inundó 10 regiones. Dejó al menos 32 muertos (15 por aludes en Benguet) y unos 8 millones de afectados. Al 14 de septiembre el NDRRMC sumaba 44 muertos, unos 9,6 millones de afectados y 157.000 desplazados.",
-   "danos": {
-    "usd": 145,
-    "tipo": "oficial",
-    "fuente": 0,
-    "texto": "PHP 6.110 M en infraestructura y PHP 2.320 M en agricultura, unos USD 145 M en total. Unas 2.900 viviendas dañadas, 349 destruidas.",
-    "rango": null
-   },
-   "efectos": {
-    "corto": [
-     {
-      "cat": "vivienda",
-      "t": "25.800 personas seguían en 297 centros de evacuación al 29 de agosto."
-     },
-     {
-      "cat": "economia",
-      "t": "117 gobiernos locales declararon estado de calamidad."
-     }
-    ],
-    "mediano": [],
-    "largo": []
-   },
-   "criterio": "afectados",
-   "fuentes": [
-    {
-     "t": "Daily Tribune (OCD), 29 ago",
-     "u": "https://tribune.net.ph/2026/08/29/8-million-pinoys-affected-by-bad-weather-32-fatalities-reported"
-    },
-    {
-     "t": "GDACS, alerta verde",
-     "u": "https://www.gdacs.org/report.aspx?eventid=1104107&eventtype=FL"
-    },
-    {
-     "t": "GDACS, alerta verde",
-     "u": "https://www.gdacs.org/report.aspx?eventid=1104130&eventtype=FL"
-    },
-    {
-     "t": "GDACS, alerta verde",
-     "u": "https://www.gdacs.org/report.aspx?eventid=1103942&eventtype=FL"
-    },
-    {
-     "t": "AHA Centre, informe semanal 7-13 sep",
-     "u": "https://ahacentre.org/weekly-disaster-update/weekly-disaster-update-7-13-september-2026/"
-    }
-   ],
-   "impacto": null,
-   "evacuados": 157000,
-   "origen": "ambos",
-   "gdacs": [
-    {
-     "t": "FL",
-     "id": 1104107,
-     "a": "verde"
-    },
-    {
-     "t": "FL",
-     "id": 1104130,
-     "a": "verde"
-    },
-    {
-     "t": "FL",
-     "id": 1103942,
-     "a": "verde"
-    }
-   ],
-   "intensidad": {
-    "nivel": null,
-    "medida": "",
-    "ref": "",
-    "fuente": null
-   }
-  },
-  {
    "id": "asi-010",
    "tipo": "inundacion",
    "titulo": "Inundaciones en Bangkok y 27 provincias de Tailandia",
@@ -1126,69 +1036,6 @@
    },
    "origen": "noticias",
    "gdacs": [],
-   "intensidad": {
-    "nivel": null,
-    "medida": "",
-    "ref": "",
-    "fuente": null
-   }
-  },
-  {
-   "id": "asi-012",
-   "tipo": "inundacion",
-   "titulo": "Depresión tropical sobre Vietnam",
-   "lugar": "Norte y centro de Vietnam",
-   "pais": "Vietnam",
-   "inicio": "2026-09-11",
-   "fin": "2026-09-14",
-   "geom": {
-    "t": "area",
-    "c": [
-     105.8,
-     19.5
-    ],
-    "r": 200
-   },
-   "muertes": 3,
-   "texto": "Una depresión tropical entró en Vietnam y dejó tres muertos y 16.000 viviendas inundadas. Más de 17.600 personas fueron evacuadas y se afectaron 23.900 ha de arroz y otros cultivos.",
-   "criterio": "muertes",
-   "fuentes": [
-    {
-     "t": "Wikipedia, temporada de tifones 2026",
-     "u": "https://en.wikipedia.org/wiki/2026_Pacific_typhoon_season"
-    },
-    {
-     "t": "GDACS, alerta verde",
-     "u": "https://www.gdacs.org/report.aspx?eventid=1104141&eventtype=FL"
-    },
-    {
-     "t": "AHA Centre, informe semanal 14-20 sep",
-     "u": "https://ahacentre.org/weekly-disaster-update/weekly-disaster-update-14-20-september-2026/"
-    }
-   ],
-   "impacto": null,
-   "afectados": null,
-   "evacuados": 17600,
-   "danos": {
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null,
-    "texto": ""
-   },
-   "efectos": {
-    "corto": [],
-    "mediano": [],
-    "largo": []
-   },
-   "origen": "ambos",
-   "gdacs": [
-    {
-     "t": "FL",
-     "id": 1104141,
-     "a": "verde"
-    }
-   ],
    "intensidad": {
     "nivel": null,
     "medida": "",
@@ -2268,7 +2115,7 @@
    },
    "muertes": 3,
    "evacuados": 3832,
-   "texto": "El 7 de diciembre el Paraná seguía sobre el nivel de evacuación en Paraná (5,14 m) y Victoria (5,32 m), y en alerta en Barranqueras, Goya, Reconquista y La Paz; Santa Fe salió de la alerta (5,28 m). El río Paraguay llegó a 5,95 m en Puerto Pilcomayo, a 5 cm de la evacuación, con unas 10 familias mudadas y compuertas cerradas en Formosa y Clorinda. El río Uruguay baja. Hay unas 3.800 personas evacuadas o autoevacuadas, sobre todo en Chaco (1.695) y Corrientes (1.381). Murieron tres trabajadores rurales que trasladaban hacienda.",
+   "texto": "El 7 de diciembre el Paraná seguía sobre el nivel de evacuación en Paraná (5,14 m) y Victoria (5,32 m), y en alerta en Barranqueras, Goya, Reconquista y La Paz; Santa Fe salió de la alerta (5,28 m). El río Paraguay llegó a 5,95 m en Puerto Pilcomayo, a 5 cm de la evacuación, con unas 10 familias mudadas y compuertas cerradas en Formosa y Clorinda. El río Uruguay baja. Hay unas 3.800 personas evacuadas o autoevacuadas, sobre todo en Chaco (1.695) y Corrientes (1.381). Murieron tres trabajadores rurales que trasladaban hacienda. El 13 de diciembre el río Paraguay marcó 6,86 m en Puerto Pilcomayo (Formosa), 86 cm sobre la evacuación, tras más de 170 mm en 48 horas en Clorinda, que está en emergencia hídrica.",
    "danos": {
     "texto": "Sin estimación publicada. El Senasa registra unos 147.500 bovinos y bubalinos evacuados desde agosto en cinco provincias.",
     "usd": null,
@@ -2395,6 +2242,10 @@
     {
      "t": "Algo Está Pasando, 7-dic-2026",
      "u": "https://algoestapasando.com.ar/crecida-del-rio-paraguay-en-clorinda-unas-10-familias-ya-levantan-casillas-junto-a-la-ruta-y-el-municipio-preve-hasta-250-afectadas/"
+    },
+    {
+     "t": "Diario de Cuyo, 13-dic-2026",
+     "u": "https://www.diariodecuyo.com.ar/argentina/el-super-nino-golpea-formosa-barrios-el-agua-evacuados-y-temor-nuevas-tormentas-n6591098"
     }
    ],
    "impacto": null,
@@ -11254,40 +11105,40 @@
       -5.9
      ],
      [
-      87.8,
+      87.5,
       -5.4
      ],
      [
-      85.9,
-      -5
+      85.5,
+      -5.2
      ],
      [
-      83.7,
-      -4.9
+      83.3,
+      -4.8
      ],
      [
-      83.2,
-      -5.1
+      82.2,
+      -6.2
      ],
      [
-      80.4,
-      -6.9
+      79.8,
+      -7.4
      ],
      [
-      79.3,
-      -7.6
+      78,
+      -8.3
      ],
      [
-      77.4,
-      -8.6
+      75.1,
+      -9.9
      ],
      [
-      73.3,
-      -11.4
+      70.6,
+      -13.1
      ],
      [
-      69.7,
-      -14.1
+      67.8,
+      -15.5
      ]
     ],
     "src": "eonet"
