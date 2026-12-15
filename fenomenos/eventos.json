@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-14",
- "desde": "2026-09-15",
+ "actualizado": "2026-12-15",
+ "desde": "2026-09-16",
  "nota": "Fenómenos meteorológicos y climáticos anómalos con al menos un muerto, 1.000 afectados o evacuados, una emergencia declarada, una alerta naranja o roja de GDACS, un récord confirmado o una intensidad física muy inusual o extrema respecto de lo normal del lugar. No se asume relación con El Niño. Áreas y trayectorias aproximadas.",
  "comparacion": {
   "ventana": "15 de septiembre a 14 de diciembre",
@@ -142,7 +142,7 @@
     "90": "capas/anom_temp_90.png"
    }
   },
-  "hasta": "2026-12-12",
+  "hasta": "2026-12-13",
   "nota": "Datos: NOAA CPC (análisis diario con estaciones, grilla de 0,5°, solo sobre tierra). Normal: 1991-2020. En zonas con pocas estaciones, como gran parte de África, el dato es menos confiable."
  },
  "revisados": {
@@ -687,87 +687,6 @@
     "medida": "vientos máximos sostenidos de 194 km/h (categoría 3)",
     "ref": "pico de la tormenta según NASA EONET; escala Saffir-Simpson",
     "fuente": null
-   }
-  },
-  {
-   "id": "asi-002",
-   "tipo": "inundacion",
-   "titulo": "Lluvias de monzón en Pakistán: 183 muertos",
-   "lugar": "Khyber Pakhtunkhwa, Punjab, Sindh y Azad Cachemira",
-   "pais": "Pakistán",
-   "inicio": "2026-06-26",
-   "fin": "2026-09-15",
-   "geom": {
-    "t": "area",
-    "c": [
-     71.5,
-     32.0
-    ],
-    "r": 550
-   },
-   "muertes": 183,
-   "texto": "Entre el 26 de junio y el 11 de septiembre las lluvias, crecidas e inundaciones urbanas mataron a 183 personas (74 en Khyber Pakhtunkhwa y 64 en Punjab) y dejaron 515 heridos. El 1 de septiembre se inundaron Islamabad y Rawalpindi.",
-   "danos": {
-    "texto": "Al 3 de agosto: más de 1.150 casas dañadas, 37 puentes y unos 25 km de rutas afectados, 545 cabezas de ganado muertas.",
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null
-   },
-   "efectos": {
-    "corto": [
-     {
-      "cat": "servicios",
-      "t": "Rawalpindi decretó feriado y cerraron escuelas en zonas bajas de Islamabad por la crecida del Nullah Lai."
-     }
-    ],
-    "mediano": [],
-    "largo": []
-   },
-   "criterio": "muertes",
-   "fuentes": [
-    {
-     "t": "Pakistan Today (NDMA), 12 sep",
-     "u": "https://www.pakistantoday.com.pk/2026/09/12/pmd-warns-of-heavy-rains-flooding-as-monsoon-toll-reaches-183"
-    },
-    {
-     "t": "Aaj News (NDMA), 3 ago",
-     "u": "https://english.aaj.tv/news/330466317/10-more-die-as-monsoon-floods-grip-pakistan-toll-reaches-136"
-    },
-    {
-     "t": "ProPakistani, 16-oct-2026",
-     "u": "https://propakistani.pk/2026/10/16/pakistan-records-hottest-monsoon-season-in-7-years/amp/"
-    },
-    {
-     "t": "GDACS, alerta verde",
-     "u": "https://www.gdacs.org/report.aspx?eventid=1104076&eventtype=FL"
-    },
-    {
-     "t": "GDACS, alerta verde",
-     "u": "https://www.gdacs.org/report.aspx?eventid=1104136&eventtype=FL"
-    }
-   ],
-   "impacto": null,
-   "afectados": null,
-   "evacuados": null,
-   "origen": "ambos",
-   "gdacs": [
-    {
-     "t": "FL",
-     "id": 1104076,
-     "a": "verde"
-    },
-    {
-     "t": "FL",
-     "id": 1104136,
-     "a": "verde"
-    }
-   ],
-   "intensidad": {
-    "nivel": 1,
-    "medida": "252 mm en un día en el aeropuerto de Lahore (23-jul); 607 mm en julio en Gujranwala",
-    "ref": "valores que el PMD destaca en su balance del monzón; no publica la comparación con la normal. Punjab cerró la temporada 4% por debajo de lo normal y Gilgit-Baltistán 5% por encima",
-    "fuente": 2
    }
   },
   {
@@ -3615,80 +3534,6 @@
    }
   },
   {
-   "id": "asi-s-n01",
-   "tipo": "inundacion",
-   "titulo": "Crecida récord del Ganges en Bihar: 4,9 millones de afectados",
-   "lugar": "Patna, Bhagalpur, Saran, Vaishali, Begusarai, Katihar y otros 9 distritos de Bihar",
-   "pais": "India",
-   "inicio": "2026-09-01",
-   "fin": "2026-09-15",
-   "geom": {
-    "t": "area",
-    "c": [
-     86.0,
-     25.5
-    ],
-    "r": 180
-   },
-   "impacto": null,
-   "muertes": 20,
-   "afectados": 4936000,
-   "evacuados": null,
-   "texto": "El Ganges y sus afluentes desbordaron en 15 distritos de Bihar desde comienzos de septiembre. El 5 de septiembre el Ganges superó en Patna su nivel máximo registrado. Al 14 de septiembre había 4,94 millones de afectados; la prensa local informó 20 muertos.",
-   "danos": {
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null,
-    "texto": ""
-   },
-   "efectos": {
-    "corto": [
-     {
-      "cat": "vivienda",
-      "t": "11.255 personas en 15 campamentos de ayuda al 11 de septiembre; 1.194 cocinas comunitarias y 1.922 botes en operación."
-     },
-     {
-      "cat": "economia",
-      "t": "El gobierno de Bihar pagó 7.000 rupias a cada una de más de 827.000 familias afectadas."
-     }
-    ],
-    "mediano": [],
-    "largo": []
-   },
-   "criterio": "afectados",
-   "fuentes": [
-    {
-     "t": "Business Today, 5-sep-2026",
-     "u": "https://www.businesstoday.in/india/story/bihar-flood-alert-ganga-surpasses-highest-flood-mark-in-patna-as-10-26-lakh-people-affected-553442-2026-09-05"
-    },
-    {
-     "t": "The Daily Pioneer (PTI), 14-sep-2026",
-     "u": "https://dailypioneer.com/news/slug-lite/bihar-floods-49-lakh-affected-15-districts-rivers-danger-mark?year=2026"
-    },
-    {
-     "t": "The Express Tribune (AFP), 15-sep-2026",
-     "u": "https://tribune.com.pk/story/2629463/millions-affected-as-floods-strike-indias-bihar"
-    },
-    {
-     "t": "ThePrint (PTI), 11-sep-2026",
-     "u": "https://theprint.in/india/bihar-flood-situation-grim-as-over-46-lakh-people-affected-across-15-districts/3039964/"
-    },
-    {
-     "t": "News On AIR, 2-sep-2026",
-     "u": "https://newsonair.gov.in/flood-situation-worsens-across-bihar-as-major-rivers-rise/"
-    }
-   ],
-   "origen": "noticias",
-   "gdacs": [],
-   "intensidad": {
-    "nivel": 3,
-    "medida": "50,53 m en Gandhi Ghat (Patna)",
-    "ref": "supera el máximo histórico de 50,52 m del 21 de agosto de 2016",
-    "fuente": 0
-   }
-  },
-  {
    "id": "asi-s-n02",
    "tipo": "inundacion",
    "titulo": "El Gandak marca récord en el norte de Bihar",
@@ -5488,68 +5333,6 @@
    }
   },
   {
-   "id": "nam-m05",
-   "tipo": "incendio",
-   "titulo": "Incendio Sand Creek: 14.400 ha cerca de Wisdom, Montana",
-   "lugar": "Montañas Pioneer, sudeste de Wisdom, condado de Beaverhead, Montana",
-   "pais": "EE.UU.",
-   "inicio": "2026-08-26",
-   "fin": "2026-09-15",
-   "geom": {
-    "t": "area",
-    "c": [
-     -113.35,
-     45.54
-    ],
-    "r": 12
-   },
-   "impacto": null,
-   "muertes": null,
-   "afectados": null,
-   "evacuados": null,
-   "texto": "Activo al menos desde el 26 de agosto a unos 12 km al sudeste de Wisdom, con 33.670 acres ese día. Al 15 de septiembre llegaba a 35.520 acres (14.374 ha) con 58 % de contención. Hubo órdenes de evacuación en la sección Dingley y se cerró la ruta escénica de las montañas Pioneer.",
-   "danos": {
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null,
-    "texto": ""
-   },
-   "efectos": {
-    "corto": [
-     {
-      "cat": "transporte",
-      "t": "La ruta escénica de las montañas Pioneer y caminos y senderos del bosque nacional quedaron cerrados al público."
-     }
-    ],
-    "mediano": [],
-    "largo": []
-   },
-   "criterio": "intensidad",
-   "fuentes": [
-    {
-     "t": "NBC Montana, 15 sep 2026",
-     "u": "https://nbcmontana.com/news/local/crews-continue-to-work-to-contain-sand-creek-fire-near-wisdom"
-    },
-    {
-     "t": "NBC Montana, 1 sep 2026",
-     "u": "https://nbcmontana.com/newsletter-daily/bobcat-lakes-fire-sits-at-45-containment-sand-creek-fire-13"
-    },
-    {
-     "t": "NBC Montana, 26 ago 2026",
-     "u": "https://nbcmontana.com/newsletter-daily/sand-creek-bobcat-lakes-fires-burn-more-than-43000-acres-near-wisdom"
-    }
-   ],
-   "origen": "noticias",
-   "gdacs": [],
-   "intensidad": {
-    "nivel": 2,
-    "medida": "14.374 ha (35.520 acres)",
-    "ref": "entre 10.000 y 49.999 ha",
-    "fuente": 0
-   }
-  },
-  {
    "id": "cam-m01",
    "tipo": "sequia",
    "titulo": "Sequía y racionamiento de agua en Kingston y el este de Jamaica",
@@ -6126,60 +5909,6 @@
     {
      "t": "GDACS, alerta verde",
      "u": "https://www.gdacs.org/report.aspx?eventid=1104154&eventtype=FL"
-    }
-   ],
-   "intensidad": {
-    "nivel": null,
-    "medida": "",
-    "ref": "",
-    "fuente": null
-   }
-  },
-  {
-   "id": "asi-g04",
-   "tipo": "inundacion",
-   "titulo": "Inundaciones en Banganga",
-   "lugar": "Banganga, Kapilvastu; Nalgad Dalli Jajarkot, Nalgaad",
-   "pais": "Nepal",
-   "inicio": "2026-09-12",
-   "fin": "2026-09-15",
-   "origen": "gdacs",
-   "gdacs": [
-    {
-     "t": "FL",
-     "id": 1104157,
-     "a": "verde"
-    }
-   ],
-   "geom": {
-    "t": "punto",
-    "c": [
-     82.17,
-     28.87
-    ]
-   },
-   "muertes": 1,
-   "afectados": null,
-   "evacuados": null,
-   "texto": "GDACS registra 1 muerto en Banganga, Kapilvastu; 20 edificios destruidos en Nalgad Dalli Jajarkot, Nalgaad.",
-   "criterio": "muertes",
-   "impacto": null,
-   "danos": {
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null,
-    "texto": "Cifras de la recopilación automática de prensa de GDACS; pueden ser parciales."
-   },
-   "efectos": {
-    "corto": [],
-    "mediano": [],
-    "largo": []
-   },
-   "fuentes": [
-    {
-     "t": "GDACS, alerta verde",
-     "u": "https://www.gdacs.org/report.aspx?eventid=1104157&eventtype=FL"
     }
    ],
    "intensidad": {
@@ -11114,31 +10843,31 @@
      ],
      [
       83.3,
-      -4.8
+      -4.6
      ],
      [
-      82.2,
-      -6.2
+      80.7,
+      -6.6
      ],
      [
-      79.8,
-      -7.4
+      79.3,
+      -7.6
      ],
      [
-      78,
-      -8.3
+      76.7,
+      -9
      ],
      [
-      75.1,
-      -9.9
+      71.3,
+      -12.6
      ],
      [
-      70.6,
-      -13.1
+      68,
+      -14.8
      ],
      [
-      67.8,
-      -15.5
+      67.6,
+      -18.9
      ]
     ],
     "src": "eonet"
@@ -11579,6 +11308,76 @@
     {
      "t": "Nature World News, 7-dic-2026",
      "u": "https://www.natureworldnews.com/articles/74269/20261207/easterlies-flood-northern-mindanao-forcing-more-1300-families-their-homes-ozamiz-city.htm"
+    }
+   ]
+  },
+  {
+   "id": "sam-ba1",
+   "tipo": "lluvia",
+   "titulo": "Temporal en Misiones, Corrientes y el este de Chaco: dos muertos",
+   "lugar": "Oberá, Posadas y Cerro Azul (Misiones); Monte Caseros, Sauce y Lavalle (Corrientes); Las Palmas y General Vedia (Chaco)",
+   "pais": "Argentina",
+   "inicio": "2026-12-12",
+   "fin": "2026-12-15",
+   "origen": "noticias",
+   "gdacs": [],
+   "geom": {
+    "t": "area",
+    "c": [
+     -56.0,
+     -27.5
+    ],
+    "r": 200
+   },
+   "impacto": null,
+   "muertes": 2,
+   "afectados": null,
+   "evacuados": 493,
+   "texto": "Entre el sábado 12 y el lunes 14 de diciembre cayeron 352 mm en Oberá y 314,5 mm en Cerro Azul, 179,9 mm en 17 horas en Posadas y 306 mm en 16 horas en Las Palmas (Chaco). Un hombre murió arrastrado con su auto por un arroyo en Oberá y otro por un rayo en Lavalle (Corrientes); en Misiones hubo 493 evacuados y 150 viviendas afectadas.",
+   "intensidad": {
+    "nivel": 1,
+    "medida": "352 mm en tres días en Oberá",
+    "ref": "Unas dos veces la lluvia normal de todo diciembre (157 a 176 mm)",
+    "fuente": 2
+   },
+   "danos": {
+    "usd": null,
+    "rango": null,
+    "tipo": null,
+    "fuente": null,
+    "texto": "150 viviendas afectadas y una decena de rutas provinciales cortadas en Misiones; 107 viviendas con techos volados en Sauce (Corrientes) y unas 50 casas anegadas en Las Palmas (Chaco)."
+   },
+   "efectos": {
+    "corto": [
+     {
+      "cat": "vivienda",
+      "t": "493 personas evacuadas en Misiones y familias evacuadas en Monte Caseros, Sauce y General Vedia."
+     },
+     {
+      "cat": "transporte",
+      "t": "Cortes en una decena de rutas provinciales de Misiones y en la RP 71 de Corrientes."
+     }
+    ],
+    "mediano": [],
+    "largo": []
+   },
+   "criterio": "muertes",
+   "fuentes": [
+    {
+     "t": "El Tribuno, 15-dic-2026",
+     "u": "https://www.eltribuno.com/nacionales/2026-12-15-0-0-0-el-temporal-golpeo-al-litoral-dos-muertos-y-cientos-de-evacuados"
+    },
+    {
+     "t": "Noticias de la Calle (Gobierno de Misiones), 15-dic-2026",
+     "u": "https://www.noticiasdelacalle.com.ar/noticias/2026/12/15/213661-temporal-en-misiones-493-personas-evacuadas-y-150-viviendas-afectadas"
+    },
+    {
+     "t": "Canal 12 Misiones (INTA Cerro Azul), 14-dic-2026",
+     "u": "https://www.canal12misiones.com/informacion-general/temporal-misiones-promedio-lluvia"
+    },
+    {
+     "t": "Libertad Digital, 14-dic-2026",
+     "u": "https://www.libertaddigital.com.ar/66799-cayeron-306-milimetros-en-16-horas-y-el-30-de-las-palmas-quedo-afectado-por-las-inundaciones"
     }
    ]
   }
