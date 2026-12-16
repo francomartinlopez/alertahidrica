@@ -237,7 +237,14 @@ for r in D.get('rios', []):
     if r.get('estado') in EST_RIO:
         m2 = lambda x: f'{x:.2f}'.replace('.', ',')
         donde = r['puerto'] if (not prov or prov == r['puerto']) else f"{r['puerto']} ({prov})"
-        umb = f"la cota de alerta es {m2(r['alerta'])} m y la de evacuación, {m2(r['evac'])} m"
+        if r.get('alerta') is not None and r.get('evac') is not None:
+            umb = f"la cota de alerta es {m2(r['alerta'])} m y la de evacuación, {m2(r['evac'])} m"
+        elif r.get('evac') is not None:
+            umb = f"la cota de evacuación es {m2(r['evac'])} m"
+        elif r.get('alerta') is not None:
+            umb = f"la cota de alerta es {m2(r['alerta'])} m"
+        else:
+            umb = "no hay cotas publicadas"
         novedades.append({'id': f"rio-{slug(r['puerto'])}-{r['estado']}", 'fecha_dato': fh,
                           'titulo': f"El río {r['rio']} en {r['puerto']} está {EST_RIO[r['estado']]}",
                           'resumen': corto(f"El {r['rio']} marcó {m2(vh)} m en {donde} el {dt.date.fromisoformat(fh).day} de {MESES_TXT[dt.date.fromisoformat(fh).month - 1]}; {umb}."),

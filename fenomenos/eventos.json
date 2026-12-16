@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-15",
- "desde": "2026-09-16",
+ "actualizado": "2026-12-16",
+ "desde": "2026-09-17",
  "nota": "Fenómenos meteorológicos y climáticos anómalos con al menos un muerto, 1.000 afectados o evacuados, una emergencia declarada, una alerta naranja o roja de GDACS, un récord confirmado o una intensidad física muy inusual o extrema respecto de lo normal del lugar. No se asume relación con El Niño. Áreas y trayectorias aproximadas.",
  "comparacion": {
   "ventana": "15 de septiembre a 14 de diciembre",
@@ -142,7 +142,7 @@
     "90": "capas/anom_temp_90.png"
    }
   },
-  "hasta": "2026-12-13",
+  "hasta": "2026-12-14",
   "nota": "Datos: NOAA CPC (análisis diario con estaciones, grilla de 0,5°, solo sobre tierra). Normal: 1991-2020. En zonas con pocas estaciones, como gran parte de África, el dato es menos confiable."
  },
  "revisados": {
@@ -5865,60 +5865,6 @@
    }
   },
   {
-   "id": "asi-g03",
-   "tipo": "inundacion",
-   "titulo": "Inundaciones en Gyalshing",
-   "lugar": "Gyalshing, Sikkim; Vairengte, Mizoram; Lawngtlai",
-   "pais": "India",
-   "inicio": "2026-09-12",
-   "fin": "2026-09-16",
-   "origen": "gdacs",
-   "gdacs": [
-    {
-     "t": "FL",
-     "id": 1104154,
-     "a": "verde"
-    }
-   ],
-   "geom": {
-    "t": "punto",
-    "c": [
-     88.18,
-     27.42
-    ]
-   },
-   "muertes": 2,
-   "afectados": null,
-   "evacuados": 161,
-   "texto": "GDACS registra 1 muerto en Vairengte, Mizoram; 1 muerto en Lawngtlai; 161 evacuados en Gyalshing, Sikkim; 3 edificios destruidos en Vairengte, Mizoram; 2 edificios destruidos en Gyalshing, Sikkim.",
-   "criterio": "muertes",
-   "impacto": null,
-   "danos": {
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null,
-    "texto": "Cifras de la recopilación automática de prensa de GDACS; pueden ser parciales."
-   },
-   "efectos": {
-    "corto": [],
-    "mediano": [],
-    "largo": []
-   },
-   "fuentes": [
-    {
-     "t": "GDACS, alerta verde",
-     "u": "https://www.gdacs.org/report.aspx?eventid=1104154&eventtype=FL"
-    }
-   ],
-   "intensidad": {
-    "nivel": null,
-    "medida": "",
-    "ref": "",
-    "fuente": null
-   }
-  },
-  {
    "id": "asi-g05",
    "tipo": "inundacion",
    "titulo": "Inundaciones en Pa Phlu",
@@ -10834,40 +10780,40 @@
       -5.9
      ],
      [
-      87.5,
-      -5.4
-     ],
-     [
-      85.5,
+      87.1,
       -5.2
      ],
      [
-      83.3,
-      -4.6
+      84.8,
+      -5.2
      ],
      [
-      80.7,
-      -6.6
+      83.2,
+      -5.1
      ],
      [
-      79.3,
-      -7.6
+      80.1,
+      -7.1
      ],
      [
-      76.7,
-      -9
+      78.6,
+      -8.1
      ],
      [
-      71.3,
-      -12.6
+      74.3,
+      -10.8
      ],
      [
-      68,
-      -14.8
+      69,
+      -14
      ],
      [
       67.6,
-      -18.9
+      -17.3
+     ],
+     [
+      67.9,
+      -21.2
      ]
     ],
     "src": "eonet"
@@ -11332,8 +11278,8 @@
    "impacto": null,
    "muertes": 2,
    "afectados": null,
-   "evacuados": 493,
-   "texto": "Entre el sábado 12 y el lunes 14 de diciembre cayeron 352 mm en Oberá y 314,5 mm en Cerro Azul, 179,9 mm en 17 horas en Posadas y 306 mm en 16 horas en Las Palmas (Chaco). Un hombre murió arrastrado con su auto por un arroyo en Oberá y otro por un rayo en Lavalle (Corrientes); en Misiones hubo 493 evacuados y 150 viviendas afectadas.",
+   "evacuados": 523,
+   "texto": "Entre el sábado 12 y el lunes 14 de diciembre cayeron 352 mm en Oberá y 314,5 mm en Cerro Azul, 179,9 mm en 17 horas en Posadas y 306 mm en 16 horas en Las Palmas (Chaco). Un hombre murió arrastrado con su auto por un arroyo en Oberá y otro por un rayo en Lavalle (Corrientes); en Misiones hubo 493 evacuados y 150 viviendas afectadas. El balance del 15 de diciembre en Misiones fue de 523 evacuados y 184 viviendas dañadas.",
    "intensidad": {
     "nivel": 1,
     "medida": "352 mm en tres días en Oberá",
@@ -11378,6 +11324,10 @@
     {
      "t": "Libertad Digital, 14-dic-2026",
      "u": "https://www.libertaddigital.com.ar/66799-cayeron-306-milimetros-en-16-horas-y-el-30-de-las-palmas-quedo-afectado-por-las-inundaciones"
+    },
+    {
+     "t": "Crónica, 15-dic-2026",
+     "u": "https://www.diariocronica.com.ar/noticias/2026/12/15/183499-mas-de-600-evacuados-por-las-inundaciones-en-el-litoral-y-alerta-por-la-crecida-de-los-rios"
     }
    ]
   }
