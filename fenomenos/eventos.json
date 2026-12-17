@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-16",
- "desde": "2026-09-17",
+ "actualizado": "2026-12-17",
+ "desde": "2026-09-18",
  "nota": "Fenómenos meteorológicos y climáticos anómalos con al menos un muerto, 1.000 afectados o evacuados, una emergencia declarada, una alerta naranja o roja de GDACS, un récord confirmado o una intensidad física muy inusual o extrema respecto de lo normal del lugar. No se asume relación con El Niño. Áreas y trayectorias aproximadas.",
  "comparacion": {
   "ventana": "15 de septiembre a 14 de diciembre",
@@ -142,7 +142,7 @@
     "90": "capas/anom_temp_90.png"
    }
   },
-  "hasta": "2026-12-14",
+  "hasta": "2026-12-15",
   "nota": "Datos: NOAA CPC (análisis diario con estaciones, grilla de 0,5°, solo sobre tierra). Normal: 1991-2020. En zonas con pocas estaciones, como gran parte de África, el dato es menos confiable."
  },
  "revisados": {
@@ -1156,58 +1156,6 @@
    }
   },
   {
-   "id": "nam-004",
-   "tipo": "inundacion",
-   "titulo": "Crecidas repentinas en la Nación Navajo",
-   "lugar": "Cerca de Newcomb, Nuevo México",
-   "pais": "EE.UU.",
-   "inicio": "2026-09-15",
-   "fin": "2026-09-17",
-   "geom": {
-    "t": "punto",
-    "c": [
-     -108.6,
-     36.3
-    ]
-   },
-   "muertes": 3,
-   "texto": "Tres muertos, dos adultos y un niño, arrastrados por el agua. El Servicio Meteorológico advirtió humedad récord para mediados de septiembre en el Suroeste.",
-   "criterio": "muertes",
-   "fuentes": [
-    {
-     "t": "Al Jazeera, 17 sep",
-     "u": "https://www.aljazeera.com/news/2026/9/17/three-dead-after-flooding-inundates-navajo-nation-in-new-mexico"
-    },
-    {
-     "t": "KEYT (CNN), 16 sep 2026",
-     "u": "https://keyt.com/news/weather-news/cnn-weather-environment/2026/09/16/flash-flooding-kills-3-overnight-in-new-mexico-police-say-as-serious-flood-threat-ramps-up-for-southwest/"
-    }
-   ],
-   "impacto": null,
-   "afectados": null,
-   "evacuados": null,
-   "danos": {
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null,
-    "texto": ""
-   },
-   "efectos": {
-    "corto": [],
-    "mediano": [],
-    "largo": []
-   },
-   "origen": "noticias",
-   "gdacs": [],
-   "intensidad": {
-    "nivel": 1,
-    "medida": "13 a 25 mm, casi todo en una hora, en Newcomb; más de 76 mm en 3 horas en Cave Creek (Arizona)",
-    "ref": "en Cave Creek, unas tres veces la lluvia media de todo septiembre",
-    "fuente": 1
-   }
-  },
-  {
    "id": "cam-001",
    "tipo": "sequia",
    "titulo": "Sequía y emergencia nacional en Panamá; restricciones en el Canal",
@@ -2033,8 +1981,8 @@
     "r": 330
    },
    "muertes": 3,
-   "evacuados": 3832,
-   "texto": "El 7 de diciembre el Paraná seguía sobre el nivel de evacuación en Paraná (5,14 m) y Victoria (5,32 m), y en alerta en Barranqueras, Goya, Reconquista y La Paz; Santa Fe salió de la alerta (5,28 m). El río Paraguay llegó a 5,95 m en Puerto Pilcomayo, a 5 cm de la evacuación, con unas 10 familias mudadas y compuertas cerradas en Formosa y Clorinda. El río Uruguay baja. Hay unas 3.800 personas evacuadas o autoevacuadas, sobre todo en Chaco (1.695) y Corrientes (1.381). Murieron tres trabajadores rurales que trasladaban hacienda. El 13 de diciembre el río Paraguay marcó 6,86 m en Puerto Pilcomayo (Formosa), 86 cm sobre la evacuación, tras más de 170 mm en 48 horas en Clorinda, que está en emergencia hídrica.",
+   "evacuados": 5084,
+   "texto": "El 16 de diciembre el río Iguazú pasó la cota de evacuación en Puerto Iguazú (28,40 m) y el Paraná estaba sobre la evacuación en Barranqueras (6,75 m), Isla del Cerrito (7,43 m), Paraná (5,10 m) y Victoria (5,21 m); el INA prevé 8,13 m en Corrientes el 29 de diciembre (evacuación: 7,00 m). El río Paraguay marcó 7,73 m en Puerto Pilcomayo, 1,73 m sobre la evacuación, y Clorinda está en emergencia hídrica. El río Uruguay subió 3,09 m en un día en Santo Tomé. Hay unas 5.100 personas evacuadas o autoevacuadas en seis provincias, sobre todo en Chaco (1.775), Formosa (unas 1.200) y Corrientes (unas 850). Murieron tres trabajadores rurales que trasladaban hacienda.",
    "danos": {
     "texto": "Sin estimación publicada. El Senasa registra unos 147.500 bovinos y bubalinos evacuados desde agosto en cinco provincias.",
     "usd": null,
@@ -2044,6 +1992,10 @@
    },
    "efectos": {
     "corto": [
+     {
+      "cat": "logistica",
+      "t": "Diez pasos fronterizos fluviales de Misiones con Paraguay y Brasil cerrados y el puerto de Puerto Iguazú inhabilitado (16 de diciembre)."
+     },
      {
       "cat": "transporte",
       "t": "Uruguay cerró preventivamente pasos fronterizos con Argentina y se cortó el tránsito urbano en Concordia y Monte Caseros."
@@ -2063,8 +2015,16 @@
    "criterio": "muertes",
    "fuentes": [
     {
-     "t": "Agrofy (INA/Prefectura), 7-dic-2026",
+     "t": "Agrofy (INA/Prefectura), 16-dic-2026",
      "u": "https://news.agrofy.com.ar/altura-de-los-rios"
+    },
+    {
+     "t": "Radio Cataratas (Prefectura), 16-dic-2026",
+     "u": "https://radiocataratas.com/2026/12/16/siguen-cerrados-diez-pasos-fronterizos-por-las-crecidas-de-los-rios-en-misiones-itaipu-aumenta-la-descarga-de-agua/"
+    },
+    {
+     "t": "GDACS, alerta verde (Clorinda)",
+     "u": "https://www.gdacs.org/report.aspx?eventid=1104305&eventtype=FL"
     },
     {
      "t": "Diario Norte (Comando de Emergencia de Formosa), 4-dic-2026",
@@ -2174,6 +2134,11 @@
     {
      "t": "FL",
      "id": 1104218,
+     "a": "verde"
+    },
+    {
+     "t": "FL",
+     "id": 1104305,
      "a": "verde"
     }
    ],
@@ -5255,80 +5220,6 @@
     "nivel": 3,
     "medida": "−51% en Sindh y −34% en Baluchistán",
     "ref": "lluvia normal del monzón (PMD); déficit menor a −40% = nivel 3",
-    "fuente": 0
-   }
-  },
-  {
-   "id": "nam-m01",
-   "tipo": "incendio",
-   "titulo": "Incendio Ross: 36.400 ha y al menos 150 estructuras destruidas en el norte de Texas",
-   "lugar": "Condados de Palo Pinto y Jack, Texas",
-   "pais": "EE.UU.",
-   "inicio": "2026-08-24",
-   "fin": "2026-09-17",
-   "geom": {
-    "t": "area",
-    "c": [
-     -98.25,
-     32.92
-    ],
-    "r": 20
-   },
-   "impacto": null,
-   "muertes": null,
-   "afectados": null,
-   "evacuados": null,
-   "texto": "Empezó el 24 de agosto cerca de Ross, al oeste de Palo Pinto, y pasó de 25.000 a 50.000 acres en unas tres horas. Hubo evacuación obligatoria en el sur del condado de Jack, cerca de Bartons Chapel. Quedó contenido el 17 de septiembre con 89.989 acres (36.417 ha) y al menos 150 estructuras destruidas, entre ellas al menos 18 viviendas.",
-   "danos": {
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null,
-    "texto": "Al menos 150 estructuras destruidas, entre ellas al menos 18 viviendas, según el Servicio Forestal de Texas A&M."
-   },
-   "efectos": {
-    "corto": [
-     {
-      "cat": "transporte",
-      "t": "La ruta US 180 se cerró al tránsito entre South FM 4 y FM 919, y también se cerró la FM 4."
-     },
-     {
-      "cat": "servicios",
-      "t": "El distrito escolar de Perrin suspendió las clases y el de Jacksboro retrasó el inicio dos horas."
-     },
-     {
-      "cat": "vivienda",
-      "t": "Se abrió un centro de evacuación en el Twin Lakes Activity Center de Jacksboro."
-     },
-     {
-      "cat": "agro",
-      "t": "Se habilitó un corral temporal para animales en el antiguo remate ganadero de Mineral Wells."
-     }
-    ],
-    "mediano": [],
-    "largo": []
-   },
-   "criterio": "intensidad",
-   "fuentes": [
-    {
-     "t": "NBC DFW, 17 sep 2026",
-     "u": "https://www.nbcdfw.com/news/local/ross-fire-100-contained-after-23-days-forest-service-says/4078701/"
-    },
-    {
-     "t": "UPI (AccuWeather), 25 ago 2026",
-     "u": "https://www.upi.com/amp/Top_News/US/2026/08/25/texas-ross-wildfire/7381787693321/"
-    },
-    {
-     "t": "KWTX, 25 ago 2026",
-     "u": "https://www.kwtx.com/2026/08/25/ross-fire-grows-50000-acres-north-texas-prompting-evacuations-school-closures/"
-    }
-   ],
-   "origen": "noticias",
-   "gdacs": [],
-   "intensidad": {
-    "nivel": 2,
-    "medida": "36.417 ha (89.989 acres)",
-    "ref": "entre 10.000 y 49.999 ha",
     "fuente": 0
    }
   },
@@ -10784,36 +10675,36 @@
       -5.2
      ],
      [
-      84.8,
-      -5.2
-     ],
-     [
-      83.2,
+      84.2,
       -5.1
      ],
      [
-      80.1,
-      -7.1
+      82.8,
+      -5.5
      ],
      [
-      78.6,
-      -8.1
+      79.8,
+      -7.4
      ],
      [
-      74.3,
-      -10.8
+      78,
+      -8.3
      ],
      [
-      69,
-      -14
+      73.3,
+      -11.4
+     ],
+     [
+      68.3,
+      -14.5
      ],
      [
       67.6,
-      -17.3
+      -18.9
      ],
      [
-      67.9,
-      -21.2
+      68,
+      -21.4
      ]
     ],
     "src": "eonet"
@@ -11328,6 +11219,168 @@
     {
      "t": "Crónica, 15-dic-2026",
      "u": "https://www.diariocronica.com.ar/noticias/2026/12/15/183499-mas-de-600-evacuados-por-las-inundaciones-en-el-litoral-y-alerta-por-la-crecida-de-los-rios"
+    }
+   ]
+  },
+  {
+   "id": "asi-aq1",
+   "tipo": "inundacion",
+   "titulo": "Inundaciones en el este de Sri Lanka",
+   "lugar": "Batticaloa, Trincomalee, Ampara y Anuradhapura",
+   "pais": "Sri Lanka",
+   "inicio": "2026-12-07",
+   "fin": "2026-12-09",
+   "origen": "gdacs",
+   "gdacs": [
+    {
+     "t": "FL",
+     "id": 1104319,
+     "a": "verde"
+    }
+   ],
+   "geom": {
+    "t": "punto",
+    "c": [
+     81.7,
+     7.7
+    ]
+   },
+   "impacto": null,
+   "muertes": null,
+   "afectados": 149648,
+   "evacuados": 456,
+   "texto": "GDACS registra 149.648 personas afectadas por inundaciones en el este y el centro-norte de Sri Lanka entre el 7 y el 9 de diciembre, con 395 evacuados en Trincomalee y 61 en Anuradhapura.",
+   "intensidad": {
+    "nivel": null,
+    "medida": "",
+    "ref": "",
+    "fuente": null
+   },
+   "danos": {
+    "usd": null,
+    "rango": null,
+    "tipo": null,
+    "fuente": null,
+    "texto": "55 edificios dañados en Batticaloa. Cifras de la recopilación automática de prensa de GDACS."
+   },
+   "efectos": {
+    "corto": [],
+    "mediano": [],
+    "largo": []
+   },
+   "criterio": "afectados",
+   "fuentes": [
+    {
+     "t": "GDACS, alerta verde",
+     "u": "https://www.gdacs.org/report.aspx?eventid=1104319&eventtype=FL"
+    }
+   ]
+  },
+  {
+   "id": "asi-aq2",
+   "tipo": "inundacion",
+   "titulo": "Inundaciones repentinas en Farah y Kandahar",
+   "lugar": "Provincias de Farah y Kandahar",
+   "pais": "Afganistán",
+   "inicio": "2026-12-09",
+   "fin": "2026-12-11",
+   "origen": "gdacs",
+   "gdacs": [
+    {
+     "t": "FL",
+     "id": 1104321,
+     "a": "verde"
+    }
+   ],
+   "geom": {
+    "t": "punto",
+    "c": [
+     62.1,
+     32.4
+    ]
+   },
+   "impacto": null,
+   "muertes": null,
+   "afectados": 3305,
+   "evacuados": null,
+   "texto": "GDACS registra 3.305 personas afectadas en la provincia de Farah y cuatro heridos en el distrito de Arghistan (Kandahar) por inundaciones entre el 9 y el 11 de diciembre.",
+   "intensidad": {
+    "nivel": null,
+    "medida": "",
+    "ref": "",
+    "fuente": null
+   },
+   "danos": {
+    "usd": null,
+    "rango": null,
+    "tipo": null,
+    "fuente": null,
+    "texto": "27 edificios destruidos y 635 dañados en Farah. Cifras de la recopilación automática de prensa de GDACS."
+   },
+   "efectos": {
+    "corto": [],
+    "mediano": [],
+    "largo": []
+   },
+   "criterio": "afectados",
+   "fuentes": [
+    {
+     "t": "GDACS, alerta verde",
+     "u": "https://www.gdacs.org/report.aspx?eventid=1104321&eventtype=FL"
+    }
+   ]
+  },
+  {
+   "id": "afr-aq1",
+   "tipo": "inundacion",
+   "titulo": "Inundación en Libreville: un muerto",
+   "lugar": "Sibang, Libreville",
+   "pais": "Gabón",
+   "inicio": "2026-12-07",
+   "fin": "2026-12-09",
+   "origen": "gdacs",
+   "gdacs": [
+    {
+     "t": "FL",
+     "id": 1104317,
+     "a": "verde"
+    }
+   ],
+   "geom": {
+    "t": "punto",
+    "c": [
+     9.45,
+     0.39
+    ]
+   },
+   "impacto": null,
+   "muertes": 1,
+   "afectados": null,
+   "evacuados": null,
+   "texto": "GDACS registra un muerto en Sibang (Libreville) y diez hogares evacuados por inundaciones entre el 7 y el 9 de diciembre.",
+   "intensidad": {
+    "nivel": null,
+    "medida": "",
+    "ref": "",
+    "fuente": null
+   },
+   "danos": {
+    "usd": null,
+    "rango": null,
+    "tipo": null,
+    "fuente": null,
+    "texto": "Edificios dañados en Libreville, sin cifra. Cifras de la recopilación automática de prensa de GDACS."
+   },
+   "efectos": {
+    "corto": [],
+    "mediano": [],
+    "largo": []
+   },
+   "criterio": "muertes",
+   "fuentes": [
+    {
+     "t": "GDACS, alerta verde",
+     "u": "https://www.gdacs.org/report.aspx?eventid=1104317&eventtype=FL"
     }
    ]
   }
