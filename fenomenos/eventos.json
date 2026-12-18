@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-17",
- "desde": "2026-09-18",
+ "actualizado": "2026-12-18",
+ "desde": "2026-09-19",
  "nota": "Fenómenos meteorológicos y climáticos anómalos con al menos un muerto, 1.000 afectados o evacuados, una emergencia declarada, una alerta naranja o roja de GDACS, un récord confirmado o una intensidad física muy inusual o extrema respecto de lo normal del lugar. No se asume relación con El Niño. Áreas y trayectorias aproximadas.",
  "comparacion": {
   "ventana": "15 de septiembre a 14 de diciembre",
@@ -142,7 +142,7 @@
     "90": "capas/anom_temp_90.png"
    }
   },
-  "hasta": "2026-12-15",
+  "hasta": "2026-12-16",
   "nota": "Datos: NOAA CPC (análisis diario con estaciones, grilla de 0,5°, solo sobre tierra). Normal: 1991-2020. En zonas con pocas estaciones, como gran parte de África, el dato es menos confiable."
  },
  "revisados": {
@@ -186,7 +186,8 @@
    "EONET_26159",
    "EONET_26463",
    "EONET_26788",
-   "EONET_23738"
+   "EONET_23738",
+   "EONET_27088"
   ],
   "gdacs": [
    1103888,
@@ -10602,8 +10603,8 @@
    "origen": "noticias",
    "gdacs": [],
    "impacto": null,
-   "muertes": 3,
-   "afectados": 11000,
+   "muertes": 7,
+   "afectados": 554000,
    "evacuados": 2897,
    "efectos": {
     "corto": [],
@@ -10612,7 +10613,7 @@
    },
    "id": "sam-am2",
    "tipo": "lluvia",
-   "titulo": "Temporada de lluvias en Minas Gerais: tres muertos y 11.000 afectados",
+   "titulo": "Temporada de lluvias en Minas Gerais: siete muertos y 554.000 afectados",
    "lugar": "110 municipios de Minas Gerais",
    "pais": "Brasil",
    "inicio": "2026-10-30",
@@ -10625,7 +10626,7 @@
     ],
     "r": 330
    },
-   "texto": "La Defensa Civil estatal contaba al 1 de diciembre tres muertos (en Guarará, Belo Horizonte y Lagoa dos Patos, entre el 30 de octubre y el 20 de noviembre), unas 11.000 personas afectadas, unas 2.700 desalojadas y 197 sin hogar, con 129 eventos en 110 municipios y 52 decretos de emergencia.",
+   "texto": "Desde el 1 de octubre, la Defensa Civil de Minas Gerais contaba al 17 de diciembre siete muertos (cinco arrastrados por el agua, uno por un rayo y uno en una casa inundada); la última muerte fue el 15 de diciembre en Campanha, en el sur del estado. Al 14 de diciembre había 554.000 personas afectadas y 160 incidentes en 134 municipios; más de 3.000 desplazados, 605 en refugios públicos, y 90 municipios en emergencia.",
    "intensidad": {
     "nivel": null,
     "medida": "129 eventos en 110 municipios",
@@ -10644,6 +10645,10 @@
     {
      "t": "Metrópoles (Defensa Civil), 2-dic-2026",
      "u": "https://www.metropoles.com/minas-gerais/dezembro-tera-mais-chuva-e-calor-em-minas-estado-ja-soma-3-mortes"
+    },
+    {
+     "t": "The Rio Times (Defensa Civil de Minas Gerais), 17-dic-2026",
+     "u": "https://www.riotimesonline.com/brazil-minas-gerais-rains-seven-dead-rainy-season"
     }
    ]
   },
@@ -11383,6 +11388,109 @@
      "u": "https://www.gdacs.org/report.aspx?eventid=1104317&eventtype=FL"
     }
    ]
+  },
+  {
+   "id": "sam-as1",
+   "tipo": "inundacion",
+   "titulo": "Lluvias en San Pablo: dos muertas",
+   "lugar": "Jardim D'Abril (zona oeste) y Vila Guilherme, Brasilândia y Freguesia do Ó (zona norte), San Pablo",
+   "pais": "Brasil",
+   "inicio": "2026-12-14",
+   "fin": "2026-12-15",
+   "origen": "noticias",
+   "gdacs": [],
+   "geom": {
+    "t": "punto",
+    "c": [
+     -46.63,
+     -23.55
+    ]
+   },
+   "impacto": null,
+   "muertes": 2,
+   "afectados": null,
+   "evacuados": 18,
+   "texto": "Una tormenta en la noche del lunes 14 de diciembre causó crecidas repentinas en la ciudad de San Pablo: dos mujeres murieron arrastradas por el agua, en Jardim D'Abril y en Vila Guilherme, y hubo tres heridos. Los pluviómetros de la ciudad (CGE) midieron 51,2 mm en Córrego Perus y 50,5 mm en Chácara Inglesa.",
+   "intensidad": {
+    "nivel": null,
+    "medida": "",
+    "ref": "",
+    "fuente": null
+   },
+   "danos": {
+    "usd": null,
+    "rango": null,
+    "tipo": null,
+    "fuente": null,
+    "texto": "Dos casas derrumbadas por un deslizamiento en Brasilândia y un muro caído sobre tres casas en Freguesia do Ó; 18 desplazados según Defensa Civil."
+   },
+   "efectos": {
+    "corto": [],
+    "mediano": [],
+    "largo": []
+   },
+   "criterio": "muertes",
+   "fuentes": [
+    {
+     "t": "The Rio Times, 15-dic-2026",
+     "u": "https://www.riotimesonline.com/two-women-die-in-sao-paulo-flash-floods"
+    }
+   ]
+  },
+  {
+   "id": "asi-as1",
+   "tipo": "sequia",
+   "titulo": "Sequía agrícola en el Sudeste Asiático",
+   "lugar": "Indonesia, Malasia, Filipinas, Vietnam, Camboya, Laos, Brunéi, Singapur y Papúa Nueva Guinea",
+   "pais": "Indonesia, Malasia, Filipinas, Vietnam, Camboya, Laos, Brunéi, Singapur, Papúa Nueva Guinea",
+   "inicio": "2026-03-21",
+   "fin": null,
+   "origen": "gdacs",
+   "gdacs": [
+    {
+     "t": "DR",
+     "id": 1018545,
+     "a": "naranja"
+    }
+   ],
+   "geom": {
+    "t": "area",
+    "c": [
+     112.0,
+     2.0
+    ],
+    "r": 900
+   },
+   "texto": "GDACS mantiene alerta naranja por sequía agrícola de impacto medio en 1.594.788 km² del Sudeste Asiático desde el 21 de marzo.",
+   "danos": {
+    "texto": "Sin estimación de daños en GDACS.",
+    "usd": null,
+    "rango": null,
+    "tipo": null,
+    "fuente": null
+   },
+   "criterio": "alerta_gdacs",
+   "fuentes": [
+    {
+     "t": "GDACS, alerta naranja",
+     "u": "https://www.gdacs.org/report.aspx?eventid=1018545&eventtype=DR"
+    }
+   ],
+   "impacto": null,
+   "muertes": null,
+   "afectados": null,
+   "evacuados": null,
+   "efectos": {
+    "corto": [],
+    "mediano": [],
+    "largo": []
+   },
+   "intensidad": {
+    "nivel": null,
+    "medida": "",
+    "ref": "",
+    "fuente": null
+   }
   }
  ]
 }
