@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-18",
- "desde": "2026-09-19",
+ "actualizado": "2026-12-19",
+ "desde": "2026-09-20",
  "nota": "Fenómenos meteorológicos y climáticos anómalos con al menos un muerto, 1.000 afectados o evacuados, una emergencia declarada, una alerta naranja o roja de GDACS, un récord confirmado o una intensidad física muy inusual o extrema respecto de lo normal del lugar. No se asume relación con El Niño. Áreas y trayectorias aproximadas.",
  "comparacion": {
   "ventana": "15 de septiembre a 14 de diciembre",
@@ -142,7 +142,7 @@
     "90": "capas/anom_temp_90.png"
    }
   },
-  "hasta": "2026-12-16",
+  "hasta": "2026-12-17",
   "nota": "Datos: NOAA CPC (análisis diario con estaciones, grilla de 0,5°, solo sobre tierra). Normal: 1991-2020. En zonas con pocas estaciones, como gran parte de África, el dato es menos confiable."
  },
  "revisados": {
@@ -197,7 +197,9 @@
    1104274,
    1104275,
    1104277,
-   1104220
+   1104220,
+   1104325,
+   1104326
   ]
  },
  "eventos": [
@@ -1983,7 +1985,7 @@
    },
    "muertes": 3,
    "evacuados": 5084,
-   "texto": "El 16 de diciembre el río Iguazú pasó la cota de evacuación en Puerto Iguazú (28,40 m) y el Paraná estaba sobre la evacuación en Barranqueras (6,75 m), Isla del Cerrito (7,43 m), Paraná (5,10 m) y Victoria (5,21 m); el INA prevé 8,13 m en Corrientes el 29 de diciembre (evacuación: 7,00 m). El río Paraguay marcó 7,73 m en Puerto Pilcomayo, 1,73 m sobre la evacuación, y Clorinda está en emergencia hídrica. El río Uruguay subió 3,09 m en un día en Santo Tomé. Hay unas 5.100 personas evacuadas o autoevacuadas en seis provincias, sobre todo en Chaco (1.775), Formosa (unas 1.200) y Corrientes (unas 850). Murieron tres trabajadores rurales que trasladaban hacienda.",
+   "texto": "El 16 de diciembre el río Iguazú pasó la cota de evacuación en Puerto Iguazú (28,40 m) y el Paraná estaba sobre la evacuación en Barranqueras (6,75 m), Isla del Cerrito (7,43 m), Paraná (5,10 m) y Victoria (5,21 m); el INA prevé 8,13 m en Corrientes el 29 de diciembre (evacuación: 7,00 m). El río Paraguay marcó 7,73 m en Puerto Pilcomayo, 1,73 m sobre la evacuación, y Clorinda está en emergencia hídrica. El río Uruguay subió 3,09 m en un día en Santo Tomé. Hay unas 5.100 personas evacuadas o autoevacuadas en seis provincias, sobre todo en Chaco (1.775), Formosa (unas 1.200) y Corrientes (unas 850). Murieron tres trabajadores rurales que trasladaban hacienda. El 18 de diciembre el Paraná llegó a 7,51 m en Corrientes, máximo del año, y el Paraguay a 8,20 m en Formosa; el 19 el SMN emitió alerta roja por tormentas en Misiones, Corrientes, Chaco y Formosa.",
    "danos": {
     "texto": "Sin estimación publicada. El Senasa registra unos 147.500 bovinos y bubalinos evacuados desde agosto en cinco provincias.",
     "usd": null,
@@ -2126,6 +2128,10 @@
     {
      "t": "Diario de Cuyo, 13-dic-2026",
      "u": "https://www.diariodecuyo.com.ar/argentina/el-super-nino-golpea-formosa-barrios-el-agua-evacuados-y-temor-nuevas-tormentas-n6591098"
+    },
+    {
+     "t": "La Nación (SMN), 19 dic",
+     "u": "https://www.lanacion.com.ar/sociedad/hay-alerta-roja-naranja-y-amarilla-por-tormentas-para-este-sabado-19-de-diciembre-las-provincias-nid19122026/"
     }
    ],
    "impacto": null,
@@ -5909,114 +5915,6 @@
     {
      "t": "GDACS, alerta verde",
      "u": "https://www.gdacs.org/report.aspx?eventid=1104178&eventtype=FL"
-    }
-   ],
-   "intensidad": {
-    "nivel": null,
-    "medida": "",
-    "ref": "",
-    "fuente": null
-   }
-  },
-  {
-   "id": "afr-g05",
-   "tipo": "inundacion",
-   "titulo": "Inundaciones en Rouhia",
-   "lugar": "Rouhia, Siliana; Béja; Oued Thelja, Metlaoui",
-   "pais": "Túnez",
-   "inicio": "2026-09-17",
-   "fin": "2026-09-19",
-   "origen": "gdacs",
-   "gdacs": [
-    {
-     "t": "FL",
-     "id": 1104180,
-     "a": "verde"
-    }
-   ],
-   "geom": {
-    "t": "punto",
-    "c": [
-     9.06,
-     35.65
-    ]
-   },
-   "muertes": 1,
-   "afectados": null,
-   "evacuados": null,
-   "texto": "GDACS registra 1 muerto en Rouhia, Siliana.",
-   "criterio": "muertes",
-   "impacto": null,
-   "danos": {
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null,
-    "texto": "Cifras de la recopilación automática de prensa de GDACS; pueden ser parciales."
-   },
-   "efectos": {
-    "corto": [],
-    "mediano": [],
-    "largo": []
-   },
-   "fuentes": [
-    {
-     "t": "GDACS, alerta verde",
-     "u": "https://www.gdacs.org/report.aspx?eventid=1104180&eventtype=FL"
-    }
-   ],
-   "intensidad": {
-    "nivel": null,
-    "medida": "",
-    "ref": "",
-    "fuente": null
-   }
-  },
-  {
-   "id": "afr-g06",
-   "tipo": "inundacion",
-   "titulo": "Inundaciones en Sikasso",
-   "lugar": "Sikasso",
-   "pais": "Malí",
-   "inicio": "2026-09-17",
-   "fin": "2026-09-19",
-   "origen": "gdacs",
-   "gdacs": [
-    {
-     "t": "FL",
-     "id": 1104181,
-     "a": "verde"
-    }
-   ],
-   "geom": {
-    "t": "punto",
-    "c": [
-     -6.87,
-     11.53
-    ]
-   },
-   "muertes": null,
-   "afectados": 1372,
-   "evacuados": null,
-   "texto": "GDACS registra 1.372 afectados en Sikasso; 10 edificios destruidos en Sikasso.",
-   "criterio": "afectados",
-   "impacto": null,
-   "danos": {
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null,
-    "texto": "Cifras de la recopilación automática de prensa de GDACS; pueden ser parciales."
-   },
-   "efectos": {
-    "corto": [],
-    "mediano": [],
-    "largo": []
-   },
-   "fuentes": [
-    {
-     "t": "GDACS, alerta verde",
-     "u": "https://www.gdacs.org/report.aspx?eventid=1104181&eventtype=FL"
     }
    ],
    "intensidad": {
@@ -11491,6 +11389,65 @@
     "ref": "",
     "fuente": null
    }
+  },
+  {
+   "id": "sam-ah1",
+   "tipo": "inundacion",
+   "titulo": "Inundación en Ascensión, Huancavelica",
+   "lugar": "Distrito de Ascensión, Huancavelica",
+   "pais": "Perú",
+   "inicio": "2026-12-16",
+   "fin": null,
+   "origen": "gdacs",
+   "gdacs": [
+    {
+     "t": "FL",
+     "id": 1104326,
+     "a": "verde"
+    }
+   ],
+   "geom": {
+    "t": "punto",
+    "c": [
+     -74.98,
+     -12.79
+    ]
+   },
+   "impacto": null,
+   "muertes": 5,
+   "afectados": 127,
+   "evacuados": null,
+   "texto": "GDACS registra una inundación en el distrito de Ascensión (Huancavelica) entre el 16 y el 18 de diciembre, con cinco muertos, cuatro desaparecidos y 127 personas afectadas.",
+   "intensidad": {
+    "nivel": null,
+    "medida": "",
+    "ref": "",
+    "fuente": null
+   },
+   "danos": {
+    "usd": null,
+    "rango": null,
+    "tipo": null,
+    "fuente": 0,
+    "texto": "GDACS registra 54 viviendas dañadas y 23 destruidas; alerta verde de GDACS (impacto bajo según su modelo)."
+   },
+   "efectos": {
+    "corto": [
+     {
+      "cat": "vivienda",
+      "t": "54 viviendas dañadas y 23 destruidas."
+     }
+    ],
+    "mediano": [],
+    "largo": []
+   },
+   "criterio": "muertes",
+   "fuentes": [
+    {
+     "t": "GDACS, inundación en Perú, 16-18 dic",
+     "u": "https://www.gdacs.org/report.aspx?eventid=1104326&eventtype=FL"
+    }
+   ]
   }
  ]
 }
