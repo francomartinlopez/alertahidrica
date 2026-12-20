@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-19",
- "desde": "2026-09-20",
+ "actualizado": "2026-12-20",
+ "desde": "2026-09-21",
  "nota": "Fenómenos meteorológicos y climáticos anómalos con al menos un muerto, 1.000 afectados o evacuados, una emergencia declarada, una alerta naranja o roja de GDACS, un récord confirmado o una intensidad física muy inusual o extrema respecto de lo normal del lugar. No se asume relación con El Niño. Áreas y trayectorias aproximadas.",
  "comparacion": {
   "ventana": "15 de septiembre a 14 de diciembre",
@@ -142,7 +142,7 @@
     "90": "capas/anom_temp_90.png"
    }
   },
-  "hasta": "2026-12-17",
+  "hasta": "2026-12-18",
   "nota": "Datos: NOAA CPC (análisis diario con estaciones, grilla de 0,5°, solo sobre tierra). Normal: 1991-2020. En zonas con pocas estaciones, como gran parte de África, el dato es menos confiable."
  },
  "revisados": {
@@ -1892,7 +1892,7 @@
     "r": 230
    },
    "muertes": 1,
-   "texto": "Unas 4.200 familias evacuadas en cuatro departamentos en octubre según la Secretaría de Emergencia Nacional, y un muerto en Ciudad del Este. En diciembre crece el río Paraguay: el viernes 11 llegó a 6,08 m en Asunción, con subas de unos 20 cm por día; la Municipalidad cuenta unas 4.000 familias afectadas y 65 refugios, y la intendenta estima que podrían superar las 20.000 si el río sigue subiendo. Puerto Antequera había igualado el 6 su máximo histórico (6,30 m).",
+   "texto": "Unas 4.200 familias evacuadas en cuatro departamentos en octubre según la Secretaría de Emergencia Nacional, y un muerto en Ciudad del Este. En diciembre crece el río Paraguay: el viernes 11 llegó a 6,08 m en Asunción, con subas de unos 20 cm por día; la Municipalidad cuenta unas 4.000 familias afectadas y 65 refugios, y la intendenta estima que podrían superar las 20.000 si el río sigue subiendo. Puerto Antequera había igualado el 6 su máximo histórico (6,30 m). El 19 de diciembre Paraguay declaró la emergencia climática; desde el 21 se cierra el paso Puerto José Falcón–Clorinda porque el agua cubrió el área de control.",
    "efectos": {
     "corto": [
      {
@@ -1905,6 +1905,10 @@
    },
    "criterio": "afectados",
    "fuentes": [
+    {
+     "t": "Infobae, 20-dic-2026",
+     "u": "https://www.infobae.com/sociedad/2026/12/20/tras-la-crecida-del-rio-paraguay-cerraron-el-paso-fronterizo-entre-clorinda-y-puerto-jose-falcon/"
+    },
     {
      "t": "ABC Color, 4-dic-2026",
      "u": "https://abc.com.py/nacionales/2026/12/04/crecida-del-rio-paraguay-deja-a-asuncion-al-borde-de-la-alerta-roja-y-amenaza-a-3000-familias"
@@ -1984,8 +1988,8 @@
     "r": 330
    },
    "muertes": 3,
-   "evacuados": 5084,
-   "texto": "El 16 de diciembre el río Iguazú pasó la cota de evacuación en Puerto Iguazú (28,40 m) y el Paraná estaba sobre la evacuación en Barranqueras (6,75 m), Isla del Cerrito (7,43 m), Paraná (5,10 m) y Victoria (5,21 m); el INA prevé 8,13 m en Corrientes el 29 de diciembre (evacuación: 7,00 m). El río Paraguay marcó 7,73 m en Puerto Pilcomayo, 1,73 m sobre la evacuación, y Clorinda está en emergencia hídrica. El río Uruguay subió 3,09 m en un día en Santo Tomé. Hay unas 5.100 personas evacuadas o autoevacuadas en seis provincias, sobre todo en Chaco (1.775), Formosa (unas 1.200) y Corrientes (unas 850). Murieron tres trabajadores rurales que trasladaban hacienda. El 18 de diciembre el Paraná llegó a 7,51 m en Corrientes, máximo del año, y el Paraguay a 8,20 m en Formosa; el 19 el SMN emitió alerta roja por tormentas en Misiones, Corrientes, Chaco y Formosa.",
+   "evacuados": 9767,
+   "texto": "El 19 de diciembre el Paraná llegó a 7,80 m en Corrientes (evacuación: 7,00 m), máximo del año, y a 8,80 m en Itatí; el INA prevé 8,38 m en Corrientes el 29. El río Paraguay pasó la evacuación en Formosa (8,56 m; cota 8,30 m) y marcó 8,39 m en Puerto Pilcomayo, 2,39 m sobre esa cota; el Iguazú llegó a 31,70 m en Puerto Iguazú. Nueve puertos están sobre la cota de evacuación. Hay unas 9.800 personas evacuadas o autoevacuadas, sobre todo en Formosa (más de 2.000 familias, unas 5.000 personas según la prensa), Chaco (1.956) y Corrientes (1.552). Entre el 18 y el 19 llovieron más de 200 mm en el norte de Formosa. Murieron tres trabajadores rurales que trasladaban hacienda.",
    "danos": {
     "texto": "Sin estimación publicada. El Senasa registra unos 147.500 bovinos y bubalinos evacuados desde agosto en cinco provincias.",
     "usd": null,
@@ -1995,6 +1999,10 @@
    },
    "efectos": {
     "corto": [
+     {
+      "cat": "logistica",
+      "t": "Desde el 21 de diciembre se cierra hasta nuevo aviso el paso fronterizo Clorinda–Puerto José Falcón, con Paraguay; el tránsito se desvía por Posadas–Encarnación."
+     },
      {
       "cat": "logistica",
       "t": "Diez pasos fronterizos fluviales de Misiones con Paraguay y Brasil cerrados y el puerto de Puerto Iguazú inhabilitado (16 de diciembre)."
@@ -2018,8 +2026,16 @@
    "criterio": "muertes",
    "fuentes": [
     {
-     "t": "Agrofy (INA/Prefectura), 16-dic-2026",
+     "t": "Agrofy (Prefectura e INA), 19-dic-2026",
      "u": "https://news.agrofy.com.ar/altura-de-los-rios"
+    },
+    {
+     "t": "El Litoral (Defensa Civil de Corrientes), 19-dic-2026",
+     "u": "https://www.ellitoral.com.ar/sociedad/2026-12-19-15-56-0-el-rio-parana-no-da-tregua-hay-1-552-evacuadas-por-la-crecida-en-corrientes"
+    },
+    {
+     "t": "Infobae, 20-dic-2026",
+     "u": "https://www.infobae.com/sociedad/2026/12/20/tras-la-crecida-del-rio-paraguay-cerraron-el-paso-fronterizo-entre-clorinda-y-puerto-jose-falcon/"
     },
     {
      "t": "Radio Cataratas (Prefectura), 16-dic-2026",
