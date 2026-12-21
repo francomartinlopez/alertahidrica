@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-20",
- "desde": "2026-09-21",
+ "actualizado": "2026-12-21",
+ "desde": "2026-09-22",
  "nota": "Fenómenos meteorológicos y climáticos anómalos con al menos un muerto, 1.000 afectados o evacuados, una emergencia declarada, una alerta naranja o roja de GDACS, un récord confirmado o una intensidad física muy inusual o extrema respecto de lo normal del lugar. No se asume relación con El Niño. Áreas y trayectorias aproximadas.",
  "comparacion": {
-  "ventana": "15 de septiembre a 14 de diciembre",
+  "ventana": "22 de septiembre a 21 de diciembre",
   "fuente": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH",
   "nota": "Alertas naranja y roja de GDACS que se superponen con la ventana de cada año. GDACS cubre ciclones e inundaciones desde antes de 2012, sequías desde 2018 con cambios de método e incendios desde 2021, así que las barras no son del todo comparables entre años. Las alertas de GDACS combinan la fuerza del fenómeno con la población expuesta y su vulnerabilidad, así que también miden impacto posible, no solo intensidad.",
   "anios": [
    {
     "a": 2012,
-    "TC": 6,
+    "TC": 5,
     "FL": 5,
     "DR": 0,
     "WF": 0,
@@ -17,7 +17,7 @@
    },
    {
     "a": 2013,
-    "TC": 10,
+    "TC": 9,
     "FL": 7,
     "DR": 0,
     "WF": 0,
@@ -25,11 +25,11 @@
    },
    {
     "a": 2014,
-    "TC": 5,
-    "FL": 3,
+    "TC": 3,
+    "FL": 5,
     "DR": 0,
     "WF": 0,
-    "rojas": 4
+    "rojas": 3
    },
    {
     "a": 2015,
@@ -45,27 +45,27 @@
     "FL": 6,
     "DR": 0,
     "WF": 0,
-    "rojas": 5
+    "rojas": 6
    },
    {
     "a": 2017,
-    "TC": 7,
+    "TC": 6,
     "FL": 0,
     "DR": 0,
     "WF": 0,
-    "rojas": 4
+    "rojas": 3
    },
    {
     "a": 2018,
-    "TC": 9,
+    "TC": 8,
     "FL": 2,
-    "DR": 14,
+    "DR": 16,
     "WF": 0,
     "rojas": 7
    },
    {
     "a": 2019,
-    "TC": 6,
+    "TC": 7,
     "FL": 7,
     "DR": 8,
     "WF": 0,
@@ -73,7 +73,7 @@
    },
    {
     "a": 2020,
-    "TC": 13,
+    "TC": 12,
     "FL": 6,
     "DR": 5,
     "WF": 0,
@@ -81,41 +81,41 @@
    },
    {
     "a": 2021,
-    "TC": 7,
-    "FL": 6,
+    "TC": 6,
+    "FL": 7,
     "DR": 0,
     "WF": 0,
-    "rojas": 3
+    "rojas": 2
    },
    {
     "a": 2022,
-    "TC": 12,
-    "FL": 7,
+    "TC": 10,
+    "FL": 6,
     "DR": 1,
     "WF": 0,
-    "rojas": 6
+    "rojas": 5
    },
    {
     "a": 2023,
     "TC": 8,
-    "FL": 4,
+    "FL": 5,
     "DR": 3,
     "WF": 1,
     "rojas": 7
    },
    {
     "a": 2024,
-    "TC": 17,
-    "FL": 8,
+    "TC": 16,
+    "FL": 6,
     "DR": 2,
-    "WF": 3,
+    "WF": 1,
     "rojas": 8
    },
    {
     "a": 2025,
     "TC": 10,
-    "FL": 13,
-    "DR": 3,
+    "FL": 11,
+    "DR": 4,
     "WF": 0,
     "rojas": 8
    },
@@ -123,7 +123,7 @@
     "a": 2026,
     "TC": 7,
     "FL": 2,
-    "DR": 5,
+    "DR": 6,
     "WF": 0,
     "rojas": 4
    }
@@ -1500,9 +1500,9 @@
     ],
     "r": 280
    },
-   "muertes": 55,
+   "muertes": 74,
    "afectados": 197038,
-   "texto": "Casi tres meses de lluvia desbordaron ríos en la costa. Según la Secretaría Nacional de Gestión de Riesgos, desde el 29 de agosto hubo 1.716 eventos en las 24 provincias (60% inundaciones y 17% deslizamientos) y 102.187 personas afectadas al 19 de noviembre; el corte del 17 contaba 14 muertos. La OPS registraba al 13 de noviembre 20.312 viviendas afectadas y 93 destruidas. Al 27 de noviembre, la Secretaría de Gestión de Riesgos suma más de 121.000 afectados o damnificados en casi tres meses y la prensa internacional informa 34 muertos; en Manta se desbordaron dos ríos y hubo inundaciones en Machala, Daule, Durán y Samborondón, con un puente caído en Los Ríos. El informe N° 114 de la Secretaría Nacional de Gestión de Riesgos (corte al 29 de noviembre) suma **35 muertos, 23 heridos y 135.865 afectados o damnificados**, 2.323 eventos en las 24 provincias, 36.056 viviendas afectadas y 130 destruidas; en el aeropuerto de Guayaquil cayeron 529,5 mm en noviembre hasta el 27, contra un promedio mensual de 22,2 mm. El 5 y 6 de diciembre, un aluvión en San Vicente (Manabí) dejó cinco muertos y unas 9.300 personas afectadas, y un deslizamiento en Nuevo Israel (Santo Domingo) mató a cinco niños de una familia. El informe N° 129 de la Secretaría Nacional de Gestión de Riesgos (6 de diciembre) suma 46 muertos, 178.979 afectados o damnificados y 2.767 eventos desde el 29 de agosto; en San Vicente la prensa cuenta al menos siete muertos y el balance oficial, cuatro. Al 8 de diciembre la Secretaría Nacional de Gestión de Riesgos suma **47 muertos, 74 heridos y 180.026 afectados**, 207 viviendas destruidas, 51.456 afectadas y 30 ríos desbordados; las provincias con más afectados son Guayas (50.412), Esmeraldas (35.347), Los Ríos (35.040) y Manabí (19.896). Al 10 de diciembre la Secretaría Nacional de Gestión de Riesgos suma **55 muertos, 88.073 damnificados y 197.038 afectados** desde el 29 de agosto, 56.424 viviendas dañadas, 221 destruidas y 67 puentes afectados.",
+   "texto": "Casi tres meses de lluvia desbordaron ríos en la costa. Según la Secretaría Nacional de Gestión de Riesgos, desde el 29 de agosto hubo 1.716 eventos en las 24 provincias (60% inundaciones y 17% deslizamientos) y 102.187 personas afectadas al 19 de noviembre; el corte del 17 contaba 14 muertos. La OPS registraba al 13 de noviembre 20.312 viviendas afectadas y 93 destruidas. Al 27 de noviembre, la Secretaría de Gestión de Riesgos suma más de 121.000 afectados o damnificados en casi tres meses y la prensa internacional informa 34 muertos; en Manta se desbordaron dos ríos y hubo inundaciones en Machala, Daule, Durán y Samborondón, con un puente caído en Los Ríos. El informe N° 114 de la Secretaría Nacional de Gestión de Riesgos (corte al 29 de noviembre) suma **35 muertos, 23 heridos y 135.865 afectados o damnificados**, 2.323 eventos en las 24 provincias, 36.056 viviendas afectadas y 130 destruidas; en el aeropuerto de Guayaquil cayeron 529,5 mm en noviembre hasta el 27, contra un promedio mensual de 22,2 mm. El 5 y 6 de diciembre, un aluvión en San Vicente (Manabí) dejó cinco muertos y unas 9.300 personas afectadas, y un deslizamiento en Nuevo Israel (Santo Domingo) mató a cinco niños de una familia. El informe N° 129 de la Secretaría Nacional de Gestión de Riesgos (6 de diciembre) suma 46 muertos, 178.979 afectados o damnificados y 2.767 eventos desde el 29 de agosto; en San Vicente la prensa cuenta al menos siete muertos y el balance oficial, cuatro. Al 8 de diciembre la Secretaría Nacional de Gestión de Riesgos suma **47 muertos, 74 heridos y 180.026 afectados**, 207 viviendas destruidas, 51.456 afectadas y 30 ríos desbordados; las provincias con más afectados son Guayas (50.412), Esmeraldas (35.347), Los Ríos (35.040) y Manabí (19.896). Al 10 de diciembre la Secretaría Nacional de Gestión de Riesgos suma **55 muertos, 88.073 damnificados y 197.038 afectados** desde el 29 de agosto, 56.424 viviendas dañadas, 221 destruidas y 67 puentes afectados. Al 20 de diciembre la agencia de gestión de riesgos suma **al menos 74 muertos**, 17 desaparecidos y unas 142.000 personas afectadas desde agosto; el país está en estado de emergencia nacional por 90 días.",
    "danos": {
     "texto": "56.424 viviendas con daños y 221 destruidas y 67 puentes afectados (SNGR, 10 de diciembre); más de 10.490 ha de cultivos perdidas (corte del 29 de noviembre); pérdidas agrícolas de USD 60,8 millones según el balance difundido el 27 de octubre.",
     "usd": 60.8,
@@ -1653,6 +1653,14 @@
     {
      "t": "Primicias (SNGR), 10-dic-2026",
      "u": "https://www.primicias.ec/sociedad/ecuador-fenomeno-elnino-fuertes-lluvias-manabi-esmeraldas-guayas-loja-10diciembre-139098/"
+    },
+    {
+     "t": "La Nación, 19-dic-2026",
+     "u": "https://www.lanacion.com.ar/el-mundo/el-nino-golpea-a-america-del-sur-con-lluvias-e-inundaciones-que-dejan-decenas-de-muertos-y-miles-de-nid19122026/"
+    },
+    {
+     "t": "Weather.com (AP), 20-dic-2026",
+     "u": "https://weather.com/2026/12/20/news/weather/ecuador-flash-flooding-landslides-deaths"
     }
    ],
    "impacto": null,
@@ -1892,7 +1900,7 @@
     "r": 230
    },
    "muertes": 1,
-   "texto": "Unas 4.200 familias evacuadas en cuatro departamentos en octubre según la Secretaría de Emergencia Nacional, y un muerto en Ciudad del Este. En diciembre crece el río Paraguay: el viernes 11 llegó a 6,08 m en Asunción, con subas de unos 20 cm por día; la Municipalidad cuenta unas 4.000 familias afectadas y 65 refugios, y la intendenta estima que podrían superar las 20.000 si el río sigue subiendo. Puerto Antequera había igualado el 6 su máximo histórico (6,30 m). El 19 de diciembre Paraguay declaró la emergencia climática; desde el 21 se cierra el paso Puerto José Falcón–Clorinda porque el agua cubrió el área de control.",
+   "texto": "Unas 4.200 familias evacuadas en cuatro departamentos en octubre según la Secretaría de Emergencia Nacional, y un muerto en Ciudad del Este. En diciembre crece el río Paraguay: el viernes 11 llegó a 6,08 m en Asunción, con subas de unos 20 cm por día; la Municipalidad cuenta unas 4.000 familias afectadas y 65 refugios, y la intendenta estima que podrían superar las 20.000 si el río sigue subiendo. Puerto Antequera había igualado el 6 su máximo histórico (6,30 m). El 19 de diciembre Paraguay declaró la emergencia climática; desde el 21 se cierra el paso Puerto José Falcón–Clorinda porque el agua cubrió el área de control. Al 19 de diciembre el río Paraguay marcaba 8,07 m en Asunción y se prevé 8,90 m hacia el 27; la prensa cuenta 21 muertos en Asunción desde el comienzo de los temporales y un puente caído entre Concepción y Amambay dejó sin conexión terrestre a Pedro Juan Caballero.",
    "efectos": {
     "corto": [
      {
@@ -1944,6 +1952,10 @@
     {
      "t": "Última Hora, 11-dic-2026",
      "u": "https://www.ultimahora.com/un-exodo-lento-doloroso-y-sin-tierra-prometida"
+    },
+    {
+     "t": "La Nación, 19-dic-2026",
+     "u": "https://www.lanacion.com.ar/el-mundo/el-nino-golpea-a-america-del-sur-con-lluvias-e-inundaciones-que-dejan-decenas-de-muertos-y-miles-de-nid19122026/"
     }
    ],
    "impacto": null,
@@ -1989,7 +2001,7 @@
    },
    "muertes": 3,
    "evacuados": 9767,
-   "texto": "El 19 de diciembre el Paraná llegó a 7,80 m en Corrientes (evacuación: 7,00 m), máximo del año, y a 8,80 m en Itatí; el INA prevé 8,38 m en Corrientes el 29. El río Paraguay pasó la evacuación en Formosa (8,56 m; cota 8,30 m) y marcó 8,39 m en Puerto Pilcomayo, 2,39 m sobre esa cota; el Iguazú llegó a 31,70 m en Puerto Iguazú. Nueve puertos están sobre la cota de evacuación. Hay unas 9.800 personas evacuadas o autoevacuadas, sobre todo en Formosa (más de 2.000 familias, unas 5.000 personas según la prensa), Chaco (1.956) y Corrientes (1.552). Entre el 18 y el 19 llovieron más de 200 mm en el norte de Formosa. Murieron tres trabajadores rurales que trasladaban hacienda.",
+   "texto": "El 19 de diciembre el Paraná llegó a 7,80 m en Corrientes (evacuación: 7,00 m), máximo del año, y a 8,80 m en Itatí; el INA prevé 8,38 m en Corrientes el 29. El río Paraguay pasó la evacuación en Formosa (8,56 m; cota 8,30 m) y marcó 8,39 m en Puerto Pilcomayo, 2,39 m sobre esa cota; el Iguazú llegó a 31,70 m en Puerto Iguazú. Nueve puertos están sobre la cota de evacuación. Hay unas 9.800 personas evacuadas o autoevacuadas, sobre todo en Formosa (más de 2.000 familias, unas 5.000 personas según la prensa), Chaco (1.956) y Corrientes (1.552). Entre el 18 y el 19 llovieron más de 200 mm en el norte de Formosa. Murieron tres trabajadores rurales que trasladaban hacienda. El 20 de diciembre Prefectura midió 7,95 m en Corrientes, 8,91 m en Itatí, 8,78 m en Formosa, 8,66 m en Puerto Pilcomayo y 32,80 m en Puerto Iguazú, todos sobre la evacuación; Chaco suma 1.947 evacuados (parte oficial).",
    "danos": {
     "texto": "Sin estimación publicada. El Senasa registra unos 147.500 bovinos y bubalinos evacuados desde agosto en cinco provincias.",
     "usd": null,
@@ -4356,60 +4368,6 @@
    }
   },
   {
-   "id": "oce-n07",
-   "tipo": "viento",
-   "titulo": "Vientos dañinos en Tasmania",
-   "lugar": "Tasmania",
-   "pais": "Australia",
-   "inicio": "2026-09-20",
-   "fin": "2026-09-21",
-   "geom": {
-    "t": "area",
-    "c": [
-     146.5,
-     -42.0
-    ],
-    "r": 200
-   },
-   "impacto": null,
-   "muertes": null,
-   "afectados": null,
-   "evacuados": null,
-   "texto": "Un frente frío trajo vientos dañinos a Tasmania, con ráfagas de 137 km/h en Scotts Peak Dam. Se informaron árboles caídos y cortes de energía generalizados.",
-   "danos": {
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null,
-    "texto": "Árboles caídos y cortes de energía generalizados; sin cifras publicadas."
-   },
-   "efectos": {
-    "corto": [
-     {
-      "cat": "servicios",
-      "t": "Cortes de energía generalizados en Tasmania."
-     }
-    ],
-    "mediano": [],
-    "largo": []
-   },
-   "criterio": "intensidad",
-   "fuentes": [
-    {
-     "t": "Bureau of Meteorology, resumen mensual de septiembre 2026 (1-oct-2026)",
-     "u": "https://www.bom.gov.au/clim_data/IDCKGC1AR0/202609.summary.shtml"
-    }
-   ],
-   "origen": "noticias",
-   "gdacs": [],
-   "intensidad": {
-    "nivel": 2,
-    "medida": "ráfagas de 137 km/h en Scotts Peak Dam",
-    "ref": "umbral de viento dañino (≥120 km/h)",
-    "fuente": 0
-   }
-  },
-  {
    "id": "oce-n08",
    "tipo": "sequia",
    "titulo": "Sequía declarada en el sur de Queensland",
@@ -5146,55 +5104,6 @@
     "medida": "−53,4% de lluvia de junio a agosto (197,6 mm contra 424,3 mm)",
     "ref": "lluvia normal del período; 283 mandals en sequía severa",
     "fuente": 0
-   }
-  },
-  {
-   "id": "asi-sm04",
-   "tipo": "inundacion",
-   "titulo": "Crecida en Malappuram y alud en Idukki: 9 muertos",
-   "lugar": "Nilambur-Amarambalam (Malappuram), Vattavada (Idukki) y Kottayam, Kerala",
-   "pais": "India",
-   "inicio": "2026-09-20",
-   "fin": "2026-09-21",
-   "geom": {
-    "t": "area",
-    "c": [
-     76.6,
-     10.4
-    ],
-    "r": 110
-   },
-   "impacto": null,
-   "muertes": 9,
-   "afectados": null,
-   "evacuados": null,
-   "texto": "Las lluvias del 20 de septiembre provocaron una crecida repentina del Kottapuzha en la zona de Nilambur-Amarambalam (Malappuram), con cinco muertos y un desaparecido. Un alud mató a dos personas en Vattavada (Idukki) y hubo otros dos muertos en Kottayam.",
-   "danos": {
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null,
-    "texto": ""
-   },
-   "efectos": {
-    "corto": [],
-    "mediano": [],
-    "largo": []
-   },
-   "criterio": "muertes",
-   "fuentes": [
-    {
-     "t": "UNI, 21-sep-2026",
-     "u": "https://www.uniindia.com/south-india/accodent-kerala-rain-death-toll/186764"
-    }
-   ],
-   "origen": "noticias",
-   "gdacs": [],
-   "intensidad": {
-    "nivel": null,
-    "medida": "",
-    "ref": "",
-    "fuente": null
    }
   },
   {
@@ -11409,12 +11318,12 @@
   {
    "id": "sam-ah1",
    "tipo": "inundacion",
-   "titulo": "Inundación en Ascensión, Huancavelica",
+   "titulo": "Alud en Ascensión, Huancavelica: 21 muertos",
    "lugar": "Distrito de Ascensión, Huancavelica",
    "pais": "Perú",
    "inicio": "2026-12-16",
    "fin": null,
-   "origen": "gdacs",
+   "origen": "ambos",
    "gdacs": [
     {
      "t": "FL",
@@ -11430,10 +11339,10 @@
     ]
    },
    "impacto": null,
-   "muertes": 5,
+   "muertes": 21,
    "afectados": 127,
-   "evacuados": null,
-   "texto": "GDACS registra una inundación en el distrito de Ascensión (Huancavelica) entre el 16 y el 18 de diciembre, con cinco muertos, cuatro desaparecidos y 127 personas afectadas.",
+   "evacuados": 350,
+   "texto": "Un alud en el distrito de Ascensión (Huancavelica, a 3.600 m de altura) a mediados de diciembre dejó al menos 21 muertos, entre ellos cuatro niños y tres adolescentes, y 11 desaparecidos según el gobierno (13 según las autoridades regionales). Hay 350 personas en albergues, 40 viviendas destruidas y 48 dañadas; el distrito está en estado de emergencia por 60 días.",
    "intensidad": {
     "nivel": null,
     "medida": "",
@@ -11451,7 +11360,7 @@
     "corto": [
      {
       "cat": "vivienda",
-      "t": "54 viviendas dañadas y 23 destruidas."
+      "t": "350 personas en albergues; 40 viviendas destruidas y 48 dañadas."
      }
     ],
     "mediano": [],
@@ -11462,6 +11371,68 @@
     {
      "t": "GDACS, inundación en Perú, 16-18 dic",
      "u": "https://www.gdacs.org/report.aspx?eventid=1104326&eventtype=FL"
+    },
+    {
+     "t": "La Nación, 19-dic-2026",
+     "u": "https://www.lanacion.com.ar/el-mundo/el-nino-golpea-a-america-del-sur-con-lluvias-e-inundaciones-que-dejan-decenas-de-muertos-y-miles-de-nid19122026/"
+    }
+   ]
+  },
+  {
+   "id": "sam-bc1",
+   "tipo": "inundacion",
+   "titulo": "Crecidas repentinas en San Vicente y Manta: 12 muertos",
+   "lugar": "San Vicente y Manta, Manabí",
+   "pais": "Ecuador",
+   "inicio": "2026-12-18",
+   "fin": "2026-12-19",
+   "origen": "noticias",
+   "gdacs": [],
+   "geom": {
+    "t": "area",
+    "c": [
+     -80.2,
+     -0.75
+    ],
+    "r": 60
+   },
+   "impacto": null,
+   "muertes": 12,
+   "afectados": null,
+   "evacuados": null,
+   "texto": "Las lluvias del viernes 18 de diciembre causaron crecidas repentinas y deslizamientos en Manabí: al menos 12 muertos, nueve en San Vicente y tres en Manta, y varios desaparecidos. En Manta cayeron más de 150 mm en seis horas; las evacuaciones siguieron el sábado con apoyo militar.",
+   "intensidad": {
+    "nivel": null,
+    "medida": "Más de 150 mm en seis horas en Manta",
+    "ref": "Sin comparación con lo normal publicada",
+    "fuente": 0
+   },
+   "danos": {
+    "usd": null,
+    "rango": null,
+    "tipo": null,
+    "fuente": null,
+    "texto": "Viviendas y caminos dañados; sin cifra publicada para este evento."
+   },
+   "efectos": {
+    "corto": [
+     {
+      "cat": "vivienda",
+      "t": "Evacuaciones con apoyo militar en San Vicente."
+     }
+    ],
+    "mediano": [],
+    "largo": []
+   },
+   "criterio": "muertes",
+   "fuentes": [
+    {
+     "t": "Weather.com (AP), 20-dic-2026",
+     "u": "https://weather.com/2026/12/20/news/weather/ecuador-flash-flooding-landslides-deaths"
+    },
+    {
+     "t": "La Nación, 19-dic-2026",
+     "u": "https://www.lanacion.com.ar/el-mundo/el-nino-golpea-a-america-del-sur-con-lluvias-e-inundaciones-que-dejan-decenas-de-muertos-y-miles-de-nid19122026/"
     }
    ]
   }
