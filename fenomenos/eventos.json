@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-21",
- "desde": "2026-09-22",
+ "actualizado": "2026-12-22",
+ "desde": "2026-09-23",
  "nota": "Fenómenos meteorológicos y climáticos anómalos con al menos un muerto, 1.000 afectados o evacuados, una emergencia declarada, una alerta naranja o roja de GDACS, un récord confirmado o una intensidad física muy inusual o extrema respecto de lo normal del lugar. No se asume relación con El Niño. Áreas y trayectorias aproximadas.",
  "comparacion": {
   "ventana": "22 de septiembre a 21 de diciembre",
@@ -142,7 +142,7 @@
     "90": "capas/anom_temp_90.png"
    }
   },
-  "hasta": "2026-12-18",
+  "hasta": "2026-12-20",
   "nota": "Datos: NOAA CPC (análisis diario con estaciones, grilla de 0,5°, solo sobre tierra). Normal: 1991-2020. En zonas con pocas estaciones, como gran parte de África, el dato es menos confiable."
  },
  "revisados": {
@@ -203,117 +203,6 @@
   ]
  },
  "eventos": [
-  {
-   "id": "pac-007",
-   "tipo": "ciclon",
-   "titulo": "Tifón Dujuan en Kanagawa y Chiba",
-   "lugar": "Región de Kanto",
-   "pais": "Japón",
-   "inicio": "2026-09-13",
-   "fin": "2026-09-22",
-   "geom": {
-    "t": "trayectoria",
-    "pts": [
-     [
-      149.5,
-      16.5
-     ],
-     [
-      150.3,
-      21.6
-     ],
-     [
-      146,
-      25.2
-     ],
-     [
-      141.7,
-      25.4
-     ],
-     [
-      139.7,
-      26.2
-     ],
-     [
-      137.7,
-      28.5
-     ],
-     [
-      137.5,
-      29.8
-     ],
-     [
-      138.7,
-      32.4
-     ],
-     [
-      141.8,
-      34.9
-     ],
-     [
-      150.2,
-      39
-     ]
-    ],
-    "src": "eonet"
-   },
-   "impacto": [
-    139.6,
-    35.3
-   ],
-   "muertes": 14,
-   "evacuados": 1600000,
-   "texto": "Pasó por la costa del Pacífico de Japón alrededor del 22 de septiembre. Dejó cuatro muertos y seis desaparecidos en Kanagawa y Chiba, con aludes en Yokosuka y Miura. Más de 1,6 millones de personas quedaron bajo orden de evacuación. Un recuento posterior de NHK citado por EFE eleva a 14 los muertos alrededor de Tokio.",
-   "efectos": {
-    "corto": [
-     {
-      "cat": "servicios",
-      "t": "Unos 45.000 hogares sin luz."
-     },
-     {
-      "cat": "vivienda",
-      "t": "Desborde de un río en Sakura (Chiba)."
-     }
-    ],
-    "mediano": [],
-    "largo": []
-   },
-   "criterio": "muertes",
-   "fuentes": [
-    {
-     "t": "TimesLIVE (Reuters), 23 sep",
-     "u": "https://www.timeslive.co.za/news/world/2026-09-23-torrential-rains-brought-by-japan-typhoon-kill-four-broadcaster-says/"
-    },
-    {
-     "t": "Wikipedia, temporada de tifones 2026",
-     "u": "https://en.wikipedia.org/wiki/2026_Pacific_typhoon_season"
-    },
-    {
-     "t": "Revista Mercado (EFE), 29 sep",
-     "u": "https://revistamercado.do/sostenibilidad/cambio-climatico/tokio-rompe-un-record-historico-con-34-dias-seguidos-de-lluvia-mientras-surigae-se-acerca-a-japon/"
-    },
-    {
-     "t": "NASA EONET, trayectoria",
-     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_24317"
-    }
-   ],
-   "afectados": null,
-   "danos": {
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null,
-    "texto": ""
-   },
-   "origen": "noticias",
-   "gdacs": [],
-   "intensidad": {
-    "nivel": 1,
-    "medida": "vientos máximos sostenidos de 130 km/h (categoría 1)",
-    "ref": "pico de la tormenta según NASA EONET; escala Saffir-Simpson",
-    "fuente": null
-   }
-  },
   {
    "id": "pac-008",
    "tipo": "ciclon",
@@ -1500,9 +1389,9 @@
     ],
     "r": 280
    },
-   "muertes": 74,
+   "muertes": 85,
    "afectados": 197038,
-   "texto": "Casi tres meses de lluvia desbordaron ríos en la costa. Según la Secretaría Nacional de Gestión de Riesgos, desde el 29 de agosto hubo 1.716 eventos en las 24 provincias (60% inundaciones y 17% deslizamientos) y 102.187 personas afectadas al 19 de noviembre; el corte del 17 contaba 14 muertos. La OPS registraba al 13 de noviembre 20.312 viviendas afectadas y 93 destruidas. Al 27 de noviembre, la Secretaría de Gestión de Riesgos suma más de 121.000 afectados o damnificados en casi tres meses y la prensa internacional informa 34 muertos; en Manta se desbordaron dos ríos y hubo inundaciones en Machala, Daule, Durán y Samborondón, con un puente caído en Los Ríos. El informe N° 114 de la Secretaría Nacional de Gestión de Riesgos (corte al 29 de noviembre) suma **35 muertos, 23 heridos y 135.865 afectados o damnificados**, 2.323 eventos en las 24 provincias, 36.056 viviendas afectadas y 130 destruidas; en el aeropuerto de Guayaquil cayeron 529,5 mm en noviembre hasta el 27, contra un promedio mensual de 22,2 mm. El 5 y 6 de diciembre, un aluvión en San Vicente (Manabí) dejó cinco muertos y unas 9.300 personas afectadas, y un deslizamiento en Nuevo Israel (Santo Domingo) mató a cinco niños de una familia. El informe N° 129 de la Secretaría Nacional de Gestión de Riesgos (6 de diciembre) suma 46 muertos, 178.979 afectados o damnificados y 2.767 eventos desde el 29 de agosto; en San Vicente la prensa cuenta al menos siete muertos y el balance oficial, cuatro. Al 8 de diciembre la Secretaría Nacional de Gestión de Riesgos suma **47 muertos, 74 heridos y 180.026 afectados**, 207 viviendas destruidas, 51.456 afectadas y 30 ríos desbordados; las provincias con más afectados son Guayas (50.412), Esmeraldas (35.347), Los Ríos (35.040) y Manabí (19.896). Al 10 de diciembre la Secretaría Nacional de Gestión de Riesgos suma **55 muertos, 88.073 damnificados y 197.038 afectados** desde el 29 de agosto, 56.424 viviendas dañadas, 221 destruidas y 67 puentes afectados. Al 20 de diciembre la agencia de gestión de riesgos suma **al menos 74 muertos**, 17 desaparecidos y unas 142.000 personas afectadas desde agosto; el país está en estado de emergencia nacional por 90 días.",
+   "texto": "Casi tres meses de lluvia desbordaron ríos en la costa. Según la Secretaría Nacional de Gestión de Riesgos, desde el 29 de agosto hubo 1.716 eventos en las 24 provincias (60% inundaciones y 17% deslizamientos) y 102.187 personas afectadas al 19 de noviembre; el corte del 17 contaba 14 muertos. La OPS registraba al 13 de noviembre 20.312 viviendas afectadas y 93 destruidas. Al 27 de noviembre, la Secretaría de Gestión de Riesgos suma más de 121.000 afectados o damnificados en casi tres meses y la prensa internacional informa 34 muertos; en Manta se desbordaron dos ríos y hubo inundaciones en Machala, Daule, Durán y Samborondón, con un puente caído en Los Ríos. El informe N° 114 de la Secretaría Nacional de Gestión de Riesgos (corte al 29 de noviembre) suma **35 muertos, 23 heridos y 135.865 afectados o damnificados**, 2.323 eventos en las 24 provincias, 36.056 viviendas afectadas y 130 destruidas; en el aeropuerto de Guayaquil cayeron 529,5 mm en noviembre hasta el 27, contra un promedio mensual de 22,2 mm. El 5 y 6 de diciembre, un aluvión en San Vicente (Manabí) dejó cinco muertos y unas 9.300 personas afectadas, y un deslizamiento en Nuevo Israel (Santo Domingo) mató a cinco niños de una familia. El informe N° 129 de la Secretaría Nacional de Gestión de Riesgos (6 de diciembre) suma 46 muertos, 178.979 afectados o damnificados y 2.767 eventos desde el 29 de agosto; en San Vicente la prensa cuenta al menos siete muertos y el balance oficial, cuatro. Al 8 de diciembre la Secretaría Nacional de Gestión de Riesgos suma **47 muertos, 74 heridos y 180.026 afectados**, 207 viviendas destruidas, 51.456 afectadas y 30 ríos desbordados; las provincias con más afectados son Guayas (50.412), Esmeraldas (35.347), Los Ríos (35.040) y Manabí (19.896). Al 10 de diciembre la Secretaría Nacional de Gestión de Riesgos suma **55 muertos, 88.073 damnificados y 197.038 afectados** desde el 29 de agosto, 56.424 viviendas dañadas, 221 destruidas y 67 puentes afectados. Al 20 de diciembre la agencia de gestión de riesgos suma **al menos 74 muertos**, 17 desaparecidos y unas 142.000 personas afectadas desde agosto; el país está en estado de emergencia nacional por 90 días. Al 21 de diciembre, la agencia nacional de riesgos suma al menos 85 muertos desde fines de agosto.",
    "danos": {
     "texto": "56.424 viviendas con daños y 221 destruidas y 67 puentes afectados (SNGR, 10 de diciembre); más de 10.490 ha de cultivos perdidas (corte del 29 de noviembre); pérdidas agrícolas de USD 60,8 millones según el balance difundido el 27 de octubre.",
     "usd": 60.8,
@@ -1661,6 +1550,10 @@
     {
      "t": "Weather.com (AP), 20-dic-2026",
      "u": "https://weather.com/2026/12/20/news/weather/ecuador-flash-flooding-landslides-deaths"
+    },
+    {
+     "t": "Al Jazeera, 21-dic-2026",
+     "u": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino"
     }
    ],
    "impacto": null,
@@ -3025,60 +2918,6 @@
    }
   },
   {
-   "id": "afr-007",
-   "tipo": "inundacion",
-   "titulo": "Inundaciones en Likouala",
-   "lugar": "Distrito de Epéna, Likouala",
-   "pais": "República del Congo",
-   "inicio": "2026-09-20",
-   "fin": "2026-09-22",
-   "origen": "gdacs",
-   "gdacs": [
-    {
-     "t": "FL",
-     "id": 1104234,
-     "a": "verde"
-    }
-   ],
-   "geom": {
-    "t": "punto",
-    "c": [
-     17.5,
-     1.4
-    ]
-   },
-   "afectados": 16739,
-   "texto": "GDACS registra 16.739 afectados en el distrito de Epéna.",
-   "danos": {
-    "texto": "Cifras de la recopilación automática de prensa de GDACS; pueden ser parciales.",
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null
-   },
-   "criterio": "afectados",
-   "fuentes": [
-    {
-     "t": "GDACS, alerta verde",
-     "u": "https://www.gdacs.org/report.aspx?eventid=1104234&eventtype=FL"
-    }
-   ],
-   "impacto": null,
-   "muertes": null,
-   "evacuados": null,
-   "efectos": {
-    "corto": [],
-    "mediano": [],
-    "largo": []
-   },
-   "intensidad": {
-    "nivel": null,
-    "medida": "",
-    "ref": "",
-    "fuente": null
-   }
-  },
-  {
    "id": "afr-008",
    "tipo": "inundacion",
    "titulo": "Crecidas repentinas en Argelia",
@@ -3357,60 +3196,6 @@
     "medida": "2,4 m en Freeport; 1,7 m en el condado de Ocean; ráfagas de hasta 129 km/h",
     "ref": "tercera marea más alta registrada en el condado de Ocean; en algunos mareógrafos del Atlántico medio, la mayor en 10 a 15 años",
     "fuente": 1
-   }
-  },
-  {
-   "id": "cam-004",
-   "tipo": "inundacion",
-   "titulo": "Crecidas en Comayagua, Cortés y Santa Bárbara",
-   "lugar": "Meámbar (Comayagua), Cortés y Santa Bárbara",
-   "pais": "Honduras",
-   "inicio": "2026-09-15",
-   "fin": "2026-09-22",
-   "origen": "gdacs",
-   "gdacs": [
-    {
-     "t": "FL",
-     "id": 1104173,
-     "a": "verde"
-    }
-   ],
-   "geom": {
-    "t": "punto",
-    "c": [
-     -87.8,
-     14.8
-    ]
-   },
-   "muertes": 3,
-   "texto": "GDACS registra tres muertos en Meámbar y más de 200 viviendas dañadas en Cortés y Santa Bárbara, en un país que a la vez está en alerta por sequía.",
-   "danos": {
-    "texto": "Cifras de la recopilación automática de prensa de GDACS; pueden ser parciales.",
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null
-   },
-   "criterio": "muertes",
-   "fuentes": [
-    {
-     "t": "GDACS, alerta verde",
-     "u": "https://www.gdacs.org/report.aspx?eventid=1104173&eventtype=FL"
-    }
-   ],
-   "impacto": null,
-   "afectados": null,
-   "evacuados": null,
-   "efectos": {
-    "corto": [],
-    "mediano": [],
-    "largo": []
-   },
-   "intensidad": {
-    "nivel": null,
-    "medida": "",
-    "ref": "",
-    "fuente": null
    }
   },
   {
@@ -5561,76 +5346,6 @@
     "medida": "28,8 °C en La Molina el 23 de agosto",
     "ref": "récord de temperatura diurna en Lima Metropolitana; entre 8 y 9 °C sobre lo normal según Asismet",
     "fuente": 0
-   }
-  },
-  {
-   "id": "sam-m04",
-   "tipo": "incendio",
-   "titulo": "Incendios forestales en la sierra de Ecuador",
-   "lugar": "Pichincha (Quito), Imbabura, Carchi, Loja, Bolívar y El Oro",
-   "pais": "Ecuador",
-   "inicio": "2026-09-15",
-   "fin": "2026-09-22",
-   "geom": {
-    "t": "area",
-    "c": [
-     -78.7,
-     -1.5
-    ],
-    "r": 300
-   },
-   "impacto": null,
-   "muertes": null,
-   "afectados": null,
-   "evacuados": null,
-   "texto": "A mediados de septiembre hubo hasta 13 incendios forestales activos a la vez en la sierra, con nueve simultáneos en Quito el 17 de septiembre. Entre el 1 de enero y el 22 de septiembre la Secretaría Nacional de Gestión de Riesgos contó 3.747 incendios forestales y 23.686 ha de vegetación perdida, sobre todo en Imbabura, Loja, Pichincha y Carchi. En lo que va del año registra 2 muertos, 14 heridos y 9 viviendas destruidas.",
-   "danos": {
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null,
-    "texto": "14 viviendas afectadas y 9 destruidas en 2026, según la SNGR al 18 de septiembre."
-   },
-   "efectos": {
-    "corto": [
-     {
-      "cat": "salud",
-      "t": "Quito mantuvo vigilancia por humo sobre unos dos millones de habitantes; 161.494 personas de 23 barrios del norte quedaron expuestas al humo."
-     },
-     {
-      "cat": "vivienda",
-      "t": "Evacuación preventiva de 23 familias en La Bota (Quito)."
-     }
-    ],
-    "mediano": [],
-    "largo": []
-   },
-   "criterio": "intensidad",
-   "fuentes": [
-    {
-     "t": "Primicias, 19-sep-2026",
-     "u": "https://www.primicias.ec/sociedad/incendios-forestales-ecuador-pichincha-activos-hectareas-afectadas-bomberos-132979/"
-    },
-    {
-     "t": "El Comercio (Quito), 22-sep-2026",
-     "u": "https://www.elcomercio.com/actualidad/ecuador/nueve-incendios-forestales-activos-registra-ecuador-martes-22-septiembre/"
-    },
-    {
-     "t": "Vistazo, 18-sep-2026",
-     "u": "https://www.vistazo.com/portada/2026-09-18-incendios-forestales-ecuador-aumentan-13-pichincha-mayoria-emergencias-GB11236099"
-    },
-    {
-     "t": "Primicias, 15-sep-2026",
-     "u": "https://www.primicias.ec/sociedad/ecuador-incendio-forestal-carchi-imbabura-tungurahua-cotopaxi-pichincha-quito-132601/"
-    }
-   ],
-   "origen": "noticias",
-   "gdacs": [],
-   "intensidad": {
-    "nivel": 2,
-    "medida": "23.686 ha",
-    "ref": "acumulado nacional del 1 de enero al 22 de septiembre de 2026 (SNGR); Imbabura 5.741 ha y Loja 4.050 ha",
-    "fuente": 1
    }
   },
   {
@@ -10482,7 +10197,7 @@
    "lugar": "Océano Índico central, al este-nordeste de Reunión",
    "pais": "Aguas internacionales",
    "inicio": "2026-12-03",
-   "fin": null,
+   "fin": "2026-12-21",
    "origen": "ambos",
    "gdacs": [
     {
@@ -11400,7 +11115,7 @@
    "muertes": 12,
    "afectados": null,
    "evacuados": null,
-   "texto": "Las lluvias del viernes 18 de diciembre causaron crecidas repentinas y deslizamientos en Manabí: al menos 12 muertos, nueve en San Vicente y tres en Manta, y varios desaparecidos. En Manta cayeron más de 150 mm en seis horas; las evacuaciones siguieron el sábado con apoyo militar.",
+   "texto": "Las lluvias del viernes 18 de diciembre causaron crecidas repentinas y deslizamientos en Manabí: al menos 12 muertos, nueve en San Vicente y tres en Manta, y varios desaparecidos. En Manta cayeron más de 150 mm en seis horas; las evacuaciones siguieron el sábado con apoyo militar. Al 21 de diciembre, Al Jazeera informó 19 muertos por las inundaciones de Manabí contando el aluvión del 5 de diciembre en San Vicente, un desaparecido y 55 personas rescatadas en helicóptero; San Vicente fue declarada zona de desastre.",
    "intensidad": {
     "nivel": null,
     "medida": "Más de 150 mm en seis horas en Manta",
@@ -11419,6 +11134,10 @@
      {
       "cat": "vivienda",
       "t": "Evacuaciones con apoyo militar en San Vicente."
+     },
+     {
+      "cat": "vivienda",
+      "t": "Decenas de casas quedaron bajo el barro en San Vicente; 55 personas rescatadas en helicóptero."
      }
     ],
     "mediano": [],
@@ -11433,6 +11152,10 @@
     {
      "t": "La Nación, 19-dic-2026",
      "u": "https://www.lanacion.com.ar/el-mundo/el-nino-golpea-a-america-del-sur-con-lluvias-e-inundaciones-que-dejan-decenas-de-muertos-y-miles-de-nid19122026/"
+    },
+    {
+     "t": "Al Jazeera, 21-dic-2026",
+     "u": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino"
     }
    ]
   }
