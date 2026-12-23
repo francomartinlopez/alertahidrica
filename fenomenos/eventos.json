@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-22",
- "desde": "2026-09-23",
+ "actualizado": "2026-12-23",
+ "desde": "2026-09-24",
  "nota": "Fenómenos meteorológicos y climáticos anómalos con al menos un muerto, 1.000 afectados o evacuados, una emergencia declarada, una alerta naranja o roja de GDACS, un récord confirmado o una intensidad física muy inusual o extrema respecto de lo normal del lugar. No se asume relación con El Niño. Áreas y trayectorias aproximadas.",
  "comparacion": {
   "ventana": "22 de septiembre a 21 de diciembre",
@@ -142,7 +142,7 @@
     "90": "capas/anom_temp_90.png"
    }
   },
-  "hasta": "2026-12-20",
+  "hasta": "2026-12-21",
   "nota": "Datos: NOAA CPC (análisis diario con estaciones, grilla de 0,5°, solo sobre tierra). Normal: 1991-2020. En zonas con pocas estaciones, como gran parte de África, el dato es menos confiable."
  },
  "revisados": {
@@ -187,7 +187,8 @@
    "EONET_26463",
    "EONET_26788",
    "EONET_23738",
-   "EONET_27088"
+   "EONET_27088",
+   "EONET_27376"
   ],
   "gdacs": [
    1103888,
@@ -199,7 +200,8 @@
    1104277,
    1104220,
    1104325,
-   1104326
+   1104326,
+   1104329
   ]
  },
  "eventos": [
@@ -11096,7 +11098,7 @@
   {
    "id": "sam-bc1",
    "tipo": "inundacion",
-   "titulo": "Crecidas repentinas en San Vicente y Manta: 12 muertos",
+   "titulo": "Crecidas repentinas en San Vicente y Manta: 22 muertos",
    "lugar": "San Vicente y Manta, Manabí",
    "pais": "Ecuador",
    "inicio": "2026-12-18",
@@ -11112,10 +11114,10 @@
     "r": 60
    },
    "impacto": null,
-   "muertes": 12,
+   "muertes": 22,
    "afectados": null,
    "evacuados": null,
-   "texto": "Las lluvias del viernes 18 de diciembre causaron crecidas repentinas y deslizamientos en Manabí: al menos 12 muertos, nueve en San Vicente y tres en Manta, y varios desaparecidos. En Manta cayeron más de 150 mm en seis horas; las evacuaciones siguieron el sábado con apoyo militar. Al 21 de diciembre, Al Jazeera informó 19 muertos por las inundaciones de Manabí contando el aluvión del 5 de diciembre en San Vicente, un desaparecido y 55 personas rescatadas en helicóptero; San Vicente fue declarada zona de desastre.",
+   "texto": "Las lluvias del viernes 18 de diciembre causaron crecidas repentinas y deslizamientos en Manabí. Al 20, los rescatistas habían recuperado 19 cuerpos en San Vicente (AP) y en Manta murieron tres personas; queda un desaparecido. En Manta cayeron más de 150 mm en seis horas. San Vicente fue declarada zona de desastre y 55 personas fueron rescatadas en helicóptero. Ecuador cuenta 307.746 afectados en el país desde la declaración de emergencia nacional del 13 de diciembre.",
    "intensidad": {
     "nivel": null,
     "medida": "Más de 150 mm en seis horas en Manta",
@@ -11156,6 +11158,131 @@
     {
      "t": "Al Jazeera, 21-dic-2026",
      "u": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino"
+    },
+    {
+     "t": "Latin Times (AP), 22-dic-2026",
+     "u": "https://latintimes.com/ecuador-san-vicente-floods-19-dead-603194"
+    }
+   ]
+  },
+  {
+   "id": "afr-bd1",
+   "tipo": "deslizamiento",
+   "titulo": "Deslizamientos en Mont-Ngafula, Kinshasa: al menos 20 muertos",
+   "lugar": "Mont-Ngafula, Kinshasa",
+   "pais": "República Democrática del Congo",
+   "inicio": "2026-12-20",
+   "fin": "2026-12-21",
+   "origen": "ambos",
+   "gdacs": [
+    {
+     "t": "FL",
+     "id": 1104329,
+     "a": "verde"
+    }
+   ],
+   "geom": {
+    "t": "punto",
+    "c": [
+     15.27,
+     -4.45
+    ]
+   },
+   "impacto": null,
+   "muertes": 20,
+   "afectados": null,
+   "evacuados": null,
+   "texto": "Las lluvias de la noche del 20 al 21 de diciembre provocaron deslizamientos en siete barrios de la comuna de Mont-Ngafula, en el oeste de Kinshasa: al menos 20 muertos, entre ellos ocho chicos. El barrio más afectado fue Matadi-Kibala, donde 15 viviendas fueron arrastradas; los rescatistas seguían buscando entre los escombros el 21.",
+   "intensidad": {
+    "nivel": null,
+    "medida": "",
+    "ref": "",
+    "fuente": null
+   },
+   "danos": {
+    "usd": null,
+    "rango": null,
+    "tipo": null,
+    "fuente": null,
+    "texto": "15 viviendas arrastradas en Matadi-Kibala; GDACS registra 15 edificios dañados. Sin balance total."
+   },
+   "efectos": {
+    "corto": [
+     {
+      "cat": "vivienda",
+      "t": "15 viviendas arrastradas en Matadi-Kibala; búsqueda de víctimas entre los escombros."
+     }
+    ],
+    "mediano": [],
+    "largo": []
+   },
+   "criterio": "muertes",
+   "fuentes": [
+    {
+     "t": "Rio Times (ACP y Actualite.cd), 21 dic",
+     "u": "https://www.riotimesonline.com/kinshasa-landslides-kill-at-least-20/"
+    },
+    {
+     "t": "GDACS, alerta verde",
+     "u": "https://www.gdacs.org/report.aspx?eventid=1104329&eventtype=FL"
+    }
+   ]
+  },
+  {
+   "id": "nam-bd1",
+   "tipo": "nieve",
+   "titulo": "Tormenta invernal en el noroeste de EE.UU.: más de 500.000 usuarios sin luz",
+   "lugar": "Washington, Oregón y norte de California",
+   "pais": "EE.UU.",
+   "inicio": "2026-12-20",
+   "fin": null,
+   "origen": "noticias",
+   "gdacs": [],
+   "geom": {
+    "t": "area",
+    "c": [
+     -122.3,
+     46.5
+    ],
+    "r": 400
+   },
+   "impacto": null,
+   "muertes": null,
+   "afectados": 500000,
+   "evacuados": null,
+   "texto": "Una tormenta invernal con nieve intensa, viento fuerte y suelos saturados dejó a más de 500.000 usuarios sin luz en Washington, Oregón y el norte de California la noche del 20 de diciembre. Cayeron varios pies de nieve en las Cascadas y hubo ráfagas cercanas a 160 km/h en Mammoth Mountain.",
+   "intensidad": {
+    "nivel": null,
+    "medida": "Ráfagas cercanas a 160 km/h en Mammoth Mountain",
+    "ref": "Sin comparación con lo normal publicada",
+    "fuente": 0
+   },
+   "danos": {
+    "usd": null,
+    "rango": null,
+    "tipo": null,
+    "fuente": null,
+    "texto": "Árboles caídos y vehículos atascados; sin cifra de daños."
+   },
+   "efectos": {
+    "corto": [
+     {
+      "cat": "servicios",
+      "t": "Más de 500.000 usuarios sin luz."
+     },
+     {
+      "cat": "transporte",
+      "t": "Cientos de vuelos cancelados y una parada temporal en el aeropuerto de Seattle-Tacoma; cortada la I-405 hacia el sur en Tukwila."
+     }
+    ],
+    "mediano": [],
+    "largo": []
+   },
+   "criterio": "afectados",
+   "fuentes": [
+    {
+     "t": "ABC News, 21 dic",
+     "u": "https://abcnews.com/US/winter-storm-brings-travel-chaos-pacific-northwest-set/story?id=139086740"
     }
    ]
   }
