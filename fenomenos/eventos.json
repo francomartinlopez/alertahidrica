@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-23",
- "desde": "2026-09-24",
+ "actualizado": "2026-12-24",
+ "desde": "2026-09-25",
  "nota": "Fenómenos meteorológicos y climáticos anómalos con al menos un muerto, 1.000 afectados o evacuados, una emergencia declarada, una alerta naranja o roja de GDACS, un récord confirmado o una intensidad física muy inusual o extrema respecto de lo normal del lugar. No se asume relación con El Niño. Áreas y trayectorias aproximadas.",
  "comparacion": {
   "ventana": "22 de septiembre a 21 de diciembre",
@@ -142,7 +142,7 @@
     "90": "capas/anom_temp_90.png"
    }
   },
-  "hasta": "2026-12-21",
+  "hasta": "2026-12-22",
   "nota": "Datos: NOAA CPC (análisis diario con estaciones, grilla de 0,5°, solo sobre tierra). Normal: 1991-2020. En zonas con pocas estaciones, como gran parte de África, el dato es menos confiable."
  },
  "revisados": {
@@ -201,7 +201,8 @@
    1104220,
    1104325,
    1104326,
-   1104329
+   1104329,
+   1104324
   ]
  },
  "eventos": [
@@ -1391,9 +1392,9 @@
     ],
     "r": 280
    },
-   "muertes": 85,
-   "afectados": 197038,
-   "texto": "Casi tres meses de lluvia desbordaron ríos en la costa. Según la Secretaría Nacional de Gestión de Riesgos, desde el 29 de agosto hubo 1.716 eventos en las 24 provincias (60% inundaciones y 17% deslizamientos) y 102.187 personas afectadas al 19 de noviembre; el corte del 17 contaba 14 muertos. La OPS registraba al 13 de noviembre 20.312 viviendas afectadas y 93 destruidas. Al 27 de noviembre, la Secretaría de Gestión de Riesgos suma más de 121.000 afectados o damnificados en casi tres meses y la prensa internacional informa 34 muertos; en Manta se desbordaron dos ríos y hubo inundaciones en Machala, Daule, Durán y Samborondón, con un puente caído en Los Ríos. El informe N° 114 de la Secretaría Nacional de Gestión de Riesgos (corte al 29 de noviembre) suma **35 muertos, 23 heridos y 135.865 afectados o damnificados**, 2.323 eventos en las 24 provincias, 36.056 viviendas afectadas y 130 destruidas; en el aeropuerto de Guayaquil cayeron 529,5 mm en noviembre hasta el 27, contra un promedio mensual de 22,2 mm. El 5 y 6 de diciembre, un aluvión en San Vicente (Manabí) dejó cinco muertos y unas 9.300 personas afectadas, y un deslizamiento en Nuevo Israel (Santo Domingo) mató a cinco niños de una familia. El informe N° 129 de la Secretaría Nacional de Gestión de Riesgos (6 de diciembre) suma 46 muertos, 178.979 afectados o damnificados y 2.767 eventos desde el 29 de agosto; en San Vicente la prensa cuenta al menos siete muertos y el balance oficial, cuatro. Al 8 de diciembre la Secretaría Nacional de Gestión de Riesgos suma **47 muertos, 74 heridos y 180.026 afectados**, 207 viviendas destruidas, 51.456 afectadas y 30 ríos desbordados; las provincias con más afectados son Guayas (50.412), Esmeraldas (35.347), Los Ríos (35.040) y Manabí (19.896). Al 10 de diciembre la Secretaría Nacional de Gestión de Riesgos suma **55 muertos, 88.073 damnificados y 197.038 afectados** desde el 29 de agosto, 56.424 viviendas dañadas, 221 destruidas y 67 puentes afectados. Al 20 de diciembre la agencia de gestión de riesgos suma **al menos 74 muertos**, 17 desaparecidos y unas 142.000 personas afectadas desde agosto; el país está en estado de emergencia nacional por 90 días. Al 21 de diciembre, la agencia nacional de riesgos suma al menos 85 muertos desde fines de agosto.",
+   "muertes": 88,
+   "afectados": 310000,
+   "texto": "Casi tres meses de lluvia desbordaron ríos en la costa. Según la Secretaría Nacional de Gestión de Riesgos, desde el 29 de agosto hubo 1.716 eventos en las 24 provincias (60% inundaciones y 17% deslizamientos) y 102.187 personas afectadas al 19 de noviembre; el corte del 17 contaba 14 muertos. La OPS registraba al 13 de noviembre 20.312 viviendas afectadas y 93 destruidas. Al 27 de noviembre, la Secretaría de Gestión de Riesgos suma más de 121.000 afectados o damnificados en casi tres meses y la prensa internacional informa 34 muertos; en Manta se desbordaron dos ríos y hubo inundaciones en Machala, Daule, Durán y Samborondón, con un puente caído en Los Ríos. El informe N° 114 de la Secretaría Nacional de Gestión de Riesgos (corte al 29 de noviembre) suma **35 muertos, 23 heridos y 135.865 afectados o damnificados**, 2.323 eventos en las 24 provincias, 36.056 viviendas afectadas y 130 destruidas; en el aeropuerto de Guayaquil cayeron 529,5 mm en noviembre hasta el 27, contra un promedio mensual de 22,2 mm. El 5 y 6 de diciembre, un aluvión en San Vicente (Manabí) dejó cinco muertos y unas 9.300 personas afectadas, y un deslizamiento en Nuevo Israel (Santo Domingo) mató a cinco niños de una familia. El informe N° 129 de la Secretaría Nacional de Gestión de Riesgos (6 de diciembre) suma 46 muertos, 178.979 afectados o damnificados y 2.767 eventos desde el 29 de agosto; en San Vicente la prensa cuenta al menos siete muertos y el balance oficial, cuatro. Al 8 de diciembre la Secretaría Nacional de Gestión de Riesgos suma **47 muertos, 74 heridos y 180.026 afectados**, 207 viviendas destruidas, 51.456 afectadas y 30 ríos desbordados; las provincias con más afectados son Guayas (50.412), Esmeraldas (35.347), Los Ríos (35.040) y Manabí (19.896). Al 10 de diciembre la Secretaría Nacional de Gestión de Riesgos suma **55 muertos, 88.073 damnificados y 197.038 afectados** desde el 29 de agosto, 56.424 viviendas dañadas, 221 destruidas y 67 puentes afectados. Al 20 de diciembre la agencia de gestión de riesgos suma **al menos 74 muertos**, 17 desaparecidos y unas 142.000 personas afectadas desde agosto; el país está en estado de emergencia nacional por 90 días. Al 21 de diciembre, la agencia nacional de riesgos suma al menos 85 muertos desde fines de agosto. El informe de la Secretaría Nacional de Gestión de Riesgos del 22 de diciembre suma 88 muertos, más de 310.000 afectados (150.383 damnificados) y 80.174 viviendas afectadas desde el 29 de noviembre; Manabí concentra 34 muertos.",
    "danos": {
     "texto": "56.424 viviendas con daños y 221 destruidas y 67 puentes afectados (SNGR, 10 de diciembre); más de 10.490 ha de cultivos perdidas (corte del 29 de noviembre); pérdidas agrícolas de USD 60,8 millones según el balance difundido el 27 de octubre.",
     "usd": 60.8,
@@ -1556,6 +1557,10 @@
     {
      "t": "Al Jazeera, 21-dic-2026",
      "u": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino"
+    },
+    {
+     "t": "El Comercio, 22-dic-2026",
+     "u": "https://www.elcomercio.com/actualidad/ecuador/el-nino-deja-86-muertos-y-mas-de-310-000-afectados-lluvias-ecuador/"
     }
    ],
    "impacto": null,
@@ -1794,8 +1799,8 @@
     ],
     "r": 230
    },
-   "muertes": 1,
-   "texto": "Unas 4.200 familias evacuadas en cuatro departamentos en octubre según la Secretaría de Emergencia Nacional, y un muerto en Ciudad del Este. En diciembre crece el río Paraguay: el viernes 11 llegó a 6,08 m en Asunción, con subas de unos 20 cm por día; la Municipalidad cuenta unas 4.000 familias afectadas y 65 refugios, y la intendenta estima que podrían superar las 20.000 si el río sigue subiendo. Puerto Antequera había igualado el 6 su máximo histórico (6,30 m). El 19 de diciembre Paraguay declaró la emergencia climática; desde el 21 se cierra el paso Puerto José Falcón–Clorinda porque el agua cubrió el área de control. Al 19 de diciembre el río Paraguay marcaba 8,07 m en Asunción y se prevé 8,90 m hacia el 27; la prensa cuenta 21 muertos en Asunción desde el comienzo de los temporales y un puente caído entre Concepción y Amambay dejó sin conexión terrestre a Pedro Juan Caballero.",
+   "muertes": 25,
+   "texto": "Unas 4.200 familias evacuadas en cuatro departamentos en octubre según la Secretaría de Emergencia Nacional, y un muerto en Ciudad del Este. En diciembre crece el río Paraguay: el viernes 11 llegó a 6,08 m en Asunción, con subas de unos 20 cm por día; la Municipalidad cuenta unas 4.000 familias afectadas y 65 refugios, y la intendenta estima que podrían superar las 20.000 si el río sigue subiendo. Puerto Antequera había igualado el 6 su máximo histórico (6,30 m). El 19 de diciembre Paraguay declaró la emergencia climática; desde el 21 se cierra el paso Puerto José Falcón–Clorinda porque el agua cubrió el área de control. Al 19 de diciembre el río Paraguay marcaba 8,07 m en Asunción y se prevé 8,90 m hacia el 27; la prensa cuenta 21 muertos en Asunción desde el comienzo de los temporales y un puente caído entre Concepción y Amambay dejó sin conexión terrestre a Pedro Juan Caballero. Al 22 de diciembre el río marcaba 8,68 m en Asunción, la tercera marca registrada (récord: 9,01 m en 1983), y 9,30 m en Concepción, declarada zona de desastre; la Secretaría de Emergencia Nacional cuenta 25 muertos y unas 41.000 familias (unas 160.000 personas) afectadas. El 23 de diciembre el gobierno decretó la catástrofe climática por 120 días.",
    "efectos": {
     "corto": [
      {
@@ -1851,10 +1856,18 @@
     {
      "t": "La Nación, 19-dic-2026",
      "u": "https://www.lanacion.com.ar/el-mundo/el-nino-golpea-a-america-del-sur-con-lluvias-e-inundaciones-que-dejan-decenas-de-muertos-y-miles-de-nid19122026/"
+    },
+    {
+     "t": "La Nación, 22-dic-2026",
+     "u": "https://lanacion.com.ar/el-mundo/emergencia-en-paraguay-las-inundaciones-dejan-25-muertos-y-el-rio-amenaza-con-superar-su-record-nid22122026"
+    },
+    {
+     "t": "Al Jazeera, 23-dic-2026",
+     "u": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays"
     }
    ],
    "impacto": null,
-   "afectados": null,
+   "afectados": 160000,
    "evacuados": null,
    "danos": {
     "usd": null,
@@ -1895,8 +1908,8 @@
     "r": 330
    },
    "muertes": 3,
-   "evacuados": 9767,
-   "texto": "El 19 de diciembre el Paraná llegó a 7,80 m en Corrientes (evacuación: 7,00 m), máximo del año, y a 8,80 m en Itatí; el INA prevé 8,38 m en Corrientes el 29. El río Paraguay pasó la evacuación en Formosa (8,56 m; cota 8,30 m) y marcó 8,39 m en Puerto Pilcomayo, 2,39 m sobre esa cota; el Iguazú llegó a 31,70 m en Puerto Iguazú. Nueve puertos están sobre la cota de evacuación. Hay unas 9.800 personas evacuadas o autoevacuadas, sobre todo en Formosa (más de 2.000 familias, unas 5.000 personas según la prensa), Chaco (1.956) y Corrientes (1.552). Entre el 18 y el 19 llovieron más de 200 mm en el norte de Formosa. Murieron tres trabajadores rurales que trasladaban hacienda. El 20 de diciembre Prefectura midió 7,95 m en Corrientes, 8,91 m en Itatí, 8,78 m en Formosa, 8,66 m en Puerto Pilcomayo y 32,80 m en Puerto Iguazú, todos sobre la evacuación; Chaco suma 1.947 evacuados (parte oficial).",
+   "evacuados": 11200,
+   "texto": "El 19 de diciembre el Paraná llegó a 7,80 m en Corrientes (evacuación: 7,00 m), máximo del año, y a 8,80 m en Itatí; el INA prevé 8,38 m en Corrientes el 29. El río Paraguay pasó la evacuación en Formosa (8,56 m; cota 8,30 m) y marcó 8,39 m en Puerto Pilcomayo, 2,39 m sobre esa cota; el Iguazú llegó a 31,70 m en Puerto Iguazú. Nueve puertos están sobre la cota de evacuación. Hay unas 9.800 personas evacuadas o autoevacuadas, sobre todo en Formosa (más de 2.000 familias, unas 5.000 personas según la prensa), Chaco (1.956) y Corrientes (1.552). Entre el 18 y el 19 llovieron más de 200 mm en el norte de Formosa. Murieron tres trabajadores rurales que trasladaban hacienda. El 20 de diciembre Prefectura midió 7,95 m en Corrientes, 8,91 m en Itatí, 8,78 m en Formosa, 8,66 m en Puerto Pilcomayo y 32,80 m en Puerto Iguazú, todos sobre la evacuación; Chaco suma 1.947 evacuados (parte oficial). El 23 de diciembre Prefectura midió 9,54 m en Formosa, 9,13 m en Puerto Pilcomayo, 8,96 m en Itatí, 8,13 m en Corrientes (a 26 cm del récord de 1998) y 5,91 m en Goya; 11 puertos están sobre la evacuación y hay unas 11.200 personas desplazadas, sobre todo en Formosa, Corrientes y Chaco.",
    "danos": {
     "texto": "Sin estimación publicada. El Senasa registra unos 147.500 bovinos y bubalinos evacuados desde agosto en cinco provincias.",
     "usd": null,
@@ -2055,6 +2068,14 @@
     {
      "t": "La Nación (SMN), 19 dic",
      "u": "https://www.lanacion.com.ar/sociedad/hay-alerta-roja-naranja-y-amarilla-por-tormentas-para-este-sabado-19-de-diciembre-las-provincias-nid19122026/"
+    },
+    {
+     "t": "Agrofy (Prefectura), 23-dic-2026",
+     "u": "https://news.agrofy.com.ar/altura-de-los-rios/rio-parana"
+    },
+    {
+     "t": "Diario Época, 24-dic-2026",
+     "u": "https://www.diarioepoca.com/1398352-el-rio-parana-continua-creciendo-pero-a-un-ritmo-desacelerado"
     }
    ],
    "impacto": null,
@@ -2073,10 +2094,10 @@
     }
    ],
    "intensidad": {
-    "nivel": 1,
-    "medida": "Paraná sobre el nivel de evacuación en Itatí, Isla del Cerrito, Corrientes, Barranqueras y Reconquista",
-    "ref": "nivel de evacuación de los puertos; crecida importante",
-    "fuente": null
+    "nivel": 2,
+    "medida": "Paraná en 8,96 m en Itatí y 8,13 m en Corrientes (23 de diciembre); río Paraguay en 9,54 m en Formosa",
+    "ref": "Itatí sobre la marca de 1998; Corrientes a 26 cm de su récord de 1998 (8,39 m): la mayor crecida en décadas",
+    "fuente": 31
    }
   },
   {
@@ -11235,7 +11256,7 @@
    "lugar": "Washington, Oregón y norte de California",
    "pais": "EE.UU.",
    "inicio": "2026-12-20",
-   "fin": null,
+   "fin": "2026-12-21",
    "origen": "noticias",
    "gdacs": [],
    "geom": {
@@ -11283,6 +11304,243 @@
     {
      "t": "ABC News, 21 dic",
      "u": "https://abcnews.com/US/winter-storm-brings-travel-chaos-pacific-northwest-set/story?id=139086740"
+    }
+   ]
+  },
+  {
+   "origen": "noticias",
+   "gdacs": [],
+   "impacto": null,
+   "muertes": 23,
+   "afectados": null,
+   "evacuados": null,
+   "intensidad": {
+    "nivel": null,
+    "medida": "",
+    "ref": "",
+    "fuente": null
+   },
+   "danos": {
+    "usd": null,
+    "rango": null,
+    "tipo": null,
+    "fuente": null,
+    "texto": "Unos 2,4 km de la carretera Interoceánica Sur afectados y vehículos sepultados."
+   },
+   "efectos": {
+    "corto": [
+     {
+      "cat": "transporte",
+      "t": "Interrumpida la carretera Interoceánica Sur en San Gabán."
+     }
+    ],
+    "mediano": [],
+    "largo": []
+   },
+   "id": "sam-bf1",
+   "tipo": "deslizamiento",
+   "titulo": "Huaico en San Gabán, Puno: 23 muertos",
+   "lugar": "Thiuni, San Gabán (Carabaya), Puno",
+   "pais": "Perú",
+   "inicio": "2026-12-21",
+   "fin": "2026-12-21",
+   "geom": {
+    "t": "punto",
+    "c": [
+     -70.4,
+     -13.43
+    ]
+   },
+   "texto": "Un huaico sepultó la noche del 21 de diciembre un tramo de unos 2,4 km de la carretera Interoceánica Sur en Thiuni (San Gabán, Puno), con ómnibus atrapados. El ministro de Transportes confirmó 23 muertos (18 adultos y 5 menores); las cifras de heridos difieren según la fuente.",
+   "criterio": "muertes",
+   "fuentes": [
+    {
+     "t": "Expreso, 22-dic-2026",
+     "u": "https://www.expreso.com.pe/actualidad/gobierno-da-desgarradora-actualizacion-de-fallecidos-tras-huaico-en-puno-esto-preciso-ministro-marco-vinelli-san-gaban-carabaya-noticia/1341677/"
+    },
+    {
+     "t": "El Litoral, 22-dic-2026",
+     "u": "https://www.ellitoral.com/internacionales/peru-sangaban-puno-huaico-elnino-carreterainteroceanicadelsur-coen-thiuni-deslizamiento-huancavelica_0_4xKRu3GnAV.html"
+    }
+   ]
+  },
+  {
+   "origen": "ambos",
+   "gdacs": [
+    {
+     "t": "FL",
+     "id": 1104324,
+     "a": "verde"
+    }
+   ],
+   "impacto": null,
+   "muertes": 6,
+   "afectados": null,
+   "evacuados": null,
+   "intensidad": {
+    "nivel": null,
+    "medida": "",
+    "ref": "",
+    "fuente": null
+   },
+   "danos": {
+    "usd": null,
+    "rango": null,
+    "tipo": null,
+    "fuente": null,
+    "texto": "GDACS registra 850 hogares afectados en el departamento de La Paz y viviendas destruidas en Sorata; alerta verde de GDACS (impacto bajo según su modelo)."
+   },
+   "efectos": {
+    "corto": [
+     {
+      "cat": "vivienda",
+      "t": "Más de 450 familias afectadas."
+     }
+    ],
+    "mediano": [],
+    "largo": []
+   },
+   "id": "sam-bf2",
+   "tipo": "inundacion",
+   "titulo": "Riadas en el norte de La Paz: seis muertos",
+   "lugar": "Sorata, Tipuani, Mapiri y La Asunta (La Paz)",
+   "pais": "Bolivia",
+   "inicio": "2026-12-15",
+   "fin": null,
+   "geom": {
+    "t": "area",
+    "c": [
+     -68.4,
+     -15.6
+    ],
+    "r": 80
+   },
+   "texto": "Riadas y mazamorras en el norte del departamento de La Paz dejaron seis muertos según el viceministro de Defensa Civil y más de 450 familias afectadas; en la mina San Lorenzo de Luriacani quedaron atrapados más de 30 mineros. El gobierno desplegó a las Fuerzas Armadas y activó la ayuda internacional.",
+   "criterio": "muertes",
+   "fuentes": [
+    {
+     "t": "GDACS, inundación en Bolivia, 15-23 dic",
+     "u": "https://www.gdacs.org/report.aspx?eventid=1104324&eventtype=FL"
+    },
+    {
+     "t": "eju.tv, 22-dic-2026",
+     "u": "https://eju.tv/2026/12/gobierno-activa-ayuda-internacional-tras-emergencia-por-riadas-en-la-paz/"
+    },
+    {
+     "t": "La República, 22-dic-2026",
+     "u": "https://larepublica.pe/mundo/2026/12/22/inundaciones-en-bolivia-dejan-seis-muertos-35-mineros-atrapados-y-450-familias-afectadas-825858"
+    }
+   ]
+  },
+  {
+   "origen": "noticias",
+   "gdacs": [],
+   "impacto": null,
+   "muertes": 4,
+   "afectados": null,
+   "evacuados": 430,
+   "intensidad": {
+    "nivel": null,
+    "medida": "",
+    "ref": "",
+    "fuente": null
+   },
+   "danos": {
+    "usd": null,
+    "rango": null,
+    "tipo": null,
+    "fuente": null,
+    "texto": ""
+   },
+   "efectos": {
+    "corto": [
+     {
+      "cat": "transporte",
+      "t": "Rutas bloqueadas en 40 puntos de Mato Grosso do Sul."
+     }
+    ],
+    "mediano": [],
+    "largo": []
+   },
+   "id": "sam-bf3",
+   "tipo": "deslizamiento",
+   "titulo": "Tormentas en San Pablo y Mato Grosso do Sul: cuatro muertos",
+   "lugar": "Franco da Rocha (San Pablo) y Dourados (Mato Grosso do Sul)",
+   "pais": "Brasil",
+   "inicio": "2026-12-23",
+   "fin": null,
+   "geom": {
+    "t": "area",
+    "c": [
+     -50.8,
+     -22.8
+    ],
+    "r": 400
+   },
+   "texto": "Un deslizamiento en Franco da Rocha (San Pablo) en la madrugada del 23 de diciembre dejó dos muertos y un desaparecido; en Mato Grosso do Sul, cerca de Dourados y Fátima do Sul, hubo dos muertos, más de 430 desplazados y rutas cortadas en 40 puntos. INMET mantiene alertas por tormentas en 13 estados.",
+   "criterio": "muertes",
+   "fuentes": [
+    {
+     "t": "The Rio Times, 23-dic-2026",
+     "u": "https://www.riotimesonline.com/brazil-storm-alerts-13-states-floods-landslide-christmas"
+    }
+   ]
+  },
+  {
+   "origen": "noticias",
+   "gdacs": [],
+   "impacto": null,
+   "muertes": null,
+   "afectados": 11000,
+   "evacuados": null,
+   "intensidad": {
+    "nivel": 1,
+    "medida": "Avisos oficiales de ola de calor en cinco estados",
+    "ref": "Ola de calor oficial de la Oficina de Meteorología",
+    "fuente": 0
+   },
+   "danos": {
+    "usd": null,
+    "rango": null,
+    "tipo": null,
+    "fuente": null,
+    "texto": ""
+   },
+   "efectos": {
+    "corto": [
+     {
+      "cat": "servicios",
+      "t": "Unos 11.000 usuarios sin luz por cortes preventivos en la península de Eyre."
+     }
+    ],
+    "mediano": [],
+    "largo": []
+   },
+   "id": "oce-bf1",
+   "tipo": "calor",
+   "titulo": "Ola de calor y riesgo catastrófico de incendios en el sur de Australia",
+   "lugar": "Victoria, Australia Meridional y Tasmania",
+   "pais": "Australia",
+   "inicio": "2026-12-21",
+   "fin": null,
+   "geom": {
+    "t": "area",
+    "c": [
+     140.0,
+     -36.5
+    ],
+    "r": 700
+   },
+   "texto": "La Oficina de Meteorología emitió avisos de ola de calor en cinco estados, con pronósticos de 41 °C en Melbourne y 40 °C en Adelaida, y peligro de incendio catastrófico en las penínsulas de Eyre y Yorke. Unos 11.000 usuarios de la península de Eyre quedaron sin luz por cortes preventivos y hubo avisos de evacuación inmediata en Dereel (Victoria), la isla Flinders (Tasmania) y Riverland (Australia Meridional).",
+   "criterio": "afectados",
+   "fuentes": [
+    {
+     "t": "The New Daily, 22-dic-2026",
+     "u": "https://www.thenewdaily.com.au/news/2026/12/22/fires-flare-in-heatwave"
+    },
+    {
+     "t": "China Daily HK (Xinhua), 21-dic-2026",
+     "u": "https://www.chinadailyhk.com/article/644585"
     }
    ]
   }
