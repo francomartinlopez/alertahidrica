@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-24",
- "desde": "2026-09-25",
+ "actualizado": "2026-12-25",
+ "desde": "2026-09-26",
  "nota": "Fenómenos meteorológicos y climáticos anómalos con al menos un muerto, 1.000 afectados o evacuados, una emergencia declarada, una alerta naranja o roja de GDACS, un récord confirmado o una intensidad física muy inusual o extrema respecto de lo normal del lugar. No se asume relación con El Niño. Áreas y trayectorias aproximadas.",
  "comparacion": {
   "ventana": "22 de septiembre a 21 de diciembre",
@@ -142,7 +142,7 @@
     "90": "capas/anom_temp_90.png"
    }
   },
-  "hasta": "2026-12-22",
+  "hasta": "2026-12-23",
   "nota": "Datos: NOAA CPC (análisis diario con estaciones, grilla de 0,5°, solo sobre tierra). Normal: 1991-2020. En zonas con pocas estaciones, como gran parte de África, el dato es menos confiable."
  },
  "revisados": {
@@ -1799,8 +1799,8 @@
     ],
     "r": 230
    },
-   "muertes": 25,
-   "texto": "Unas 4.200 familias evacuadas en cuatro departamentos en octubre según la Secretaría de Emergencia Nacional, y un muerto en Ciudad del Este. En diciembre crece el río Paraguay: el viernes 11 llegó a 6,08 m en Asunción, con subas de unos 20 cm por día; la Municipalidad cuenta unas 4.000 familias afectadas y 65 refugios, y la intendenta estima que podrían superar las 20.000 si el río sigue subiendo. Puerto Antequera había igualado el 6 su máximo histórico (6,30 m). El 19 de diciembre Paraguay declaró la emergencia climática; desde el 21 se cierra el paso Puerto José Falcón–Clorinda porque el agua cubrió el área de control. Al 19 de diciembre el río Paraguay marcaba 8,07 m en Asunción y se prevé 8,90 m hacia el 27; la prensa cuenta 21 muertos en Asunción desde el comienzo de los temporales y un puente caído entre Concepción y Amambay dejó sin conexión terrestre a Pedro Juan Caballero. Al 22 de diciembre el río marcaba 8,68 m en Asunción, la tercera marca registrada (récord: 9,01 m en 1983), y 9,30 m en Concepción, declarada zona de desastre; la Secretaría de Emergencia Nacional cuenta 25 muertos y unas 41.000 familias (unas 160.000 personas) afectadas. El 23 de diciembre el gobierno decretó la catástrofe climática por 120 días.",
+   "muertes": 26,
+   "texto": "Unas 4.200 familias evacuadas en cuatro departamentos en octubre según la Secretaría de Emergencia Nacional, y un muerto en Ciudad del Este. En diciembre crece el río Paraguay: el viernes 11 llegó a 6,08 m en Asunción, con subas de unos 20 cm por día; la Municipalidad cuenta unas 4.000 familias afectadas y 65 refugios, y la intendenta estima que podrían superar las 20.000 si el río sigue subiendo. Puerto Antequera había igualado el 6 su máximo histórico (6,30 m). El 19 de diciembre Paraguay declaró la emergencia climática; desde el 21 se cierra el paso Puerto José Falcón–Clorinda porque el agua cubrió el área de control. Al 19 de diciembre el río Paraguay marcaba 8,07 m en Asunción y se prevé 8,90 m hacia el 27; la prensa cuenta 21 muertos en Asunción desde el comienzo de los temporales y un puente caído entre Concepción y Amambay dejó sin conexión terrestre a Pedro Juan Caballero. Al 22 de diciembre el río marcaba 8,68 m en Asunción, la tercera marca registrada (récord: 9,01 m en 1983), y 9,30 m en Concepción, declarada zona de desastre; la Secretaría de Emergencia Nacional cuenta 25 muertos y unas 41.000 familias (unas 160.000 personas) afectadas. El 23 de diciembre el gobierno decretó la catástrofe climática por 120 días. El 23 de diciembre el río marcó 8,82 m en Asunción y superó la marca de 1905 (8,80 m), segunda del registro detrás de 1983 (9,01 m); la prensa cuenta al menos 26 muertos y unas 42.000 familias damnificadas, con 11.777 familias en 161 refugios de Asunción.",
    "efectos": {
     "corto": [
      {
@@ -1864,6 +1864,10 @@
     {
      "t": "Al Jazeera, 23-dic-2026",
      "u": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays"
+    },
+    {
+     "t": "Conclusión, 23-dic-2026",
+     "u": "https://www.conclusion.com.ar/internacionales/paraguay-declaro-catastrofe-climatica-en-todo-el-pais-hay-miles-de-familias-desplazadas-y-el-rio-paraguay-supero-un-record-historico-de-mas-de-120-anos/12/2026/"
     }
    ],
    "impacto": null,
@@ -1886,9 +1890,9 @@
    ],
    "intensidad": {
     "nivel": 3,
-    "medida": "río Paraguay en 6,30 m en Puerto Antequera (6 de diciembre)",
-    "ref": "Iguala el máximo histórico de la serie de Meteorología e Hidrología",
-    "fuente": 5
+    "medida": "8,82 m en Asunción (23 dic), segunda marca desde 1904",
+    "ref": "Récord de 9,01 m (1983) y 8,80 m (1905) en Asunción",
+    "fuente": 13
    }
   },
   {
@@ -1908,8 +1912,8 @@
     "r": 330
    },
    "muertes": 3,
-   "evacuados": 11200,
-   "texto": "El 19 de diciembre el Paraná llegó a 7,80 m en Corrientes (evacuación: 7,00 m), máximo del año, y a 8,80 m en Itatí; el INA prevé 8,38 m en Corrientes el 29. El río Paraguay pasó la evacuación en Formosa (8,56 m; cota 8,30 m) y marcó 8,39 m en Puerto Pilcomayo, 2,39 m sobre esa cota; el Iguazú llegó a 31,70 m en Puerto Iguazú. Nueve puertos están sobre la cota de evacuación. Hay unas 9.800 personas evacuadas o autoevacuadas, sobre todo en Formosa (más de 2.000 familias, unas 5.000 personas según la prensa), Chaco (1.956) y Corrientes (1.552). Entre el 18 y el 19 llovieron más de 200 mm en el norte de Formosa. Murieron tres trabajadores rurales que trasladaban hacienda. El 20 de diciembre Prefectura midió 7,95 m en Corrientes, 8,91 m en Itatí, 8,78 m en Formosa, 8,66 m en Puerto Pilcomayo y 32,80 m en Puerto Iguazú, todos sobre la evacuación; Chaco suma 1.947 evacuados (parte oficial). El 23 de diciembre Prefectura midió 9,54 m en Formosa, 9,13 m en Puerto Pilcomayo, 8,96 m en Itatí, 8,13 m en Corrientes (a 26 cm del récord de 1998) y 5,91 m en Goya; 11 puertos están sobre la evacuación y hay unas 11.200 personas desplazadas, sobre todo en Formosa, Corrientes y Chaco.",
+   "evacuados": 9900,
+   "texto": "El 19 de diciembre el Paraná llegó a 7,80 m en Corrientes (evacuación: 7,00 m), máximo del año, y a 8,80 m en Itatí; el INA prevé 8,38 m en Corrientes el 29. El río Paraguay pasó la evacuación en Formosa (8,56 m; cota 8,30 m) y marcó 8,39 m en Puerto Pilcomayo, 2,39 m sobre esa cota; el Iguazú llegó a 31,70 m en Puerto Iguazú. Nueve puertos están sobre la cota de evacuación. Hay unas 9.800 personas evacuadas o autoevacuadas, sobre todo en Formosa (más de 2.000 familias, unas 5.000 personas según la prensa), Chaco (1.956) y Corrientes (1.552). Entre el 18 y el 19 llovieron más de 200 mm en el norte de Formosa. Murieron tres trabajadores rurales que trasladaban hacienda. El 20 de diciembre Prefectura midió 7,95 m en Corrientes, 8,91 m en Itatí, 8,78 m en Formosa, 8,66 m en Puerto Pilcomayo y 32,80 m en Puerto Iguazú, todos sobre la evacuación; Chaco suma 1.947 evacuados (parte oficial). El 23 de diciembre Prefectura midió 9,54 m en Formosa, 9,13 m en Puerto Pilcomayo, 8,96 m en Itatí, 8,13 m en Corrientes (a 26 cm del récord de 1998) y 5,91 m en Goya; 11 puertos están sobre la evacuación y hay unas 11.200 personas desplazadas, sobre todo en Formosa, Corrientes y Chaco. El 24 de diciembre el río Paraguay llegó a 9,24 m en Puerto Pilcomayo, por encima de la máxima altura media diaria registrada por el INA (9,22 m, mayo de 1983), y a 9,76 m en Formosa; el Paraná se estacionó en 8,13 m en Corrientes. Siguen unas 9.900 personas desplazadas.",
    "danos": {
     "texto": "Sin estimación publicada. El Senasa registra unos 147.500 bovinos y bubalinos evacuados desde agosto en cinco provincias.",
     "usd": null,
@@ -2076,6 +2080,10 @@
     {
      "t": "Diario Época, 24-dic-2026",
      "u": "https://www.diarioepoca.com/1398352-el-rio-parana-continua-creciendo-pero-a-un-ritmo-desacelerado"
+    },
+    {
+     "t": "Perfil, 24-dic-2026",
+     "u": "https://www.perfil.com/sociedad/el-rio-paraguay-llego-a-los-923-metros-en-puerto-pilcomayo-y-alcanzo-una-marca-historica-despues-de-100-anos-aJ1wJ1r7egei"
     }
    ],
    "impacto": null,
@@ -2094,10 +2102,10 @@
     }
    ],
    "intensidad": {
-    "nivel": 2,
-    "medida": "Paraná en 8,96 m en Itatí y 8,13 m en Corrientes (23 de diciembre); río Paraguay en 9,54 m en Formosa",
-    "ref": "Itatí sobre la marca de 1998; Corrientes a 26 cm de su récord de 1998 (8,39 m): la mayor crecida en décadas",
-    "fuente": 31
+    "nivel": 3,
+    "medida": "Río Paraguay en 9,24 m en Puerto Pilcomayo (24 dic)",
+    "ref": "Máxima media diaria del INA: 9,22 m (mayo de 1983), serie desde 1910",
+    "fuente": 33
    }
   },
   {
@@ -3033,60 +3041,6 @@
     {
      "t": "GDACS, alerta verde",
      "u": "https://www.gdacs.org/report.aspx?eventid=1104226&eventtype=FL"
-    }
-   ],
-   "impacto": null,
-   "afectados": null,
-   "evacuados": null,
-   "efectos": {
-    "corto": [],
-    "mediano": [],
-    "largo": []
-   },
-   "intensidad": {
-    "nivel": null,
-    "medida": "",
-    "ref": "",
-    "fuente": null
-   }
-  },
-  {
-   "id": "afr-012",
-   "tipo": "inundacion",
-   "titulo": "Crecidas en Jufra y Jabal al Gharbi",
-   "lugar": "Jufra y Jabal al Gharbi",
-   "pais": "Libia",
-   "inicio": "2026-09-23",
-   "fin": "2026-09-25",
-   "origen": "gdacs",
-   "gdacs": [
-    {
-     "t": "FL",
-     "id": 1104195,
-     "a": "verde"
-    }
-   ],
-   "geom": {
-    "t": "punto",
-    "c": [
-     16.0,
-     29.1
-    ]
-   },
-   "muertes": 3,
-   "texto": "GDACS registra tres muertos en Jufra y dos desaparecidos en Jabal al Gharbi.",
-   "danos": {
-    "texto": "Cifras de la recopilación automática de prensa de GDACS; pueden ser parciales.",
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null
-   },
-   "criterio": "muertes",
-   "fuentes": [
-    {
-     "t": "GDACS, alerta verde",
-     "u": "https://www.gdacs.org/report.aspx?eventid=1104195&eventtype=FL"
     }
    ],
    "impacto": null,
