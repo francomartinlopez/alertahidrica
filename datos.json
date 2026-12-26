@@ -1,22 +1,23 @@
 {
  "meta": {
   "titulo": "Súper Niño 2026-27 en Argentina",
-  "actualizado": "2026-12-25",
-  "actualizado_texto": "25 de diciembre de 2026",
+  "actualizado": "2026-12-26",
+  "actualizado_texto": "26 de diciembre de 2026",
   "proxima": "Se actualiza todos los días por la mañana.",
   "autor": "Franco Martín López",
-  "version": 75,
+  "version": 76,
   "cambios": [
-   "Lecturas del 24 (Agrofy/Prefectura; Barranqueras de Copernicus.com.ar): Puerto Pilcomayo 9,24 m, sobre la máxima media diaria del INA (9,22 m, mayo de 1983); Formosa (Puerto Formosa) 9,76; Itatí 8,86; Isla del Cerrito 8,90; Corrientes 8,13 estacionado; Barranqueras 7,91; Goya 6,11; Reconquista 5,81; La Paz 6,08; Santa Fe 5,50; Paraná 5,42; Rosario 4,95; Victoria 5,15; Uruguay: Santo Tomé 6,69, Paso de los Libres 7,47 (sale de alerta), Concordia 10,76, C. del Uruguay 5,10.",
-   "Proyecciones del INA del 22 dic (vía Agrofy) reemplazan las anteriores en Corrientes (8,35 el 29; 7,82 el 5 ene), Goya, La Paz, Santa Fe, Paraná y Rosario (4,99 el 29; 5,15 el 5 ene).",
-   "Temporal de Nochebuena: tornado en el norte de Córdoba (Rayo Cortado, Villa de María del Río Seco; más de 30 postes caídos), granizo y calles anegadas en Tucumán y Salta. SMN viernes 25: roja por calor en Salta, Jujuy, Chaco y Santiago del Estero (La Nación).",
-   "Evacuados sin balance nuevo (~9.900); Clorinda: informe municipal de 1.213 familias. OPeNDAP de NOAA PSL sigue caído: nino34.json sin dato nuevo. Sin NMME, ENFEN nuevo, rindes, fase ni cambios de escenarios o niveles de rubros."
+   "Lecturas del 25 (A24 y Diario Republica con Prefectura; El Litoral; ReconquistaHoy): Puerto Pilcomayo 9,32 m (9,35 m a las 15), Formosa 9,86, Itatí 8,83, Corrientes 8,15, Puerto Iguazú 32,30, Santa Fe 5,61 (9 cm debajo de la evacuación), Reconquista 6,08. El resto sigue con lecturas del 24 (Agrofy sin actualizar por Navidad).",
+   "Proyecciones: INA (vía A24) prevé que el río Paraguay supere los 10 m en Formosa desde el domingo 27 y más de 10,50 m hacia fin de año; INA (vía ReconquistaHoy) 6,40 m en Reconquista hacia el 6 de enero.",
+   "Chaco: parte del Comité Provincial de Emergencia con 2.839 evacuados y autoevacuados (766 hogares) y 1.628 aislados (1.568 en Puerto Vilelas); Clorinda 1.278 familias. Total propio ~10.500; Cruz Roja habla de más de 16.500 evacuados y autoevacuados.",
+   "Temporales: Nochebuena en Salta (Rosario de Lerma, Cafayate, La Merced) y tormenta del 25 en Traslasierra (Mina Clavero, una herida); unos 180 mm en Viale. SMN sábado 26: roja por tormentas en Tucumán, Salta y Jujuy y roja por calor en Salta, Jujuy, Chaco y Santiago del Estero.",
+   "OPeNDAP de NOAA PSL sigue caído: nino34.json sin dato nuevo. Sin NMME, ENFEN nuevo, rindes, fase ni cambios de escenarios o niveles de rubros. Fenómenos: Kinshasa sube a 115 muertos; entran Indonesia (Riau y Sumatra Occidental) y el temporal de Navidad en EE.UU."
   ]
  },
  "alerta": {
   "nivel": "rojo",
-  "titular": "El río Paraguay superó en Puerto Pilcomayo la marca de 1983, con 9,24 m, y llegó a 9,76 m en Formosa, mientras el Paraná se estacionó en 8,13 m en Corrientes",
-  "bajada": "Este viernes 25 de diciembre, con las lecturas del jueves 24, **el río Paraguay llegó a 9,24 m en Puerto Pilcomayo y superó la máxima altura media diaria que registra el INA (9,22 m, mayo de 1983)**, y marcó **9,76 m en Formosa**, 1,46 m sobre la evacuación; el INA prevé que siga subiendo y **sigue cerrado el paso Clorinda–Puerto José Falcón**. **El Paraná se estacionó en 8,13 m en Corrientes, a 26 cm del récord de 1998**, con **8,86 m en Itatí**, **8,90 m en Isla del Cerrito** y **7,91 m en Barranqueras**; aguas abajo siguió subiendo, con **Goya en 6,11 m** y **Reconquista en 5,81 m**: son **11 puertos sobre la evacuación**. El INA (22 dic) prevé **8,35 m en Corrientes el 29** y una bajada a 7,82 m hacia el 5 de enero. **Santa Fe sigue en alerta (5,50 m)**, La Paz en 6,08 m y Rosario en 4,95 m, a 5 cm de la alerta; en el Uruguay, Paso de los Libres salió de la alerta (7,47 m) y Concordia sube (10,76 m). Hay unos **9.900 desplazados** en la reconstrucción propia, sin balances nuevos: **Formosa unos 4.250** (en Clorinda, 1.213 familias evacuadas según el municipio), **Corrientes 2.660**, **Chaco 2.253**, Santa Fe unas 550, Entre Ríos unas 186 y Misiones 23. Hay **nueve muertes** desde el inicio del evento. En Nochebuena **un tornado arrasó campos en el norte de Córdoba** (Rayo Cortado y Villa de María del Río Seco, con más de 30 postes caídos) y hubo **granizo y calles anegadas en Tucumán y Salta**. Para Navidad rige **alerta roja por calor extremo en Salta, Jujuy, Chaco y Santiago del Estero**, naranja por calor en Formosa, Santa Fe, Corrientes y Tucumán, naranja por viento en la cordillera de Chubut y Río Negro y **amarilla por tormentas en 11 provincias**. **No hay emergencia nacional declarada.**"
+  "titular": "El río Paraguay sigue subiendo sobre la marca de 1983, con 9,35 m en Puerto Pilcomayo y 9,86 m en Formosa, y el SMN pone en alerta roja por tormentas a Tucumán, Salta y Jujuy",
+  "bajada": "Este sábado 26 de diciembre, con las lecturas del viernes 25, **el río Paraguay llegó a 9,32 m en Puerto Pilcomayo a las 9 y a 9,35 m a la tarde**, más de 10 cm sobre la máxima media diaria que registra el INA (9,22 m, mayo de 1983), y a **9,86 m en Formosa**, 1,56 m sobre la evacuación; **el INA prevé que pase los 10 m desde el domingo y los 10,50 m hacia fin de año**. En Clorinda hay **1.278 familias evacuadas** y **sigue cerrado el paso a Puerto José Falcón**. **El Paraná marcó 8,15 m en Corrientes, a 24 cm del récord de 1998**, y 8,83 m en Itatí; aguas abajo sigue subiendo: **Reconquista llegó a 6,08 m** y **Santa Fe a 5,61 m, a 9 cm de la evacuación**. Son **11 puertos sobre la evacuación**; Rosario sigue en 4,95 m, a 5 cm de la alerta, y el Iguazú empieza a bajar (32,30 m). **Chaco eleva a 2.839 los evacuados y autoevacuados**, con **1.628 personas aisladas en Puerto Vilelas** y alrededores: en la reconstrucción propia hay **unos 10.500 desplazados** (Formosa unos 4.250, Corrientes 2.660, Chaco 2.839, Santa Fe unas 550, Entre Ríos unas 186 y Misiones 23), y Cruz Roja habla de más de 16.500. Hay **nueve muertes** desde el inicio del evento. En Navidad hubo **unos 180 mm en Viale** (Entre Ríos) y una tormenta con granizo en Traslasierra que dejó una herida; en Nochebuena el temporal voló techos en Rosario de Lerma (Salta). Para hoy rige **alerta roja por tormentas en Tucumán, Salta y Jujuy** (100 a 150 mm), **roja por calor en Salta, Jujuy, Chaco y Santiago del Estero**, naranja por tormentas en Santa Fe, Entre Ríos y Corrientes y amarilla por viento en diez provincias. **No hay emergencia nacional declarada.**"
  },
  "kpis": [
   {
@@ -31,11 +32,11 @@
   {
    "id": "evac",
    "label": "Evacuados y autoevacuados",
-   "valor": "~9.900",
+   "valor": "~10.500",
    "unidad": "personas",
-   "detalle": "**Chaco 2.253** (parte oficial del 22: 623 hogares; Resistencia pidió el 23 evacuar de urgencia a quienes viven fuera de las defensas), **Corrientes 2.660** (Defensa Civil; Paso de la Patria tiene unas 670 familias desplazadas, Itatí 679 afectados y la capital unos 980 autoevacuados), **Formosa sin balance oficial**: el Comando de Emergencia contaba el 23 unas 1.168 familias evacuadas en Clorinda y un informe municipal del 24 habla de 1.213 y el intendente estima unas 4.000 personas, más unas 250 en Herradura (se toman **unas 4.250**, antes se estimaban 5.000). **Unas 550 en Santa Fe** (la capital asiste a 335), unas 186 en Entre Ríos y **23 que siguen asistidas en Misiones** (el pico fue de 523). EFE cuenta más de 9.000 en todo el país. Reconstrucción propia: no hay balance oficial. [Ver evacuados](#evacuados)",
+   "detalle": "**Chaco 2.839** (Comité Provincial de Emergencia, 25 dic: 766 hogares, y 1.628 personas aisladas, 1.568 en Puerto Vilelas), **Corrientes 2.660** (Defensa Civil; Paso de la Patria tiene unas 670 familias desplazadas, Itatí 679 afectados y la capital unos 980 autoevacuados), **Formosa sin balance oficial**: el municipio de Clorinda cuenta **1.278 familias evacuadas** y el intendente estimaba unas 4.000 personas, más unas 250 en Herradura (se toman **unas 4.250**). **Unas 550 en Santa Fe** (la capital aloja 329 en sus centros), unas 186 en Entre Ríos y **23 que siguen asistidas en Misiones** (el pico fue de 523). **Cruz Roja Argentina habla de más de 16.500 evacuados y autoevacuados y 27.900 damnificados**. Reconstrucción propia: no hay balance oficial. [Ver evacuados](#evacuados)",
    "tono": "critico",
-   "fuente": "[ANR, 24 dic](https://www.anroca.com.ar/noticias/2026/12/24/238628-inundaciones-en-el-litoral-miles-de-familias-pasaran-las-fiestas-fuera-de-sus-casas) · [Canal 26, 23 dic](https://www.canal26.com/clima/2026/12/23/el-supernino-golpea-a-formosa-y-chaco-mas-de-3000-personas-pasaran-la-navidad-lejos-de-sus-casas-por-las-inundaciones/) · [NEA Hoy, 23 dic](https://neahoy.com/2026/12/23/crecida-del-rio-parana-en-corrientes-hay-2-660-evacuados-y-paso-de-la-patria-prepara-una-salida-alternativa/) · [NEA Hoy, 23 dic](https://neahoy.com/2026/12/23/crecida-del-parana-resistencia-pidio-evacuar-de-urgencia-a-las-familias-que-viven-fuera-de-las-defensas/) · [Infobae, 23 dic](https://www.infobae.com/sociedad/2026/12/23/siguen-los-operativos-por-las-inundaciones-que-golpean-al-litoral-hay-miles-de-evacuados-y-crece-la-preocupacion/) · [Infobae (EFE), 23 dic](https://www.infobae.com/america/agencias/2026/12/23/mas-de-9000-personas-evacuadas-por-inundaciones-en-argentina-en-visperas-de-la-navidad/)"
+   "fuente": "[Diario Republica vía Examedia, 25 dic](https://www.examedia.com.ar/portada/post/88497259) · [A24, 25 dic](https://a24.com/actualidad/alerta-la-crecida-del-rio-paraguay-formosa-supero-un-record-historico-y-hay-mas-familias-evacuadas-n1629608) · [ANR, 24 dic](https://www.anroca.com.ar/noticias/2026/12/24/238628-inundaciones-en-el-litoral-miles-de-familias-pasaran-las-fiestas-fuera-de-sus-casas) · [Canal 26, 23 dic](https://www.canal26.com/clima/2026/12/23/el-supernino-golpea-a-formosa-y-chaco-mas-de-3000-personas-pasaran-la-navidad-lejos-de-sus-casas-por-las-inundaciones/) · [NEA Hoy, 23 dic](https://neahoy.com/2026/12/23/crecida-del-rio-parana-en-corrientes-hay-2-660-evacuados-y-paso-de-la-patria-prepara-una-salida-alternativa/) · [NEA Hoy, 23 dic](https://neahoy.com/2026/12/23/crecida-del-parana-resistencia-pidio-evacuar-de-urgencia-a-las-familias-que-viven-fuera-de-las-defensas/) · [Infobae, 23 dic](https://www.infobae.com/sociedad/2026/12/23/siguen-los-operativos-por-las-inundaciones-que-golpean-al-litoral-hay-miles-de-evacuados-y-crece-la-preocupacion/) · [Infobae (EFE), 23 dic](https://www.infobae.com/america/agencias/2026/12/23/mas-de-9000-personas-evacuadas-por-inundaciones-en-argentina-en-visperas-de-la-navidad/)"
   },
   {
    "id": "muertes",
@@ -51,9 +52,9 @@
    "label": "Puertos sobre evacuación",
    "valor": "11",
    "unidad": "",
-   "detalle": "Con las lecturas del 24: **Itatí (8,86 m), Isla del Cerrito (8,90 m), Corrientes (8,13 m, a 26 cm del récord de 1998), Barranqueras (7,91 m), Goya (6,11 m), Reconquista (5,81 m), Paraná (5,42 m), Victoria (5,15 m), Puerto Iguazú (33,00 m), Puerto Pilcomayo (9,24 m, sobre la marca de 1983) y Formosa (9,76 m)**. El INA (22 dic) prevé **8,35 m en Corrientes el 29** y 8,40 m en Barranqueras. La Paz (6,08 m) y **Santa Fe (5,50 m)** están en alerta; Rosario llegó a 4,95 m. En el Uruguay, Paso de los Libres salió de la alerta (7,47 m) y Concordia sube a 10,76 m. [Ver ríos](#rios)",
+   "detalle": "Con las últimas lecturas (25 dic donde hay dato; el resto, 24 dic): **Itatí (8,83 m), Isla del Cerrito (8,90 m), Corrientes (8,15 m, a 24 cm del récord de 1998), Barranqueras (7,91 m), Goya (6,11 m), Reconquista (6,08 m), Paraná (5,42 m), Victoria (5,15 m), Puerto Iguazú (32,30 m, empieza a bajar), Puerto Pilcomayo (9,32 m, sobre la marca de 1983) y Formosa (9,86 m)**. El INA prevé que **el Paraguay pase los 10 m en Formosa desde el domingo 27** y **8,35 m en Corrientes el 29**. **Santa Fe (5,61 m) está a 9 cm de la evacuación** y La Paz (6,08 m) en alerta; Rosario llegó a 4,95 m. En el Uruguay, Concordia sube a 10,76 m. [Ver ríos](#rios)",
    "tono": "alerta",
-   "fuente": "[Agrofy (Prefectura), 24 dic](https://news.agrofy.com.ar/altura-de-los-rios) · [Agrofy (INA), 24 dic](https://news.agrofy.com.ar/altura-de-los-rios/rio-parana) · [Copernicus.com.ar (Prefectura), 24 dic](https://copernicus.com.ar/rio/barranqueras) · [Perfil, 24 dic](https://www.perfil.com/sociedad/el-rio-paraguay-llego-a-los-923-metros-en-puerto-pilcomayo-y-alcanzo-una-marca-historica-despues-de-100-anos-aJ1wJ1r7egei)"
+   "fuente": "[A24 (Prefectura e INA), 25 dic](https://a24.com/actualidad/alerta-la-crecida-del-rio-paraguay-formosa-supero-un-record-historico-y-hay-mas-familias-evacuadas-n1629608) · [El Litoral, 25 dic](https://www.ellitoral.com/informacion-general/rioparana-santafe-alertamarillo-riosalado-puertodesantafe-crecida_0_aPMXJB5LXo.html) · [ReconquistaHoy, 26 dic](https://reconquistahoy.com/94924-el-rio-parana-llego-a-los-6-metros-en-puerto-reconquista-y-sigue-avanzando-sobre-los-sectores-mas-bajos) · [Agrofy (Prefectura), 24 dic](https://news.agrofy.com.ar/altura-de-los-rios) · [Agrofy (INA), 24 dic](https://news.agrofy.com.ar/altura-de-los-rios/rio-parana) · [Copernicus.com.ar (Prefectura), 24 dic](https://copernicus.com.ar/rio/barranqueras) · [Perfil, 24 dic](https://www.perfil.com/sociedad/el-rio-paraguay-llego-a-los-923-metros-en-puerto-pilcomayo-y-alcanzo-una-marca-historica-despues-de-100-anos-aJ1wJ1r7egei)"
   },
   {
    "id": "emerg",
@@ -93,6 +94,76 @@
   }
  ],
  "hoy": [
+  {
+   "fecha": "26 dic",
+   "f": "2026-12-26",
+   "lugar": "Tucumán, Salta y Jujuy",
+   "prov": "Tucumán",
+   "tipo": "tormenta",
+   "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-roja-y-naranja-por-calor-extremo-y-tormentas-para-este-sabado-26-de-diciembre-las-nid26122026/",
+   "fuente": "La Nación (SMN), 26 dic",
+   "texto": "**El SMN emitió alerta roja por tormentas para Tucumán, Salta y Jujuy** este sábado, con 100 a 150 mm y posibles acumulados mayores, y **mantiene la roja por calor extremo en Salta, Jujuy, Chaco y Santiago del Estero** (hasta 39 °C). Hay naranja por tormentas en Santiago del Estero, Santa Fe, Entre Ríos y Corrientes, con 70 a 180 mm y ráfagas de más de 100 km/h."
+  },
+  {
+   "fecha": "25 dic",
+   "f": "2026-12-25",
+   "lugar": "Puerto Pilcomayo, Clorinda y Formosa",
+   "prov": "Formosa",
+   "tipo": "rio",
+   "url": "https://a24.com/actualidad/alerta-la-crecida-del-rio-paraguay-formosa-supero-un-record-historico-y-hay-mas-familias-evacuadas-n1629608",
+   "fuente": "A24 (Prefectura e INA), 25 dic",
+   "texto": "**El río Paraguay siguió subiendo: 9,32 m en Puerto Pilcomayo a las 9 y 9,35 m a las 15**, más de 10 cm sobre la marca de 1983, y **9,86 m en Formosa**. **El INA prevé que pase los 10 m desde el domingo y los 10,50 m hacia fin de año.** En Clorinda hay **1.278 familias evacuadas** según el municipio, que pidió a los vecinos dejar sus casas en forma preventiva; sigue cerrado el puente a Puerto José Falcón."
+  },
+  {
+   "fecha": "25 dic",
+   "f": "2026-12-25",
+   "lugar": "Puerto Vilelas, Barranqueras y Gran Resistencia",
+   "prov": "Chaco",
+   "tipo": "evacuacion",
+   "url": "https://www.examedia.com.ar/portada/post/88497259",
+   "fuente": "Diario Republica vía Examedia (Comité Provincial de Emergencia), 25 dic",
+   "texto": "**El Comité Provincial de Emergencia de Chaco eleva a 2.839 los evacuados y autoevacuados** (766 hogares) y cuenta **1.628 personas aisladas, 1.568 de ellas en Puerto Vilelas**. Cruz Roja Argentina estima más de 27.900 damnificados y más de 16.500 evacuados y autoevacuados en el Litoral."
+  },
+  {
+   "fecha": "25 dic",
+   "f": "2026-12-25",
+   "lugar": "Santa Fe y Reconquista",
+   "prov": "Santa Fe",
+   "tipo": "rio",
+   "url": "https://www.ellitoral.com/informacion-general/rioparana-santafe-alertamarillo-riosalado-puertodesantafe-crecida_0_aPMXJB5LXo.html",
+   "fuente": "El Litoral y ReconquistaHoy (Prefectura), 25 y 26 dic",
+   "texto": "**El Paraná llegó a 5,61 m en Santa Fe**, 9 cm debajo de la evacuación, con 329 personas alojadas en los centros de Alto Verde y Colastiné Sur; **en Reconquista marcó 6,08 m a la medianoche** y el INA prevé unos 6,40 m hacia el 6 de enero."
+  },
+  {
+   "fecha": "25 dic",
+   "f": "2026-12-25",
+   "lugar": "Mina Clavero y Villa Cura Brochero (Traslasierra)",
+   "prov": "Córdoba",
+   "tipo": "tormenta",
+   "url": "https://www.cadena3.com/noticia/sociedad/fuerte-tormenta-en-traslasierra-cayeron-arboles-postes-y-una-mujer-resulto-herida_625032",
+   "fuente": "Cadena 3, 25 dic",
+   "texto": "**Tormenta con ráfagas intensas y granizo en Traslasierra** la noche de Navidad: árboles y postes caídos en Mina Clavero, Villa Cura Brochero y Panaholma; **una mujer de 30 años resultó herida** en Mina Clavero."
+  },
+  {
+   "fecha": "25 dic",
+   "f": "2026-12-25",
+   "lugar": "Viale",
+   "prov": "Entre Ríos",
+   "tipo": "lluvia",
+   "url": "https://www.examedia.com.ar/portada/post/88497259",
+   "fuente": "Diario Republica vía Examedia, 25 dic",
+   "texto": "**Cayeron unos 180 mm en Viale** y la crecida del arroyo Teodoro Ríos obligó a cortar un acceso a la ciudad. El SMN mantiene alertas naranja por tormentas en gran parte de Entre Ríos para el sábado."
+  },
+  {
+   "fecha": "24 dic",
+   "f": "2026-12-24",
+   "lugar": "Rosario de Lerma, Cafayate y La Merced",
+   "prov": "Salta",
+   "tipo": "tormenta",
+   "url": "https://www.cadena365.com/index.php/el-temporal-de-nochebuena-dejo-viviendas-inundadas-arboles-caidos-y-graves-danos-en-distintas-localidades-de-salta/",
+   "fuente": "Cadena 365, 25 dic",
+   "texto": "**El temporal de Nochebuena en Salta** voló techos y tiró árboles y postes en Rosario de Lerma, inundó viviendas en Cafayate, dejó granizo en La Merced y ráfagas de hasta 70 km/h en la capital, con cortes de luz; el río Pulares creció en El Carril. No hay balance oficial."
+  },
   {
    "fecha": "24 dic",
    "f": "2026-12-24",
@@ -532,7 +603,9 @@
    "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-roja-naranja-y-amarilla-por-tormentas-para-este-sabado-19-de-diciembre-las-provincias-nid19122026/",
    "fuente": "La Nación (SMN), 19 dic",
    "texto": "**Alerta roja por tormentas en Misiones (sur y centro), Corrientes, Chaco y Formosa**: 100 a 180 mm, cerca de 200 mm en el este de Formosa, ráfagas de hasta 100 km/h y granizo. Naranja en Córdoba, San Luis y La Pampa; amarilla en siete provincias."
-  },
+  }
+ ],
+ "eventos_previos": [
   {
    "fecha": "18 dic",
    "f": "2026-12-18",
@@ -582,9 +655,7 @@
    "url": "https://copernicus.com.ar/rio",
    "fuente": "Copernicus (Prefectura), 18 dic",
    "texto": "**El Iguazú subió 1,50 m en un día, a 31,20 m**, 3,20 m sobre la evacuación; Itaipú vierte entre 14.000 y 17.000 m³/s y espera un ingreso de más de 31.000 m³/s."
-  }
- ],
- "eventos_previos": [
+  },
   {
    "fecha": "17 dic",
    "f": "2026-12-17",
@@ -4744,12 +4815,12 @@
   {
    "puerto": "Itatí",
    "rio": "Paraná",
-   "altura": 8.86,
-   "fecha": "24 dic",
+   "altura": 8.83,
+   "fecha": "25 dic",
    "alerta": 6.8,
    "evac": 7.5,
    "estado": "evacuacion",
-   "lectura": "**8,86 m el 24 dic** (-10 cm). Baja de a poco desde el máximo del 22 (8,98 m), todavía sobre la marca de 1998. [Agrofy (Prefectura), 24 dic](https://news.agrofy.com.ar/altura-de-los-rios)",
+   "lectura": "**8,83 m el 25 dic** (-3 cm). Sigue bajando de a poco desde el máximo del 22 (8,98 m), todavía sobre la marca de 1998. [A24 (Prefectura), 25 dic](https://a24.com/actualidad/alerta-la-crecida-del-rio-paraguay-formosa-supero-un-record-historico-y-hay-mas-familias-evacuadas-n1629608)",
    "lon": -58.24,
    "lat": -27.27,
    "hist": [
@@ -5000,6 +5071,10 @@
     [
      "2026-12-24",
      8.86
+    ],
+    [
+     "2026-12-25",
+     8.83
     ]
    ],
    "proy": []
@@ -5122,14 +5197,14 @@
   {
    "puerto": "Corrientes",
    "rio": "Paraná",
-   "altura": 8.13,
-   "fecha": "24 dic",
+   "altura": 8.15,
+   "fecha": "25 dic",
    "alerta": 6.5,
    "evac": 7.0,
    "record": 8.65,
    "record_txt": "Récord 1983: 8,65 m; 1998: 8,38 m",
    "estado": "evacuacion",
-   "lectura": "**8,13 m el 24 dic** (sin cambios). **Estacionado a 26 cm del récord de 1998 (8,39 m).** El INA (22 dic) prevé 8,35 m el 29 (rango 7,90 a 8,50) y 7,82 m el 5 de enero. [Agrofy (Prefectura e INA), 24 dic](https://news.agrofy.com.ar/altura-de-los-rios/rio-parana)",
+   "lectura": "**8,15 m el 25 dic** (+2 cm). **A 24 cm del récord de 1998 (8,39 m).** El INA (22 dic) prevé 8,35 m el 29 (rango 7,90 a 8,50) y 7,82 m el 5 de enero. [A24 (Prefectura), 25 dic](https://a24.com/actualidad/alerta-la-crecida-del-rio-paraguay-formosa-supero-un-record-historico-y-hay-mas-familias-evacuadas-n1629608) · [Agrofy (INA), 24 dic](https://news.agrofy.com.ar/altura-de-los-rios/rio-parana)",
    "lon": -58.83,
    "lat": -27.47,
    "hist": [
@@ -5388,6 +5463,10 @@
     [
      "2026-12-24",
      8.13
+    ],
+    [
+     "2026-12-25",
+     8.15
     ]
    ],
    "proy": [
@@ -5940,12 +6019,12 @@
   {
    "puerto": "Reconquista",
    "rio": "Paraná",
-   "altura": 5.81,
-   "fecha": "24 dic",
+   "altura": 6.08,
+   "fecha": "25 dic",
    "alerta": 5.1,
    "evac": 5.3,
    "estado": "evacuacion",
-   "lectura": "**5,81 m el 24 dic** (+6 cm). 51 cm sobre la evacuación. [Agrofy (Prefectura), 24 dic](https://news.agrofy.com.ar/altura-de-los-rios)",
+   "lectura": "**6,08 m el 25 dic a la medianoche** (+27 cm). 78 cm sobre la evacuación; Puerto Chipá está bajo agua. El INA prevé unos **6,40 m hacia el 6 de enero**. [ReconquistaHoy (Prefectura e INA), 26 dic](https://reconquistahoy.com/94924-el-rio-parana-llego-a-los-6-metros-en-puerto-reconquista-y-sigue-avanzando-sobre-los-sectores-mas-bajos)",
    "lon": -59.65,
    "lat": -29.15,
    "hist": [
@@ -6184,9 +6263,18 @@
     [
      "2026-12-24",
      5.81
+    ],
+    [
+     "2026-12-25",
+     6.08
     ]
    ],
-   "proy": []
+   "proy": [
+    [
+     "2027-01-06",
+     6.4
+    ]
+   ]
   },
   {
    "puerto": "La Paz",
@@ -6403,12 +6491,12 @@
   {
    "puerto": "Santa Fe",
    "rio": "Paraná",
-   "altura": 5.5,
-   "fecha": "24 dic",
+   "altura": 5.61,
+   "fecha": "25 dic",
    "alerta": 5.3,
    "evac": 5.7,
    "estado": "alerta",
-   "lectura": "**5,50 m el 24 dic** (+6 cm). 20 cm debajo de la evacuación (5,70 m); el INA (22 dic) prevé 5,63 m el 29 y 6,01 m el 5 de enero. [Agrofy (Prefectura e INA), 24 dic](https://news.agrofy.com.ar/altura-de-los-rios/rio-parana)",
+   "lectura": "**5,61 m el 25 dic** (+11 cm; Prefectura). **9 cm debajo de la evacuación (5,70 m)**; el río Salado marca 4,01 m en Recreo y sube. El INA (22 dic) prevé 5,63 m el 29 y 6,01 m el 5 de enero. [El Litoral (Prefectura), 25 dic](https://www.ellitoral.com/informacion-general/rioparana-santafe-alertamarillo-riosalado-puertodesantafe-crecida_0_aPMXJB5LXo.html) · [Agrofy (INA), 24 dic](https://news.agrofy.com.ar/altura-de-los-rios/rio-parana)",
    "lon": -60.7,
    "lat": -31.63,
    "hist": [
@@ -6651,6 +6739,10 @@
     [
      "2026-12-24",
      5.5
+    ],
+    [
+     "2026-12-25",
+     5.61
     ]
    ],
    "proy": [
@@ -8222,12 +8314,12 @@
   {
    "puerto": "Puerto Iguazú",
    "rio": "Iguazú",
-   "altura": 33.0,
-   "fecha": "24 dic",
+   "altura": 32.3,
+   "fecha": "25 dic",
    "alerta": 25.0,
    "evac": 28.0,
    "estado": "evacuacion",
-   "lectura": "**33,00 m el 24 dic** (sin cambios). Estacionado. [Agrofy (Prefectura), 24 dic](https://news.agrofy.com.ar/altura-de-los-rios)",
+   "lectura": "**32,30 m el 25 dic** (-70 cm). Empieza a bajar, todavía 4,30 m sobre la evacuación (28 m). [A24 (Prefectura), 25 dic](https://a24.com/actualidad/alerta-la-crecida-del-rio-paraguay-formosa-supero-un-record-historico-y-hay-mas-familias-evacuadas-n1629608)",
    "lon": -54.57,
    "lat": -25.6,
    "hist": [
@@ -8478,6 +8570,10 @@
     [
      "2026-12-24",
      33.0
+    ],
+    [
+     "2026-12-25",
+     32.3
     ]
    ],
    "proy": []
@@ -8485,12 +8581,12 @@
   {
    "puerto": "Puerto Pilcomayo",
    "rio": "Paraguay",
-   "altura": 9.24,
-   "fecha": "24 dic",
+   "altura": 9.32,
+   "fecha": "25 dic",
    "alerta": 5.35,
    "evac": 6.0,
    "estado": "evacuacion",
-   "lectura": "**9,24 m el 24 dic** (+11 cm). **Superó la máxima altura media diaria registrada por el INA (9,22 m, mayo de 1983; serie desde 1910).** Prefectura informó 9,23 m en la mañana. 3,24 m sobre la evacuación; el INA prevé que siga subiendo. [Agrofy (Prefectura), 24 dic](https://news.agrofy.com.ar/altura-de-los-rios) · [Perfil, 24 dic](https://www.perfil.com/sociedad/el-rio-paraguay-llego-a-los-923-metros-en-puerto-pilcomayo-y-alcanzo-una-marca-historica-despues-de-100-anos-aJ1wJ1r7egei) · [Elonce, 24 dic](https://www.elonce.com/sociedad/el-rio-paraguay-alcanzo-los-9-23-metros-y-supero-la-marca-historica-de-1983.htm)",
+   "lectura": "**9,32 m el 25 dic a las 9** (+8 cm; Prefectura) y **9,35 m a las 15**, entre 10 y 13 cm sobre la máxima media diaria registrada por el INA (9,22 m, mayo de 1983; serie desde 1910). Sigue subiendo. [A24 (Prefectura), 25 dic](https://a24.com/actualidad/alerta-la-crecida-del-rio-paraguay-formosa-supero-un-record-historico-y-hay-mas-familias-evacuadas-n1629608) · [Diario Republica vía Examedia, 25 dic](https://www.examedia.com.ar/portada/post/88497259)",
    "lon": -57.65,
    "lat": -25.37,
    "hist": [
@@ -8657,6 +8753,10 @@
     [
      "2026-12-24",
      9.24
+    ],
+    [
+     "2026-12-25",
+     9.32
     ]
    ],
    "proy": []
@@ -8664,12 +8764,12 @@
   {
    "puerto": "Formosa",
    "rio": "Paraguay",
-   "altura": 9.76,
-   "fecha": "24 dic",
+   "altura": 9.86,
+   "fecha": "25 dic",
    "alerta": 7.8,
    "evac": 8.3,
    "estado": "evacuacion",
-   "lectura": "**9,76 m el 24 dic** (+22 cm). 1,46 m sobre la evacuación (8,30 m); ya superó los 9,50 m que el INA preveía para Nochebuena. [Agrofy (Prefectura), 24 dic](https://news.agrofy.com.ar/altura-de-los-rios) · [Elonce, 24 dic](https://www.elonce.com/sociedad/el-rio-paraguay-alcanzo-los-9-23-metros-y-supero-la-marca-historica-de-1983.htm)",
+   "lectura": "**9,86 m el 25 dic** (+10 cm). 1,56 m sobre la evacuación (8,30 m). **El INA prevé que supere los 10 m desde el domingo 27 y más de 10,50 m hacia fin de año**, con una incertidumbre de más de 30 cm. [A24 (Prefectura e INA), 25 dic](https://a24.com/actualidad/alerta-la-crecida-del-rio-paraguay-formosa-supero-un-record-historico-y-hay-mas-familias-evacuadas-n1629608)",
    "lon": -58.17,
    "lat": -26.18,
    "hist": [
@@ -8836,9 +8936,22 @@
     [
      "2026-12-24",
      9.76
+    ],
+    [
+     "2026-12-25",
+     9.86
     ]
    ],
-   "proy": []
+   "proy": [
+    [
+     "2026-12-27",
+     10.0
+    ],
+    [
+     "2026-12-31",
+     10.5
+    ]
+   ]
   }
  ],
  "rios_fuentes": "[Agrofy (Prefectura e INA), 15 dic](https://news.agrofy.com.ar/altura-de-los-rios) · [Perfil (Prefectura), 15 dic](https://www.perfil.com/clima/crecida-del-rio-parana-el-mapa-de-las-inundaciones-y-las-localidades-bajo-alerta-hoy-15-de-diciembre-a50-aRoFv3t40Yjd) · [Noticiero 9, 15 dic](https://www.noticiero9.com.ar/37352-el-parana-supero-la-cota-de-evacuacion-en-la-costa-chaquena) · [La Voz del Chaco, 15 dic](https://www.diariolavozdelchaco.com/2026/12/15/subieron-a-1-775-los-evacuados-en-chaco-y-el-parana-alcanzo-los-651-metros/) · [Saladillo Campo (INA), 16 dic](https://saladillocampo.com.ar/blog/2026/12/16/el-parana-supera-niveles-de-evacuacion-y-la-crecida-amenaza-a-la-ganaderia-del-litoral/) · [Agrofy (INA/Prefectura), 7 dic](https://news.agrofy.com.ar/altura-de-los-rios) · [Clorinda al Día, 7 dic](https://clorindaaldia.com/2026/12/07/registro-de-las-18-hs-del-lunes-marca-5-95-mts-la-altura-del-rio/) · [Algo Está Pasando (Prefectura), 7 dic](https://algoestapasando.com.ar/crecida-del-rio-paraguay-en-clorinda-unas-10-familias-ya-levantan-casillas-junto-a-la-ruta-y-el-municipio-preve-hasta-250-afectadas/) · [El Litoral, 7 dic](https://www.ellitoral.com/area-metropolitana/rioparana-puertodesantafe-altoverde-colastinesur-riosalado-techo-recreo-niveldealerta-prefecturanavalargentina_0_os297wsdWv.html) · [Reconquista Hoy, 7 dic](https://www.reconquistahoy.com/94318-la-creciente-del-parana-sigue-avanzando-y-este-lunes-el-rio-alcanzo-los-524-metros-en-reconquista) · [La Voz del Chaco, 7 dic](https://www.diariolavozdelchaco.com/2026/12/07/emergencia-hidrica-el-parana-bajo-a-616-metros-y-permanecen-1-695-evacuados-en-chaco/) · [Aire de Santa Fe (INA), 7 dic](https://www.airedesantafe.com.ar/santa-fe/el-rio-parana-salio-del-nivel-alerta-santa-fe-despues-casi-un-mes-pero-se-abre-otro-escenario-n679299) · [CIM-UNL (Prefectura), 3 dic](https://cim.fich.unl.edu.ar/rios/parana/alturas) · [Agrofy (INA/Prefectura), 3 dic](https://news.agrofy.com.ar/altura-de-los-rios) · [Diario TAG, 3 dic](https://www.diariotag.com/201073-el-parana-crece-en-corrientes-y-se-estaciona-en-barranqueras) · [Reconquista Hoy, 3 dic](https://www.reconquistahoy.com/94186-el-rio-parana-se-mantiene-este-jueves-en-513-metros-en-puerto-reconquista) · [El Litoral, 3 dic](https://www.ellitoral.com/area-metropolitana/rioparana-municipalidaddesantafe-colastinenorte-techo-crecida-puertodesantafe-altoverde-colastinesur_0_kojsm1rUYq.html) · [Examedia (Defensa Civil de Entre Ríos), 3 dic](https://www.examedia.com.ar/portada/post/88355713) · [Algo Está Pasando (INA), 3 dic](https://algoestapasando.com.ar/crecida-del-rio-paraguay-evacuaron-a-4-familias-en-puerto-pilcomayo-y-otras-200-podrian-ser-alcanzadas/) · [EBY, Alerta Hidrológico N° 01 de diciembre, 3 dic](https://www.eby.gov.py/alerta-hidrologico-n01-diciembre/) · [Agrofy (INA), 2 dic](https://news.agrofy.com.ar/altura-de-los-rios) · [Agrofy, pronóstico semanal del INA del 1 dic](https://news.agrofy.com.ar/altura-de-los-rios/rio-parana) · [Copernicus (Prefectura), 2 dic](https://copernicus.com.ar/rio) · [Agrofy (INA), 1 dic](https://news.agrofy.com.ar/altura-de-los-rios) · [INA, reporte del 1 dic](https://alerta.ina.gob.ar/a5/diario/pdf/reporte_diario_2026-12-01.pdf) · [LT9, 26 nov](https://www.lt9.com.ar/el-rio-parana-marco-574-metros-en-santa-fe-y-315-personas-estan-evacuadas/) · [Agrofy, alturas del 25 nov](https://news.agrofy.com.ar/altura-de-los-rios) · [Elonce (Yacyretá), 26 nov](https://www.elonce.com/sociedad/yacyreta-volvio-a-abrir-compuertas-y-emitio-una-alerta-hidrologica-por-la-crecida-del-parana.htm) · [UNO Santa Fe (INA), 24 nov](https://www.unosantafe.com.ar/santa-fe/el-ina-pronostico-que-el-rio-parana-bajara-los-proximos-dias-santa-fe-pero-seguira-encima-del-nivel-alerta-n10294049.html) · [Prefectura vía RíoAlert, 25 nov](https://rioalert.com.ar/rios/parana) · [RíoAlert, río Uruguay](https://rioalert.com.ar/rios/uruguay) · [RíoAlert, río Paraguay](https://rioalert.com.ar/rios/paraguay) · [RíoAlert, Iguazú](https://rioalert.com.ar/rios/iguazu) · [INA, reporte del 24 nov](https://alerta.ina.gob.ar/a5/diario/reporte_diario) · [INA, gráficos de pronóstico](https://alerta.ina.gob.ar/ina/08-PRONOSTICOS/graficos/rosario.png) · [Aire de Santa Fe, 25 nov](https://www.airedesantafe.com.ar/santa-fe/la-altura-del-rio-parana-santa-fe-como-evoluciona-la-crecida-este-miercoles-25-noviembre-n677984) · [La Capital, 24 nov](https://www.lacapital.com.ar/la-ciudad/el-rio-parana-dio-un-pequeno-respiro-rosario-y-cinco-centimetros-n10294038.html) · [Prefectura vía RíoAlert, 24 nov](https://rioalert.com.ar/rios/parana) · [RíoAlert, río Uruguay](https://rioalert.com.ar/rios/uruguay) · [RíoAlert, río Paraguay](https://rioalert.com.ar/rios/paraguay) · [RíoAlert, Iguazú](https://rioalert.com.ar/rios/iguazu) · [INA, reporte diario](https://alerta.ina.gob.ar/a5/diario/reporte_diario) · [Infobae, 23 nov](https://www.infobae.com/politica/2026/11/24/el-nino-santa-fe-y-parana-estan-en-situacion-de-evacuacion-y-rosario-se-acerca-al-nivel-de-alerta/) · [UNO Santa Fe, 23 nov](https://www.unosantafe.com.ar/santa-fe/el-rio-parana-sigue-bajando-santa-fe-llego-los-580-metros-y-continua-la-asistencia-298-personas-n10293722.html) · [INA, reporte diario](https://alerta.ina.gob.ar/a5/diario/reporte_diario) · [Elonce, 22 nov](https://www.elonce.com/sociedad/rio-parana-bajo-a-5-64-metros-y-sigue-en-evacuacion.htm) · [La Capital, 22 nov](https://www.lacapital.com.ar/la-ciudad/crecida-del-rio-parana-rosario-llego-este-domingo-solo-9-centimetros-del-nivel-alerta-n10293634.html) · [UNO Santa Fe, 22 nov](https://www.unosantafe.com.ar/santa-fe/el-rio-parana-3-centimetros-24-horas-santa-fe-son-298-los-evacuados-y-acondicionan-el-tercer-centro-asistencial-n10293649.html) · [Prefectura vía Copérnico, 22 nov](https://copernicus.com.ar/rio) · [Defensa Civil de Entre Ríos vía El Diario, 21 nov](https://eldiario.com.ar/2026/11/21/tormentas-en-entre-rios-defensa-civil-renovo-alerta-amarilla-en-13-departamentos) · [Rosario la Ciudad, 21 nov](https://rosariolaciudad.com.ar/crecida-del-rio-parana-en-santa-fe-localidades-en-alerta-y-evacuados/) · [El Litoral (Corrientes), 21 nov](https://www.ellitoral.com.ar/sociedad/2026-11-21-14-21-0-proyectan-una-nueva-crecida-de-los-rios-en-corrientes-como-seran-los-niveles-en-diciembre) · [Elonce, 19 nov](https://www.elonce.com/sociedad/crecida-del-rio-parana-nueve-puertos-siguen-en-evacuacion.htm) · [UNO Santa Fe, 18 nov](https://www.unosantafe.com.ar/santa-fe/el-parana-tendra-un-comportamiento-dispar-bajara-puertos-santafesinos-y-subira-corrientes-n10292818.html/amp) · [La Nación](https://www.lanacion.com.ar/sociedad/altura-de-los-rios-en-la-argentina-segun-prefectura-esta-es-la-situacion-en-el-parana-hoy-miercoles-nid21102026/) · [El Esquiú](https://www.elesquiu.com/nacionales/2026/10/22/crecida-de-los-rios-parana-y-uruguay-600660.html) · [Aire de Santa Fe](https://www.airedesantafe.com.ar/santa-fe/la-proyeccion-crecida-del-rio-parana-santa-fe-se-redujo-pero-las-lluvias-la-cuenca-pueden-cambiar-el-escenario-n673983) · [Rosario3](https://www.rosario3.com/informaciongeneral/excesos-hidricos-y-crecidas-de-rios-el-mapa-del-impacto-de-el-nino-para-el-resto-de-octubre-y-la-situacion-del-parana-en-rosario-20261019-0019.html) · [ABC Color](https://www.abc.com.py/nacionales/2026/10/19/el-rio-paraguay-casi-llega-a-los-tres-metros-en-la-bahia-de-asuncion/) · [Radio Sudamericana](https://www.radiosudamericana.com/nota/sociedad/351555-Inundaciones-en-Corrientes--todas-las-crecidas-que-hicieron-historia.htm) · [Hidráulica (umbrales)](https://www.hidraulica.gob.ar/informes_hidrologicos/reporte/ReporteSala_20260818.pdf) · [Perfil](https://www.perfil.com/noticias/amp/nea/crecida-del-rio-parana-supero-los-6-metros-en-la-capital-y-ya-hay-222-evacuados-en-corrientes.phtml) · [Elonce](https://www.elonce.com/uid-889713) · [Conclusión](https://www.conclusion.com.ar/?p=1462775) · [Bichos de Campo](https://bichosdecampo.com/exodo-bovino-correntino-con-los-rios-parana-y-uruguay-en-crecida-los-productores-comenzaron-a-sacar-la-hacienda-de-las-islas-y-ya-se-teme-un-otono-sin-pasto/) · [Noticias de la Calle](https://www.noticiasdelacalle.com.ar/noticias/2026/10/21/202420-corrientes-mas-de-mil-personas-fueron-evacuadas-por-la-crecida-de-los-rios-parana-y-uruguay) · [El Litoral (Corrientes), 24 oct](https://www.ellitoral.com.ar/sociedad/2026-10-24-16-49-0-advierten-que-el-parana-seguira-alto-durante-las-proximas-semanas) · [Sin Mordaza, Reconquista](https://sinmordaza.com/noticia/522954-el-rio-parana-alcanzo-la-cota-de-evacuacion-en-reconquista.html) · [Alerta Urbana, Barranqueras](https://www.alertaurbana.com.ar/102777-monitoreo-fluvial-en-la-costa-chaquena-el-rio-parana-registra-727-metros-frente-a-barranqueras-este-sabado) · [Datachaco, Isla del Cerrito](https://www.datachaco.com/653274-crecida-del-parana-crece-el-riesgo-de-aislamiento-en-isla-del-cerrito) · [Aire de Santa Fe](https://www.airedesantafe.com.ar/santa-fe/el-rio-parana-llego-los-cuatro-metros-este-sabado-santa-fe-que-se-espera-los-proximos-dias-n674269) · [Copérnico, Rosario](https://copernicus.com.ar/rio/rosario) · [Infobae, 25 oct](https://www.infobae.com/sociedad/2026/10/25/el-nino-habia-1800-los-evacuados-en-chaco-misiones-fue-afectada-por-fuertes-tormentas-y-santa-fe-preve-otra-suba-del-parana/) · [Alerta Urbana, Yacyretá](https://www.alertaurbana.com.ar/102788-crecida-historica-en-yacyreta-el-rio-parana-registra-caudales-de-28000-metros-cubicos-por-segundo-este-sabado) · Alturas del 1 de noviembre: Prefectura Naval (datos sin validar) vía [RíoAlert](https://rioalert.com.ar/rios/parana); pronósticos del INA según [El Litoral vía Examedia](https://examedia.com.ar/portada/post/88157648). · Puertos sumados el 16 de noviembre (Prefectura Naval e INA): [Formosa](https://news.agrofy.com.ar/altura-de-los-rios/puerto-formosa) y [El Monterizo](https://elmonterizo.com/el-rio-paraguay-volvio-a-subir-en-formosa-el-numero-que-mira-prefectura-y-por-que-no-es-tranquilizador); [La Paz](https://news.agrofy.com.ar/altura-de-los-rios/la-paz), [Elonce, 15 nov](https://www.elonce.com/sociedad/el-rio-parana-supero-el-nivel-de-evacuacion-en-cuatro-ciudades-entrerrianas-las-alturas-puerto-por-puerto.htm) y [Elonce, 16 nov](https://www.elonce.com/sociedad/creciente-del-parana-el-rio-mide-5-70-metros-en-parana.htm) para La Paz y Victoria; [Santo Tomé](https://news.agrofy.com.ar/altura-de-los-rios/santo-tome) y [Copernicus](https://copernicus.com.ar/rio/santo-tome); [Concepción del Uruguay](https://news.agrofy.com.ar/altura-de-los-rios/concepcion-del-uruguay) y [Copernicus](https://copernicus.com.ar/rio/concepcion-del-uruguay); umbrales también en el [reporte de la Sala de Situación de Hidráulica](https://hidraulica.gob.ar/informes_hidrologicos/reporte/ReporteSala_20260827.pdf). · Puerto Pilcomayo: [Agrofy](https://news.agrofy.com.ar/altura-de-los-rios/puerto-pilcomayo) (Prefectura e INA).",
@@ -9627,7 +9740,7 @@
   "Chaco": {
    "estado": "vencida",
    "impacto": "critico",
-   "situacion": "**23 de diciembre:** el Paraná llegó a **7,90 m en Barranqueras** y 8,89 m en Isla del Cerrito; **Resistencia pidió evacuar de urgencia a las familias que viven fuera de las defensas** ante un nuevo pico en 72 horas. Hay tramos afectados de las RP 62, 63 y 69. El senador Capitanich pidió la intervención de Nación y un informe sobre el Fondo Hídrico. [NEA Hoy, 23 dic](https://neahoy.com/2026/12/23/crecida-del-parana-resistencia-pidio-evacuar-de-urgencia-a-las-familias-que-viven-fuera-de-las-defensas/) [Infobae, 23 dic](https://www.infobae.com/sociedad/2026/12/23/siguen-los-operativos-por-las-inundaciones-que-golpean-al-litoral-hay-miles-de-evacuados-y-crece-la-preocupacion/) [Los Andes, 23 dic](https://www.losandes.com.ar/sociedad/piden-la-intervencion-del-gobierno-nacional-las-inundaciones-chaco-miles-evacuados-pasaran-navidad-fuera-sus-casas-n6018988) **Barranqueras llegó a 7,85 m e Isla del Cerrito a 8,78 m (22 dic)**, sobre la evacuación; el INA prevé 8,40 m en Barranqueras el 29. **El parte oficial del 22 cuenta 2.253 evacuados y autoevacuados de 623 hogares** (319 en cinco centros provinciales). Ocho localidades en alerta roja y Resistencia en naranja. [La Voz del Chaco (parte oficial), 22 dic](https://www.diariolavozdelchaco.com/2026/12/22/emergencia-hidrica-en-chaco-ya-son-2-253-los-evacuados-y-autoevacuados/) **Barranqueras llegó a 7,58 m e Isla del Cerrito a 8,53 m (19 dic)**, sobre la evacuación. **El gobernador Zdero informó 1.956 evacuados**; el parte oficial de la tarde daba 1.790 personas de 528 hogares, con 415 en Colonia Benítez. Diez localidades en alerta roja y caminos rurales cortados en Puerto Bermejo, General Vedia, Las Palmas y La Leonesa. [El Tribuno (gobernador Zdero), 19 dic](https://eltribuno.com/nacionales/2026-12-19-21-13-0-chaco-bajo-el-agua-casi-2-000-evacuados) · [Alerta Urbana (parte oficial), 19 dic](https://www.alertaurbana.com.ar/105195-subieron-a-1790-los-evacuados-en-el-chaco-y-diez-localidades-siguen-en-alerta-roja) **Barranqueras llegó a 7,26 m (18 dic)** e Isla del Cerrito a 7,94 m, sobre la evacuación. **1.715 personas de 602 hogares fuera de sus casas** (parte del 17), 814 de ellas en Puerto Vilelas; diez localidades en alerta roja. [Copernicus (Prefectura), 18 dic](https://copernicus.com.ar/rio) · [Diario Norte (APA y parte oficial), 17 dic](https://www.diarionorte.com/338473-el-parana-supero-los-siete-metros-en-barranqueras-y-hay-mas-de-1700-personas-evacuadas) **Lluvias del 13 y 14: 306 mm en Las Palmas (30% de la localidad afectada), 234 mm en General Vedia (10 familias evacuadas) y 185 mm en Puerto Bermejo**; Barranqueras subió a 6,30 m (en alerta). **7 de diciembre:** Barranqueras bajó a 6,16 m, todavía en alerta; siguen 1.695 personas fuera de sus casas, 121 de ellas en tres centros. El domingo se inauguró la primera etapa del refuerzo de la defensa de Colonia Tacuarí. [La Voz del Chaco, 7 dic](https://www.diariolavozdelchaco.com/2026/12/07/emergencia-hidrica-el-parana-bajo-a-616-metros-y-permanecen-1-695-evacuados-en-chaco/) · [Diario TAG, 7 dic](https://www.diariotag.com/201251-chaco-mantiene-1695-evacuados-y-tres-centros-de-contencion-habilitados) **28 de noviembre:** el parte oficial baja a **1.695 evacuados (592 hogares)**, con Puerto Vilelas, Colonia Benítez, Barranqueras e Isla del Cerrito como focos; el Paraná marcó 5,61 m en Barranqueras y el INA ve más chances de que pase la alerta desde el 2 de diciembre. **Alerta roja desde el 17 de octubre.** Barranqueras en 7,27 m (24 oct), sobre su evacuación de 6,50 m; Isla del Cerrito en 8,04 m y aislada por tierra. **Unas 1.790 personas fuera de sus casas** al 24 de octubre (1.290 evacuados y 500 autoevacuados). Bombeo y defensas funcionan. La AFE desplegó un equipo técnico y operativo. [Infobae](https://www.infobae.com/sociedad/2026/10/25/el-nino-habia-1800-los-evacuados-en-chaco-misiones-fue-afectada-por-fuertes-tormentas-y-santa-fe-preve-otra-suba-del-parana/) [Canal 26](https://www.canal26.com/clima/2026/10/24/inundaciones-en-chaco-y-corrientes-hay-mas-de-1700-evacuados-y-alertan-por-nuevas-tormentas/) **25 de octubre:** leve baja en Barranqueras, 7,23 m, todavía sobre evacuación. [La Voz del Chaco](https://www.diariolavozdelchaco.com/2026/10/25/leve-baja-del-rio-en-barranqueras-y-antequeras-igual-sigue-por-encima-del-nivel-de-evacuacion/) **26 de octubre:** 2.026 evacuados y autoevacuados de 543 hogares; Puerto Vilelas, en alerta roja, concentra 1.146 y Barranqueras 253; el río en 7,21 m. [Perfil](https://www.perfil.com/noticias/nea/la-crecida-en-chaco-mantiene-a-mas-de-2000-personas-fuera-de-sus-viviendas.phtml) [Diario Norte](https://www.diarionorte.com/335533-suman-2026-las-personas-evacuadas-en-el-chaco-por-la-crecida-del-parana) **27 de octubre:** 2.201 evacuados y autoevacuados de 591 hogares; Puerto Vilelas con 1.321 fuera de sus casas y 360 aislados en Soto y Tacuarí; el río en 7,23 m. [El Litoral](https://www.ellitoral.com.ar/nacional/2026-10-27-11-14-0-chaco-tiene-tres-localidades-en-alerta-roja-y-mas-de-2-200-evacuados-por-las-inundaciones) · [Data Chaco](https://www.datachaco.com/653824-el-nino-en-chaco-mas-de-2200-personas-evacuadas-por-las-inundaciones-y-tres-localidades-en-alerta-roja) **29 de octubre:** 2.239 evacuados y autoevacuados de 629 hogares; Puerto Vilelas 1.350. La Armada y la Fuerza Aérea se sumaron a la asistencia. [Perfil](https://perfil.com/nea/inundaciones-en-chaco-2.239-personas-dejaron-sus-casas-por-la-crecida-de-los-rios-anGoB6g1QKvC) [Infobae](https://www.infobae.com/sociedad/2026/10/29/el-nino-la-armada-y-la-fuerza-aerea-se-desplegaron-en-chaco-y-corrientes-para-colaborar-con-la-asistencia-por-las-inundaciones/) **30 de octubre:** Barranqueras en 7,19 m, en leve baja y sobre evacuación. [Alerta Urbana](https://www.alertaurbana.com.ar/103042-crecida-en-la-region-el-parana-registro-una-altura-de-719-metros-en-barranqueras-con-una-leve-baja) **7 de noviembre:** el parte provincial ratifica 2.239 desplazados de 629 familias; 167 personas en albergues. [Charata Chaco](https://charatachaco.net/2026/11/07/sociedad/crecida-de-los-rios-en-chaco-evacuados-puerto-vilelas-noviembre-2026/) **12 de noviembre:** 2.236 evacuados y autoevacuados de 631 hogares y 165 personas en centros; Barranqueras bajó a 6,60 m el 13, todavía sobre la evacuación. [Examedia (Data Chaco), 13 nov](https://examedia.com.ar/portada/post/88225679)",
+   "situacion": "**25 de diciembre:** el Comité Provincial de Emergencia cuenta **2.839 evacuados y autoevacuados** (766 hogares) y **1.628 aislados, 1.568 en Puerto Vilelas**; el Paraná sigue en 7,91 m en Barranqueras y 8,90 m en Isla del Cerrito (24 dic) y el INA prevé unos 8,40 m en Barranqueras el 29. El SMN mantiene la **alerta roja por calor** el sábado 26. [Diario Republica vía Examedia, 25 dic](https://www.examedia.com.ar/portada/post/88497259) [La Nación (SMN), 26 dic](https://www.lanacion.com.ar/sociedad/hay-alerta-roja-y-naranja-por-calor-extremo-y-tormentas-para-este-sabado-26-de-diciembre-las-nid26122026/)",
    "emergencia": "**Sin emergencia vigente encontrada.** La emergencia hidrometeorológica por las lluvias de diciembre de 2025 (toda la provincia, fondo de hasta $1.500 M a cargo de la APA) **venció el 31 de agosto de 2026**.",
    "medidas": [
     "Alerta roja provincial.",
@@ -9742,7 +9855,7 @@
   "Formosa": {
    "estado": "plan",
    "impacto": "alto",
-   "situacion": "**23 de diciembre:** el río Paraguay llegó a **9,54 m en Formosa** (sobre los 9,50 m que el INA preveía para el 24) y **9,13 m en Puerto Pilcomayo**; en Clorinda hay **1.168 familias evacuadas** y 11 escuelas como refugio, y en Herradura el agua sube unos 22 cm por día con unos 70 cm de margen en la barrera. Sigue cerrado el paso Clorinda–Puerto José Falcón. [Agrofy (Prefectura), 23 dic](https://news.agrofy.com.ar/altura-de-los-rios/puerto-formosa) [Canal 26, 23 dic](https://www.canal26.com/clima/2026/12/23/el-supernino-golpea-a-formosa-y-chaco-mas-de-3000-personas-pasaran-la-navidad-lejos-de-sus-casas-por-las-inundaciones/) [Infobae, 23 dic](https://www.infobae.com/sociedad/2026/12/23/siguen-los-operativos-por-las-inundaciones-que-golpean-al-litoral-hay-miles-de-evacuados-y-crece-la-preocupacion/) **El río Paraguay llegó a 9,30 m en Formosa y 8,99 m en Puerto Pilcomayo (22 dic)**; el INA prevé unos 9,50 m el 24. Sin balance oficial de evacuados: en Clorinda se habla de más de 2.000 familias, con barrios sin luz y reclamos por asistencia. Sigue cerrado el paso Clorinda–Falcón. [NEA Hoy (Prefectura), 22 dic](https://neahoy.com/2026/12/22/el-rio-paraguay-supero-los-9-metros-en-formosa-y-podria-llegar-a-950-para-navidad/) [Infobae, 23 dic](https://infobae.com/sociedad/2026/12/23/el-agua-no-da-tregua-en-el-litoral-las-evacuaciones-siguen-en-aumento-y-las-familias-reclaman-ayuda) **El río Paraguay pasó la evacuación en Formosa capital (8,56 m el 19; cota 8,30 m)** y Puerto Pilcomayo llegó a 8,39 m. **Más de 2.000 familias evacuadas, unas 5.000 personas** según la prensa, sobre todo en Clorinda; la provincia activó la etapa de evacuación de su plan y no publica un parte. Entre el viernes y el sábado llovieron más de 200 mm en el norte y 145 mm en la capital. **Desde el 21 cierra el paso Clorinda–Puerto José Falcón.** Hoy rige alerta amarilla por tormentas en el este. [Agrofy (Prefectura e INA), 19 dic](https://news.agrofy.com.ar/altura-de-los-rios) · [Diario Época, 20 dic](https://www.diarioepoca.com/1398065-el-rio-paraguay-complica-a-formosa-mas-de-2000-familias-evacuadas) · [Infobae (Prefectura), 19 dic](https://www.infobae.com/sociedad/2026/12/19/inundaciones-en-formosa-el-rio-paraguay-supero-los-ocho-metros-y-rige-una-alerta-roja-por-tormentas/) · [Infobae, 20 dic](https://www.infobae.com/sociedad/2026/12/20/tras-la-crecida-del-rio-paraguay-cerraron-el-paso-fronterizo-entre-clorinda-y-puerto-jose-falcon/) **El río Paraguay llegó a 8,00 m en Puerto Pilcomayo y a la alerta en Formosa capital (7,80 m, 17 dic)**. **La Agencia Federal de Emergencias estima unos 3.000 evacuados** sin dato oficial provincial; unas 6.000 cabezas de ganado evacuadas según fuentes oficiales. La provincia formó un comité de emergencia. Hoy rige alerta amarilla por lluvias. [El Argentino (Prefectura), 17 dic](https://elargentino.com.ar/comunidad/sociedad/17/12/2026/el-rio-paraguay-llego-a-780-metros-y-la-ciudad-de-formosa-entro-en-alerta/) · [Naineck Prensa Digital (AFE, Radio Uno), 17 dic](https://naineckprensadigital.com/inundaciones-por-el-nino-formosa-fue-invitada-y-decidio-no-participar-la-dura-respuesta-de-nacion-al-gobierno-provincial/) · [BAE Negocios (Prefectura), 17 dic](https://www.baenegocios.com/sociedad/inundaciones-en-el-litoral-8-localidades-ya-superan-el-nivel-de-evacuacion/) **El río Paraguay sigue subiendo: 7,73 m en Puerto Pilcomayo el 16 de diciembre**, 1,73 m sobre la evacuación, y 7,77 m en Formosa, a 3 cm de la alerta. [Agrofy (Prefectura), 16 dic](https://news.agrofy.com.ar/altura-de-los-rios/puerto-pilcomayo) **El río Paraguay llegó a 6,39 m en Puerto Pilcomayo el 10 de diciembre**, 39 cm sobre la evacuación y en suba, y el INA prevé que podría subir cerca de 1 m más. **Clorinda tiene unas 1.200 personas (190 familias) en centros de evacuación**, según la Municipalidad. El temporal de la noche del 8 trajo ráfagas de 100 km/h en Clorinda y afectó 482 cabezas de ganado en las islas de Laishí; la provincia financia la asistencia con fondos propios. Hoy rige **alerta naranja por tormentas**. [Agrofy (Prefectura), 10 dic](https://news.agrofy.com.ar/altura-de-los-rios) · [Examedia (Municipalidad de Clorinda), 10 dic](https://www.examedia.com.ar/portada/post/88395431) · [El Destape (Gobierno de Formosa), 10 dic](https://www.eldestapeweb.com/informacion-general/formosa-respondio-temporal-nino-asistencia-sanitaria-evacuaciones-no-hubo-heridos-victimas-fatales-20261210133630) · [La Nación (SMN), 11 dic](https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-nevadas-para-este-viernes-11-de-diciembre-las-nid11122026/)",
+   "situacion": "**25 de diciembre:** el río Paraguay llegó a **9,86 m en Formosa** y **9,32 m en Puerto Pilcomayo** (9,35 m a las 15), sobre la marca de 1983; **el INA prevé que supere los 10 m desde el domingo 27 y los 10,50 m hacia fin de año**. En Clorinda hay **1.278 familias evacuadas**, unas diez escuelas como refugio, más de 15.000 bolsas de arena y 22 km de terraplenes; sigue cerrado el paso Clorinda–Puerto José Falcón. [A24, 25 dic](https://a24.com/actualidad/alerta-la-crecida-del-rio-paraguay-formosa-supero-un-record-historico-y-hay-mas-familias-evacuadas-n1629608) [Diario Republica vía Examedia, 25 dic](https://www.examedia.com.ar/portada/post/88497259)",
    "emergencia": "**Sin emergencia declarada.**",
    "medidas": [
     "Plan preventivo y mapa de riesgo desde julio.",
@@ -15302,6 +15415,43 @@
      "u": "https://www.ambito.com/informacion-general/alerta-la-crecida-del-rio-uruguay-que-localidades-podrian-superar-los-niveles-criticos-navidad-n6359028"
     }
    ]
+  },
+  {
+   "grupo": "Ríos, evacuados y alertas (26 de diciembre)",
+   "items": [
+    {
+     "t": "A24: el río Paraguay supera el récord en Clorinda y suben los evacuados, 25 dic",
+     "u": "https://a24.com/actualidad/alerta-la-crecida-del-rio-paraguay-formosa-supero-un-record-historico-y-hay-mas-familias-evacuadas-n1629608"
+    },
+    {
+     "t": "Diario Republica vía Examedia: el Litoral pasó la Navidad con miles de evacuados, 25 dic",
+     "u": "https://www.examedia.com.ar/portada/post/88497259"
+    },
+    {
+     "t": "El Litoral: el Paraná llegó a 5,61 m en Santa Fe, 25 dic",
+     "u": "https://www.ellitoral.com/informacion-general/rioparana-santafe-alertamarillo-riosalado-puertodesantafe-crecida_0_aPMXJB5LXo.html"
+    },
+    {
+     "t": "ReconquistaHoy: el Paraná llegó a 6,08 m en Reconquista, 26 dic",
+     "u": "https://reconquistahoy.com/94924-el-rio-parana-llego-a-los-6-metros-en-puerto-reconquista-y-sigue-avanzando-sobre-los-sectores-mas-bajos"
+    },
+    {
+     "t": "La Nación: alertas del SMN para el sábado 26 de diciembre",
+     "u": "https://www.lanacion.com.ar/sociedad/hay-alerta-roja-y-naranja-por-calor-extremo-y-tormentas-para-este-sabado-26-de-diciembre-las-nid26122026/"
+    },
+    {
+     "t": "Examedia (Política con Vos): alertas en Entre Ríos, 26 dic",
+     "u": "https://www.examedia.com.ar/portada/post/88497438"
+    },
+    {
+     "t": "Cadena 3: tormenta en Traslasierra, 25 dic",
+     "u": "https://www.cadena3.com/noticia/sociedad/fuerte-tormenta-en-traslasierra-cayeron-arboles-postes-y-una-mujer-resulto-herida_625032"
+    },
+    {
+     "t": "Cadena 365: temporal de Nochebuena en Salta, 25 dic",
+     "u": "https://www.cadena365.com/index.php/el-temporal-de-nochebuena-dejo-viviendas-inundadas-arboles-caidos-y-graves-danos-en-distintas-localidades-de-salta/"
+    }
+   ]
   }
  ],
  "fuentes_extra": "Mapa: [Natural Earth](https://www.naturalearthdata.com/), dominio público.",
@@ -17325,10 +17475,10 @@
   "provs": [
    {
     "prov": "Chaco",
-    "fecha": "22 dic",
-    "total": 2253,
-    "detalle": "**2.253 evacuados y autoevacuados de 623 hogares según el parte oficial del martes 22**: 1.610 evacuados (444 hogares) y 643 autoevacuados (179 hogares); el lunes eran 2.010. En los cinco centros provinciales hay **319 personas de 88 familias**; el Kagiva, en Puerto Vilelas, aloja 170. En Las Palmas hay 64 evacuados y 232 autoevacuados. Siguen en alerta roja Las Palmas, Barranqueras, Basail, Colonia Benítez, Isla del Cerrito, La Leonesa, Puerto Eva Perón y Puerto Vilelas; Resistencia está en naranja. Por localidad: Puerto Vilelas 1.021, Colonia Benítez 450, Las Palmas 296, Barranqueras 253 e Isla del Cerrito 142. **El 23, Resistencia pidió evacuar de urgencia a las familias que viven fuera de las defensas.**",
-    "fuente": "[NEA Hoy, 23 dic](https://neahoy.com/2026/12/23/crecida-del-parana-resistencia-pidio-evacuar-de-urgencia-a-las-familias-que-viven-fuera-de-las-defensas/) · [La Voz del Chaco (parte oficial), 22 dic](https://www.diariolavozdelchaco.com/2026/12/22/emergencia-hidrica-en-chaco-ya-son-2-253-los-evacuados-y-autoevacuados/) · [Diario de Cuyo (parte oficial de Chaco), 21 dic](https://www.diariodecuyo.com.ar/argentina/inundaciones-chaco-mas-2000-evacuados-y-el-rio-parana-alerta-roja-n6591746) · [elDiarioAR (INA y partes oficiales), 21 dic](https://www.eldiarioar.com/sociedad/inundaciones-formosa-chaco-no-dan-tregua-hay-2-000-evacuados-cerro-paso-fronterizo_1_13752069.html) · [Diario Norte (parte oficial), 20 dic](https://www.diarionorte.com/338633-la-creciente-no-da-tregua-ya-son-1947-los-evacuados-y-el-parana-alcanzo-los-771-metros) · [elDiarioAR, 20 dic](https://www.eldiarioar.com/sociedad/inundaciones-formosa-chaco-rios-siguen-creciendo-hay-miles-evacuados_1_13749733.html) · [El Tribuno (gobernador Zdero), 19 dic](https://eltribuno.com/nacionales/2026-12-19-21-13-0-chaco-bajo-el-agua-casi-2-000-evacuados) · [Alerta Urbana (parte oficial), 19 dic](https://www.alertaurbana.com.ar/105195-subieron-a-1790-los-evacuados-en-el-chaco-y-diez-localidades-siguen-en-alerta-roja) · [Diario Época (Comité Provincial de Emergencia), 18 dic](https://www.diarioepoca.com/1398009-el-parana-supero-el-nivel-de-evacuacion-en-chaco-mas-de-1700-evacuados) · [NEA Hoy, 18 dic](https://neahoy.com/2026/12/18/super-nino-en-el-nea-evacuados-rutas-cortadas-y-localidades-afectadas-por-la-crecida-de-los-rios/) · [Diario Norte (APA y parte oficial), 17 dic](https://www.diarionorte.com/338473-el-parana-supero-los-siete-metros-en-barranqueras-y-hay-mas-de-1700-personas-evacuadas) · [La Voz del Chaco, 15 dic](https://www.diariolavozdelchaco.com/2026/12/15/subieron-a-1-775-los-evacuados-en-chaco-y-el-parana-alcanzo-los-651-metros/) · [La Voz del Chaco, 14 dic](https://www.diariolavozdelchaco.com/2026/12/14/el-parana-subio-13-centimetros-y-alcanzo-los-618-metros-hay-1-695-evacuados-en-chaco/) · [Diario Chaco, 14 dic](https://www.diariochaco.com/701644-cayeron-234-milimetros-en-general-vedia-y-10-familias-debieron-ser-evacuadas) · [Libertad Digital, 14 dic](https://www.libertaddigital.com.ar/66799-cayeron-306-milimetros-en-16-horas-y-el-30-de-las-palmas-quedo-afectado-por-las-inundaciones) · [Diario Norte, 10 dic](https://www.diarionorte.com/338081-el-parana-supera-por-un-centimetro-el-nivel-de-alerta-y-hay-1695-personas-evacuadas) · [La Voz del Chaco, 10 dic](https://www.diariolavozdelchaco.com/2026/12/10/seis-localidades-chaquenas-se-encuentran-en-alerta-por-la-crecida-del-rio-paraguay/) · [La Voz del Chaco, 8 dic](https://www.diariolavozdelchaco.com/2026/12/08/el-parana-bajo-a-607-metros-pero-1-695-personas-continuan-evacuadas-en-chaco/) · [La Voz del Chaco, 7 dic](https://www.diariolavozdelchaco.com/2026/12/07/emergencia-hidrica-el-parana-bajo-a-616-metros-y-permanecen-1-695-evacuados-en-chaco/) · [Diario TAG, 7 dic](https://www.diariotag.com/201251-chaco-mantiene-1695-evacuados-y-tres-centros-de-contencion-habilitados) · [Diario Norte, 6 dic](https://www.diarionorte.com/337884-refuerzan-la-defensa-de-colonia-tacuari-ante-posibles-nuevas-crecidas) · [La Voz del Chaco, 4 dic](https://www.diariolavozdelchaco.com/2026/12/04/el-parana-subio-a-625-metros-y-permanecen-1-695-evacuados-en-chaco/) · [Examedia (El Comercial), 3 dic](https://www.examedia.com.ar/portada/post/88353454) · [La Voz del Chaco, 2 dic](https://www.diariolavozdelchaco.com/2026/12/02/crecida-del-parana-emergencia-hidrica-en-chaco-altura-del-rio-evacuados/) · [La Voz del Chaco, 1 dic](https://www.diariolavozdelchaco.com/2026/12/01/el-parana-supero-los-6-metros-hay-1-695-personas-fuera-de-sus-hogares-y-rige-alerta-por-tormentas/) · [Diario Norte, 1 dic](https://www.diarionorte.com/337609-el-parana-supera-el-nivel-de-alerta-y-las-nuevas-lluvias-preocupan-a-las-zonas-riberenas) · [Diario Chaco, 30 nov](https://www.diariochaco.com/700872-emergencia-hidrica-1695-personas-siguen-evacuadas-y-11-localidades-continuan-bajo-alerta) · [Data Chaco, 28 nov](https://www.datachaco.com/655183-crecida-de-los-rios-hay-1695-evacuados-y-592-hogares-afectados-en-chaco) · [La Voz del Chaco, 28 nov](https://www.diariolavozdelchaco.com/2026/11/28/inundaciones-bajo-a-1-695-el-numero-de-evacuados-en-chaco/) · [Noticias del Paraná (APA), 25 nov](http://www.noticiasdelparana.com.ar/NuevaEdicion/2026/11/25/chaco-2-024-personas-continuan-evacuadas-por-la-emergencia-hidrica/) · [Diario Norte, 24 nov](https://www.diarionorte.com/337172-el-parana-bajo-otros-ocho-centimetros-pero-todavia-hay-2026-evacuados) · [Data Chaco, 21 nov](https://www.datachaco.com/654878-nuevo-parte-oficial-chaco-registra-2026-personas-evacuadas-y-mantiene-tres-localidades-bajo-alerta-roja) · [Data Chaco, 19 nov](https://www.datachaco.com/654788-crecida-de-los-rios-chaco-mantiene-2026-evacuados-y-tres-localidades-siguen-bajo-alerta-roja) · [Examedia (Data Chaco), 18 nov](https://examedia.com.ar/portada/post/88253680) · [Diario Norte, 14 nov](https://diarionorte.com/336617-el-parana-bajo-otros-cinco-centimetros-pero-aun-hay-2236-desplazados) · [Noticias de la Calle, 13 nov](https://www.noticiasdelacalle.com.ar/noticias/2026/11/13/207371-chaco-mantiene-mas-de-2200-evacuados-por-la-crecida-de-los-rios-y-tres-localidades-siguen-en-alerta-roja) · [Infobae, 13 nov](https://www.infobae.com/sociedad/2026/11/13/el-nino-diez-ciudades-del-litoral-continuan-con-el-agua-en-niveles-de-evacuacion-y-son-mas-de-4500-las-personas-afectadas/) · [Examedia (Data Chaco), 13 nov](https://examedia.com.ar/portada/post/88225679) · [Examedia (Data Chaco), 10 nov](https://examedia.com.ar/portada/post/88211893) · [La Voz del Chaco, 9 nov](https://www.diariolavozdelchaco.com/2026/11/09/emergencia-hidrica-aumentaron-a-2-242-los-evacuados-y-autoevacuados-en-chaco-pese-al-descenso-de-los-rios/) · [Charata Chaco, 7 nov](https://charatachaco.net/2026/11/07/sociedad/crecida-de-los-rios-en-chaco-evacuados-puerto-vilelas-noviembre-2026/) · [Examedia, 8 nov](https://examedia.com.ar/portada/post/88198091) · [La Voz del Chaco, 6 nov](https://www.diariolavozdelchaco.com/2026/11/06/emergencia-hidrica-el-parana-bajo-a-686-metros-pero-aumento-la-cantidad-de-personas-alojadas-en-refugios/) · [La Voz del Chaco, 3 nov](https://www.diariolavozdelchaco.com/2026/11/03/emergencia-hidrica-chaco-parana-paraguay-bermejo-3-noviembre/) · [La Voz del Chaco, 1 nov](https://www.diariolavozdelchaco.com/2026/11/01/emergencia-hidrica-en-chaco-continua-el-descenso-de-los-rios-y-se-mantienen-2-239-personas-evacuadas-y-autoevacuadas/) · [Diario Norte](https://www.diarionorte.com/335916-hay-2239-los-evacuados-en-el-chaco-y-tres-localidades-estan-en-alerta-roja-por-la-crecida-del-parana) · [Perfil, 29 oct](https://perfil.com/nea/inundaciones-en-chaco-2.239-personas-dejaron-sus-casas-por-la-crecida-de-los-rios-anGoB6g1QKvC)"
+    "fecha": "25 dic",
+    "total": 2839,
+    "detalle": "**2.839 evacuados y autoevacuados de 766 hogares según el Comité Provincial de Emergencia (25 dic)**, más **1.628 personas aisladas, 1.568 de ellas en Puerto Vilelas**; el 22 eran 2.253. Siguen en alerta roja Las Palmas, Barranqueras, Basail, Colonia Benítez, Isla del Cerrito, La Leonesa, Puerto Eva Perón y Puerto Vilelas, y el 23 Resistencia pidió evacuar de urgencia a las familias que viven fuera de las defensas.",
+    "fuente": "[Diario Republica vía Examedia (Comité Provincial de Emergencia), 25 dic](https://www.examedia.com.ar/portada/post/88497259) · [A24, 25 dic](https://a24.com/actualidad/alerta-la-crecida-del-rio-paraguay-formosa-supero-un-record-historico-y-hay-mas-familias-evacuadas-n1629608) · [NEA Hoy, 23 dic](https://neahoy.com/2026/12/23/crecida-del-parana-resistencia-pidio-evacuar-de-urgencia-a-las-familias-que-viven-fuera-de-las-defensas/) · [La Voz del Chaco (parte oficial), 22 dic](https://www.diariolavozdelchaco.com/2026/12/22/emergencia-hidrica-en-chaco-ya-son-2-253-los-evacuados-y-autoevacuados/) · [Diario de Cuyo (parte oficial de Chaco), 21 dic](https://www.diariodecuyo.com.ar/argentina/inundaciones-chaco-mas-2000-evacuados-y-el-rio-parana-alerta-roja-n6591746) · [elDiarioAR (INA y partes oficiales), 21 dic](https://www.eldiarioar.com/sociedad/inundaciones-formosa-chaco-no-dan-tregua-hay-2-000-evacuados-cerro-paso-fronterizo_1_13752069.html) · [Diario Norte (parte oficial), 20 dic](https://www.diarionorte.com/338633-la-creciente-no-da-tregua-ya-son-1947-los-evacuados-y-el-parana-alcanzo-los-771-metros) · [elDiarioAR, 20 dic](https://www.eldiarioar.com/sociedad/inundaciones-formosa-chaco-rios-siguen-creciendo-hay-miles-evacuados_1_13749733.html) · [El Tribuno (gobernador Zdero), 19 dic](https://eltribuno.com/nacionales/2026-12-19-21-13-0-chaco-bajo-el-agua-casi-2-000-evacuados) · [Alerta Urbana (parte oficial), 19 dic](https://www.alertaurbana.com.ar/105195-subieron-a-1790-los-evacuados-en-el-chaco-y-diez-localidades-siguen-en-alerta-roja) · [Diario Época (Comité Provincial de Emergencia), 18 dic](https://www.diarioepoca.com/1398009-el-parana-supero-el-nivel-de-evacuacion-en-chaco-mas-de-1700-evacuados) · [NEA Hoy, 18 dic](https://neahoy.com/2026/12/18/super-nino-en-el-nea-evacuados-rutas-cortadas-y-localidades-afectadas-por-la-crecida-de-los-rios/) · [Diario Norte (APA y parte oficial), 17 dic](https://www.diarionorte.com/338473-el-parana-supero-los-siete-metros-en-barranqueras-y-hay-mas-de-1700-personas-evacuadas) · [La Voz del Chaco, 15 dic](https://www.diariolavozdelchaco.com/2026/12/15/subieron-a-1-775-los-evacuados-en-chaco-y-el-parana-alcanzo-los-651-metros/) · [La Voz del Chaco, 14 dic](https://www.diariolavozdelchaco.com/2026/12/14/el-parana-subio-13-centimetros-y-alcanzo-los-618-metros-hay-1-695-evacuados-en-chaco/) · [Diario Chaco, 14 dic](https://www.diariochaco.com/701644-cayeron-234-milimetros-en-general-vedia-y-10-familias-debieron-ser-evacuadas) · [Libertad Digital, 14 dic](https://www.libertaddigital.com.ar/66799-cayeron-306-milimetros-en-16-horas-y-el-30-de-las-palmas-quedo-afectado-por-las-inundaciones) · [Diario Norte, 10 dic](https://www.diarionorte.com/338081-el-parana-supera-por-un-centimetro-el-nivel-de-alerta-y-hay-1695-personas-evacuadas) · [La Voz del Chaco, 10 dic](https://www.diariolavozdelchaco.com/2026/12/10/seis-localidades-chaquenas-se-encuentran-en-alerta-por-la-crecida-del-rio-paraguay/) · [La Voz del Chaco, 8 dic](https://www.diariolavozdelchaco.com/2026/12/08/el-parana-bajo-a-607-metros-pero-1-695-personas-continuan-evacuadas-en-chaco/) · [La Voz del Chaco, 7 dic](https://www.diariolavozdelchaco.com/2026/12/07/emergencia-hidrica-el-parana-bajo-a-616-metros-y-permanecen-1-695-evacuados-en-chaco/) · [Diario TAG, 7 dic](https://www.diariotag.com/201251-chaco-mantiene-1695-evacuados-y-tres-centros-de-contencion-habilitados) · [Diario Norte, 6 dic](https://www.diarionorte.com/337884-refuerzan-la-defensa-de-colonia-tacuari-ante-posibles-nuevas-crecidas) · [La Voz del Chaco, 4 dic](https://www.diariolavozdelchaco.com/2026/12/04/el-parana-subio-a-625-metros-y-permanecen-1-695-evacuados-en-chaco/) · [Examedia (El Comercial), 3 dic](https://www.examedia.com.ar/portada/post/88353454) · [La Voz del Chaco, 2 dic](https://www.diariolavozdelchaco.com/2026/12/02/crecida-del-parana-emergencia-hidrica-en-chaco-altura-del-rio-evacuados/) · [La Voz del Chaco, 1 dic](https://www.diariolavozdelchaco.com/2026/12/01/el-parana-supero-los-6-metros-hay-1-695-personas-fuera-de-sus-hogares-y-rige-alerta-por-tormentas/) · [Diario Norte, 1 dic](https://www.diarionorte.com/337609-el-parana-supera-el-nivel-de-alerta-y-las-nuevas-lluvias-preocupan-a-las-zonas-riberenas) · [Diario Chaco, 30 nov](https://www.diariochaco.com/700872-emergencia-hidrica-1695-personas-siguen-evacuadas-y-11-localidades-continuan-bajo-alerta) · [Data Chaco, 28 nov](https://www.datachaco.com/655183-crecida-de-los-rios-hay-1695-evacuados-y-592-hogares-afectados-en-chaco) · [La Voz del Chaco, 28 nov](https://www.diariolavozdelchaco.com/2026/11/28/inundaciones-bajo-a-1-695-el-numero-de-evacuados-en-chaco/) · [Noticias del Paraná (APA), 25 nov](http://www.noticiasdelparana.com.ar/NuevaEdicion/2026/11/25/chaco-2-024-personas-continuan-evacuadas-por-la-emergencia-hidrica/) · [Diario Norte, 24 nov](https://www.diarionorte.com/337172-el-parana-bajo-otros-ocho-centimetros-pero-todavia-hay-2026-evacuados) · [Data Chaco, 21 nov](https://www.datachaco.com/654878-nuevo-parte-oficial-chaco-registra-2026-personas-evacuadas-y-mantiene-tres-localidades-bajo-alerta-roja) · [Data Chaco, 19 nov](https://www.datachaco.com/654788-crecida-de-los-rios-chaco-mantiene-2026-evacuados-y-tres-localidades-siguen-bajo-alerta-roja) · [Examedia (Data Chaco), 18 nov](https://examedia.com.ar/portada/post/88253680) · [Diario Norte, 14 nov](https://diarionorte.com/336617-el-parana-bajo-otros-cinco-centimetros-pero-aun-hay-2236-desplazados) · [Noticias de la Calle, 13 nov](https://www.noticiasdelacalle.com.ar/noticias/2026/11/13/207371-chaco-mantiene-mas-de-2200-evacuados-por-la-crecida-de-los-rios-y-tres-localidades-siguen-en-alerta-roja) · [Infobae, 13 nov](https://www.infobae.com/sociedad/2026/11/13/el-nino-diez-ciudades-del-litoral-continuan-con-el-agua-en-niveles-de-evacuacion-y-son-mas-de-4500-las-personas-afectadas/) · [Examedia (Data Chaco), 13 nov](https://examedia.com.ar/portada/post/88225679) · [Examedia (Data Chaco), 10 nov](https://examedia.com.ar/portada/post/88211893) · [La Voz del Chaco, 9 nov](https://www.diariolavozdelchaco.com/2026/11/09/emergencia-hidrica-aumentaron-a-2-242-los-evacuados-y-autoevacuados-en-chaco-pese-al-descenso-de-los-rios/) · [Charata Chaco, 7 nov](https://charatachaco.net/2026/11/07/sociedad/crecida-de-los-rios-en-chaco-evacuados-puerto-vilelas-noviembre-2026/) · [Examedia, 8 nov](https://examedia.com.ar/portada/post/88198091) · [La Voz del Chaco, 6 nov](https://www.diariolavozdelchaco.com/2026/11/06/emergencia-hidrica-el-parana-bajo-a-686-metros-pero-aumento-la-cantidad-de-personas-alojadas-en-refugios/) · [La Voz del Chaco, 3 nov](https://www.diariolavozdelchaco.com/2026/11/03/emergencia-hidrica-chaco-parana-paraguay-bermejo-3-noviembre/) · [La Voz del Chaco, 1 nov](https://www.diariolavozdelchaco.com/2026/11/01/emergencia-hidrica-en-chaco-continua-el-descenso-de-los-rios-y-se-mantienen-2-239-personas-evacuadas-y-autoevacuadas/) · [Diario Norte](https://www.diarionorte.com/335916-hay-2239-los-evacuados-en-el-chaco-y-tres-localidades-estan-en-alerta-roja-por-la-crecida-del-parana) · [Perfil, 29 oct](https://perfil.com/nea/inundaciones-en-chaco-2.239-personas-dejaron-sus-casas-por-la-crecida-de-los-rios-anGoB6g1QKvC)"
    },
    {
     "prov": "Corrientes",
@@ -17362,8 +17512,8 @@
     "prov": "Formosa",
     "fecha": "24 dic",
     "total": 4250,
-    "detalle": "**Sin balance oficial provincial.** En **Clorinda un informe municipal del 24 cuenta 1.213 familias evacuadas oficialmente** (el 23 el Comando de Emergencia contaba 1.168) y advierte que el número real sería mayor y 11 escuelas habilitadas como refugio, más el Polideportivo Policial; **el intendente estima unas 4.000 personas en Clorinda y unas 250 en Herradura**, donde el agua sube unos 22 cm por día y quedan unos 70 cm de margen en la barrera de contención. Se toma como referencia **unas 4.250 personas** (antes se estimaban unas 5.000 con cifras de familias).",
-    "fuente": "[ANR, 24 dic](https://www.anroca.com.ar/noticias/2026/12/24/238628-inundaciones-en-el-litoral-miles-de-familias-pasaran-las-fiestas-fuera-de-sus-casas) · [Canal 26, 23 dic](https://www.canal26.com/clima/2026/12/23/el-supernino-golpea-a-formosa-y-chaco-mas-de-3000-personas-pasaran-la-navidad-lejos-de-sus-casas-por-las-inundaciones/) · [Del Sur Diario, 24 dic](https://delsurdiario.com/nacionales/las-inundaciones-apretan-en-formosa-y-chaco-ya-hay-mas-de-3000-evacuados) · [Infobae, 23 dic](https://www.infobae.com/sociedad/2026/12/23/siguen-los-operativos-por-las-inundaciones-que-golpean-al-litoral-hay-miles-de-evacuados-y-crece-la-preocupacion/) · [Infobae, 23 dic](https://infobae.com/sociedad/2026/12/23/el-agua-no-da-tregua-en-el-litoral-las-evacuaciones-siguen-en-aumento-y-las-familias-reclaman-ayuda) · [TN vía Examedia, 22 dic](https://www.examedia.com.ar/portada/post/88479295) · [NEA Hoy (Gobierno de Formosa), 21 dic](https://neahoy.com/2026/12/21/formosa-continua-con-la-asistencia-a-las-familias-habilita-centros-de-evacuados-y-recibe-donaciones-ante-las-lluvias/) · [elDiarioAR (INA y partes oficiales), 21 dic](https://www.eldiarioar.com/sociedad/inundaciones-formosa-chaco-no-dan-tregua-hay-2-000-evacuados-cerro-paso-fronterizo_1_13752069.html) · [elDiarioAR, 20 dic](https://www.eldiarioar.com/sociedad/inundaciones-formosa-chaco-rios-siguen-creciendo-hay-miles-evacuados_1_13749733.html) · [El Norte, 20 dic](https://diarioelnorte.com.ar/las-inundaciones-golpean-con-fuerza-a-formosa-y-obligaron-a-cerrar-el-paso-fronterizo-con-paraguay/) · [El Litoral (Defensa Civil de Corrientes), 19 dic](https://www.ellitoral.com.ar/sociedad/2026-12-19-15-56-0-el-rio-parana-no-da-tregua-hay-1-552-evacuadas-por-la-crecida-en-corrientes) · [Infobae (Prefectura), 19 dic](https://www.infobae.com/sociedad/2026/12/19/inundaciones-en-formosa-el-rio-paraguay-supero-los-ocho-metros-y-rige-una-alerta-roja-por-tormentas/) · [Diario Época, 20 dic](https://www.diarioepoca.com/1398065-el-rio-paraguay-complica-a-formosa-mas-de-2000-familias-evacuadas) · [Naineck Prensa Digital (AFE, Radio Uno), 17 dic](https://naineckprensadigital.com/inundaciones-por-el-nino-formosa-fue-invitada-y-decidio-no-participar-la-dura-respuesta-de-nacion-al-gobierno-provincial/) · [Primera Página (INA), 17 dic](https://primerapagina.info/informacion-general/el-parana-supero-la-cota-de-evacuacion-en-corrientes-y-barranqueras_a6b23f6a4d642ae6feff25f71) · [La Nación, 14 dic](https://www.lanacion.com.ar/sociedad/emergencia-en-formosa-las-lluvias-y-las-crecidas-vuelven-critica-la-situacion-de-una-ciudad-que-ya-nid14122026/) · [Diario de Cuyo, 13 dic](https://www.diariodecuyo.com.ar/argentina/el-super-nino-golpea-formosa-barrios-el-agua-evacuados-y-temor-nuevas-tormentas-n6591098) · [El Litoral, 13 dic](https://www.ellitoral.com/informacion-general/clorinda-formosa-rioparaguay-emergenciahidrica-portenosur-puertopilcomayo-arielcaniza_0_v5UlC8kWbJ.html) · [Infobae, 11 dic](https://www.infobae.com/sociedad/2026/12/11/fuerte-temporal-en-formosa-decenas-de-familias-evacuadas-destrozos-inundaciones-y-una-ciudad-que-se-quedo-sin-luz-ni-agua/) · [C5N, 11 dic](https://www.c5n.com/sociedad/formosa-un-fuerte-temporal-provoco-destrozos-clorinda-y-dejo-evacuados-la-subida-del-rio-paraguay-n256842) · [Examedia (Municipalidad de Clorinda), 10 dic](https://www.examedia.com.ar/portada/post/88395431) · [ABC Color (EFE), 10 dic](https://www.abc.com.py/internacionales/2026/12/10/inundaciones-en-argentina-dejan-tres-muertos-y-unos-4000-evacuados-en-cinco-provincias/) · [El Destape (Gobierno de Formosa), 10 dic](https://www.eldestapeweb.com/informacion-general/formosa-respondio-temporal-nino-asistencia-sanitaria-evacuaciones-no-hubo-heridos-victimas-fatales-20261210133630) · [La Nación, 9 dic](https://www.lanacion.com.ar/sociedad/emergencia-sobre-emergencia-el-temporal-que-golpeo-a-paraguay-provoco-fuertes-danos-en-formosa-nid09122026/) · [Los Primeros TV, 9 dic](https://www.losprimeros.tv/actualidad/el-temporal-dejo-danos--inundaciones-y-cortes-de-luz-en-el-nordeste-argentino_a6b19c7f3e87555fbe9a98dda) · [El Comercial, 8 dic](https://www.elcomercial.com.ar/59197-el-rio-paraguay-alcanzo-el-nivel-de-evacuacion-en-pilcomayo-y-sigue-creciendo) · [Clorinda al Día, 8 dic](https://clorindaaldia.com/2026/12/08/el-rio-paraguay-continua-creciendo-a-las-18-hs-marcaba-6-12-mts/) · [Algo Está Pasando (Prefectura), 7 dic](https://algoestapasando.com.ar/crecida-del-rio-paraguay-en-clorinda-unas-10-familias-ya-levantan-casillas-junto-a-la-ruta-y-el-municipio-preve-hasta-250-afectadas/) · [Clorinda al Día, 7 dic](https://clorindaaldia.com/2026/12/07/registro-de-las-18-hs-del-lunes-marca-5-95-mts-la-altura-del-rio/) · [El Monterizo, 6 dic](https://elmonterizo.com/el-rio-paraguay-llego-a-los-6-metros-en-clorinda-y-hay-familias-que-ya-dejaron-sus-casas) · [Diario Norte (Comando de Emergencia de Formosa), 4 dic](https://www.diarionorte.com/337803-el-comando-de-emergencia-informo-las-alturas-del-rio-paraguay-y-las-acciones-preventivas) · [Algo Está Pasando (INA), 3 dic](https://algoestapasando.com.ar/crecida-del-rio-paraguay-evacuaron-a-4-familias-en-puerto-pilcomayo-y-otras-200-podrian-ser-alcanzadas/) · [Clorinda al Día, 2 dic](https://clorindaaldia.com/2026/12/02/primeros-evacuados-como-consecuencia-de-la-crecida-de-los-rios/) · [C5N, 15 dic](https://www.c5n.com/sociedad/inundacion-formosa-clorinda-familias-vecinos-martes-15-diciembre-2026)"
+    "detalle": "**Clorinda: 1.278 familias evacuadas según el municipio (25 dic)**, sin contar a quienes están en casas de parientes; el intendente estimaba unas 4.000 personas y pidió a los vecinos dejar sus casas en forma preventiva. Hay unas diez escuelas como refugio. Se toman **unas 4.250 personas** con Herradura; no hay balance provincial. **Sin balance oficial provincial.** En **Clorinda un informe municipal del 24 cuenta 1.213 familias evacuadas oficialmente** (el 23 el Comando de Emergencia contaba 1.168) y advierte que el número real sería mayor y 11 escuelas habilitadas como refugio, más el Polideportivo Policial; **el intendente estima unas 4.000 personas en Clorinda y unas 250 en Herradura**, donde el agua sube unos 22 cm por día y quedan unos 70 cm de margen en la barrera de contención. Se toma como referencia **unas 4.250 personas** (antes se estimaban unas 5.000 con cifras de familias).",
+    "fuente": "[A24, 25 dic](https://a24.com/actualidad/alerta-la-crecida-del-rio-paraguay-formosa-supero-un-record-historico-y-hay-mas-familias-evacuadas-n1629608) · [ANR, 24 dic](https://www.anroca.com.ar/noticias/2026/12/24/238628-inundaciones-en-el-litoral-miles-de-familias-pasaran-las-fiestas-fuera-de-sus-casas) · [Canal 26, 23 dic](https://www.canal26.com/clima/2026/12/23/el-supernino-golpea-a-formosa-y-chaco-mas-de-3000-personas-pasaran-la-navidad-lejos-de-sus-casas-por-las-inundaciones/) · [Del Sur Diario, 24 dic](https://delsurdiario.com/nacionales/las-inundaciones-apretan-en-formosa-y-chaco-ya-hay-mas-de-3000-evacuados) · [Infobae, 23 dic](https://www.infobae.com/sociedad/2026/12/23/siguen-los-operativos-por-las-inundaciones-que-golpean-al-litoral-hay-miles-de-evacuados-y-crece-la-preocupacion/) · [Infobae, 23 dic](https://infobae.com/sociedad/2026/12/23/el-agua-no-da-tregua-en-el-litoral-las-evacuaciones-siguen-en-aumento-y-las-familias-reclaman-ayuda) · [TN vía Examedia, 22 dic](https://www.examedia.com.ar/portada/post/88479295) · [NEA Hoy (Gobierno de Formosa), 21 dic](https://neahoy.com/2026/12/21/formosa-continua-con-la-asistencia-a-las-familias-habilita-centros-de-evacuados-y-recibe-donaciones-ante-las-lluvias/) · [elDiarioAR (INA y partes oficiales), 21 dic](https://www.eldiarioar.com/sociedad/inundaciones-formosa-chaco-no-dan-tregua-hay-2-000-evacuados-cerro-paso-fronterizo_1_13752069.html) · [elDiarioAR, 20 dic](https://www.eldiarioar.com/sociedad/inundaciones-formosa-chaco-rios-siguen-creciendo-hay-miles-evacuados_1_13749733.html) · [El Norte, 20 dic](https://diarioelnorte.com.ar/las-inundaciones-golpean-con-fuerza-a-formosa-y-obligaron-a-cerrar-el-paso-fronterizo-con-paraguay/) · [El Litoral (Defensa Civil de Corrientes), 19 dic](https://www.ellitoral.com.ar/sociedad/2026-12-19-15-56-0-el-rio-parana-no-da-tregua-hay-1-552-evacuadas-por-la-crecida-en-corrientes) · [Infobae (Prefectura), 19 dic](https://www.infobae.com/sociedad/2026/12/19/inundaciones-en-formosa-el-rio-paraguay-supero-los-ocho-metros-y-rige-una-alerta-roja-por-tormentas/) · [Diario Época, 20 dic](https://www.diarioepoca.com/1398065-el-rio-paraguay-complica-a-formosa-mas-de-2000-familias-evacuadas) · [Naineck Prensa Digital (AFE, Radio Uno), 17 dic](https://naineckprensadigital.com/inundaciones-por-el-nino-formosa-fue-invitada-y-decidio-no-participar-la-dura-respuesta-de-nacion-al-gobierno-provincial/) · [Primera Página (INA), 17 dic](https://primerapagina.info/informacion-general/el-parana-supero-la-cota-de-evacuacion-en-corrientes-y-barranqueras_a6b23f6a4d642ae6feff25f71) · [La Nación, 14 dic](https://www.lanacion.com.ar/sociedad/emergencia-en-formosa-las-lluvias-y-las-crecidas-vuelven-critica-la-situacion-de-una-ciudad-que-ya-nid14122026/) · [Diario de Cuyo, 13 dic](https://www.diariodecuyo.com.ar/argentina/el-super-nino-golpea-formosa-barrios-el-agua-evacuados-y-temor-nuevas-tormentas-n6591098) · [El Litoral, 13 dic](https://www.ellitoral.com/informacion-general/clorinda-formosa-rioparaguay-emergenciahidrica-portenosur-puertopilcomayo-arielcaniza_0_v5UlC8kWbJ.html) · [Infobae, 11 dic](https://www.infobae.com/sociedad/2026/12/11/fuerte-temporal-en-formosa-decenas-de-familias-evacuadas-destrozos-inundaciones-y-una-ciudad-que-se-quedo-sin-luz-ni-agua/) · [C5N, 11 dic](https://www.c5n.com/sociedad/formosa-un-fuerte-temporal-provoco-destrozos-clorinda-y-dejo-evacuados-la-subida-del-rio-paraguay-n256842) · [Examedia (Municipalidad de Clorinda), 10 dic](https://www.examedia.com.ar/portada/post/88395431) · [ABC Color (EFE), 10 dic](https://www.abc.com.py/internacionales/2026/12/10/inundaciones-en-argentina-dejan-tres-muertos-y-unos-4000-evacuados-en-cinco-provincias/) · [El Destape (Gobierno de Formosa), 10 dic](https://www.eldestapeweb.com/informacion-general/formosa-respondio-temporal-nino-asistencia-sanitaria-evacuaciones-no-hubo-heridos-victimas-fatales-20261210133630) · [La Nación, 9 dic](https://www.lanacion.com.ar/sociedad/emergencia-sobre-emergencia-el-temporal-que-golpeo-a-paraguay-provoco-fuertes-danos-en-formosa-nid09122026/) · [Los Primeros TV, 9 dic](https://www.losprimeros.tv/actualidad/el-temporal-dejo-danos--inundaciones-y-cortes-de-luz-en-el-nordeste-argentino_a6b19c7f3e87555fbe9a98dda) · [El Comercial, 8 dic](https://www.elcomercial.com.ar/59197-el-rio-paraguay-alcanzo-el-nivel-de-evacuacion-en-pilcomayo-y-sigue-creciendo) · [Clorinda al Día, 8 dic](https://clorindaaldia.com/2026/12/08/el-rio-paraguay-continua-creciendo-a-las-18-hs-marcaba-6-12-mts/) · [Algo Está Pasando (Prefectura), 7 dic](https://algoestapasando.com.ar/crecida-del-rio-paraguay-en-clorinda-unas-10-familias-ya-levantan-casillas-junto-a-la-ruta-y-el-municipio-preve-hasta-250-afectadas/) · [Clorinda al Día, 7 dic](https://clorindaaldia.com/2026/12/07/registro-de-las-18-hs-del-lunes-marca-5-95-mts-la-altura-del-rio/) · [El Monterizo, 6 dic](https://elmonterizo.com/el-rio-paraguay-llego-a-los-6-metros-en-clorinda-y-hay-familias-que-ya-dejaron-sus-casas) · [Diario Norte (Comando de Emergencia de Formosa), 4 dic](https://www.diarionorte.com/337803-el-comando-de-emergencia-informo-las-alturas-del-rio-paraguay-y-las-acciones-preventivas) · [Algo Está Pasando (INA), 3 dic](https://algoestapasando.com.ar/crecida-del-rio-paraguay-evacuaron-a-4-familias-en-puerto-pilcomayo-y-otras-200-podrian-ser-alcanzadas/) · [Clorinda al Día, 2 dic](https://clorindaaldia.com/2026/12/02/primeros-evacuados-como-consecuencia-de-la-crecida-de-los-rios/) · [C5N, 15 dic](https://www.c5n.com/sociedad/inundacion-formosa-clorinda-familias-vecinos-martes-15-diciembre-2026)"
    },
    {
     "prov": "Neuquén",
@@ -17588,6 +17738,10 @@
     [
      "2026-12-22",
      2253
+    ],
+    [
+     "2026-12-25",
+     2839
     ]
    ],
    "Misiones": [
@@ -17822,91 +17976,95 @@
   "serie_fuente": "Corrientes, según Defensa Civil citada por [Perfil](https://www.perfil.com/noticias/amp/nea/crecida-del-rio-parana-supero-los-6-metros-en-la-capital-y-ya-hay-222-evacuados-en-corrientes.phtml), [Elonce](https://www.elonce.com/uid-889713), [Elonce](https://www.elonce.com/uid-889636), [Elonce](https://www.elonce.com/uid-889762) y [Noticias de la Calle](https://www.noticiasdelacalle.com.ar/noticias/2026/10/21/202420-corrientes-mas-de-mil-personas-fueron-evacuadas-por-la-crecida-de-los-rios-parana-y-uruguay). Chaco, según el Comité Provincial de Emergencia citado por [FARCO](https://agencia.farco.org.ar/2026/10/22/chaco-mas-de-mil-evacuados-crecida-parana/) e [Infobae](https://www.infobae.com/sociedad/2026/10/25/el-nino-habia-1800-los-evacuados-en-chaco-misiones-fue-afectada-por-fuertes-tormentas-y-santa-fe-preve-otra-suba-del-parana/). Misiones, según [iProfesional](https://www.iprofesional.com/actualidad/466769-crecida-rios-misiones-19-evacuados-cerro-pasos-fronterizos) y [Misiones Online](https://misionesonline.net/2026/10/24/temporal-en-misiones-mas-evacuados-viviendas-danadas). Actualización del 26 de octubre: Chaco según el reporte oficial citado por [Perfil](https://www.perfil.com/noticias/nea/la-crecida-en-chaco-mantiene-a-mas-de-2000-personas-fuera-de-sus-viviendas.phtml); Corrientes según [Noticias de la Calle](https://www.noticiasdelacalle.com.ar/noticias/2026/10/25/203175-mas-de-1400-evacuados-en-corrientes-y-la-armada-se-sumo-al-operativo-de-asistencia); Misiones según [Canal 12 Misiones](https://www.canal12misiones.com/informacion-general/crecida-rios-el-nino-14-pasos-fronterizos-evacuados-misiones). Actualización del 30 de octubre: Chaco según el parte oficial citado por [Perfil](https://perfil.com/nea/inundaciones-en-chaco-2.239-personas-dejaron-sus-casas-por-la-crecida-de-los-rios-anGoB6g1QKvC). Actualización del 25 de noviembre: Santa Fe según [UNO Santa Fe](https://www.unosantafe.com.ar/santa-fe/crecida-del-parana-el-rio-descendio-los-577-metros-y-ya-hay-309-personas-alojadas-centros-asistencia-n10294017.html); Misiones según [Misiones Online](https://misionesonline.net/2026/11/24/temporal-misiones-evacuados/)."
  },
  "alertas_smn": {
-  "fecha": "2026-12-25",
-  "texto": "viernes 25 de diciembre",
+  "fecha": "2026-12-26",
+  "texto": "sábado 26 de diciembre",
   "prov": {
    "Salta": {
     "nivel": "roja",
-    "fen": "Calor extremo (este de la provincia en naranja según el aviso del 24); tormentas (amarilla)"
+    "fen": "Tormentas (100 a 150 mm) y calor extremo (roja en parte de la provincia, naranja y amarilla en el resto)"
    },
    "Jujuy": {
     "nivel": "roja",
-    "fen": "Calor extremo; tormentas (amarilla)"
+    "fen": "Tormentas (100 a 150 mm) y calor extremo"
+   },
+   "Tucumán": {
+    "nivel": "roja",
+    "fen": "Tormentas (100 a 150 mm); calor extremo (naranja)"
    },
    "Chaco": {
     "nivel": "roja",
-    "fen": "Calor extremo (máximas de hasta 37 °C)"
+    "fen": "Calor extremo (hasta 37 °C); tormentas (amarilla)"
    },
    "Santiago del Estero": {
     "nivel": "roja",
-    "fen": "Calor extremo; tormentas (amarilla)"
-   },
-   "Formosa": {
-    "nivel": "naranja",
-    "fen": "Calor extremo (máximas de hasta 39 °C)"
+    "fen": "Calor extremo; tormentas (naranja)"
    },
    "Santa Fe": {
     "nivel": "naranja",
-    "fen": "Calor extremo en el norte; tormentas (amarilla) con ráfagas de hasta 90 km/h, granizo y 40 a 70 mm"
+    "fen": "Tormentas con 70 a 180 mm, ráfagas de más de 100 km/h y granizo; calor extremo (naranja)"
+   },
+   "Entre Ríos": {
+    "nivel": "naranja",
+    "fen": "Tormentas con 70 a 180 mm, ráfagas de más de 100 km/h y granizo (naranja en norte, centro y oeste; amarilla en el este)"
    },
    "Corrientes": {
     "nivel": "naranja",
-    "fen": "Calor extremo; tormentas (amarilla)"
+    "fen": "Tormentas fuertes; calor extremo (naranja)"
    },
-   "Tucumán": {
+   "Formosa": {
     "nivel": "naranja",
-    "fen": "Calor extremo; tormentas (amarilla)"
-   },
-   "Chubut": {
-    "nivel": "naranja",
-    "fen": "Viento en la zona cordillerana; amarilla por viento en el resto"
-   },
-   "Río Negro": {
-    "nivel": "naranja",
-    "fen": "Viento en la zona cordillerana; amarilla por viento en el resto"
+    "fen": "Calor extremo (hasta 39 °C); tormentas (amarilla)"
    },
    "Misiones": {
-    "nivel": "amarilla",
-    "fen": "Calor extremo"
+    "nivel": "naranja",
+    "fen": "Calor extremo; tormentas (amarilla) con granizo y ráfagas de 90 km/h"
    },
-   "Buenos Aires": {
-    "nivel": "amarilla",
-    "fen": "Tormentas desde la tarde, con ráfagas de hasta 90 km/h y granizo"
-   },
-   "Entre Ríos": {
-    "nivel": "amarilla",
-    "fen": "Tormentas con ráfagas de hasta 90 km/h, granizo y 40 a 70 mm"
-   },
-   "Córdoba": {
-    "nivel": "amarilla",
-    "fen": "Tormentas con ráfagas de hasta 90 km/h y granizo"
-   },
-   "La Pampa": {
+   "Catamarca": {
     "nivel": "amarilla",
     "fen": "Tormentas"
    },
    "La Rioja": {
     "nivel": "amarilla",
-    "fen": "Tormentas"
+    "fen": "Tormentas; viento"
    },
-   "Santa Cruz": {
+   "Buenos Aires": {
+    "nivel": "amarilla",
+    "fen": "Viento del oeste con ráfagas de hasta 90 km/h"
+   },
+   "Córdoba": {
     "nivel": "amarilla",
     "fen": "Viento"
    },
-   "Mendoza": {
+   "San Luis": {
     "nivel": "amarilla",
     "fen": "Viento"
    },
-   "San Juan": {
+   "La Pampa": {
     "nivel": "amarilla",
     "fen": "Viento"
    },
    "Neuquén": {
     "nivel": "amarilla",
     "fen": "Viento"
+   },
+   "Río Negro": {
+    "nivel": "amarilla",
+    "fen": "Viento"
+   },
+   "Chubut": {
+    "nivel": "amarilla",
+    "fen": "Viento"
+   },
+   "Santa Cruz": {
+    "nivel": "amarilla",
+    "fen": "Viento"
+   },
+   "Tierra del Fuego": {
+    "nivel": "amarilla",
+    "fen": "Viento"
    }
   },
-  "fuente": "[La Nación (SMN), 25 dic](https://www.lanacion.com.ar/sociedad/hay-alerta-roja-y-naranja-por-calor-extremo-y-tormentas-para-este-viernes-25-de-diciembre-las-nid25122026/) · [Filo.news (SMN), 24 dic](https://www.filo.news/noticia/2026/12/24/navidad-con-calor-y-posibles-tormentas-como-estara-el-tiempo-en-nochebuena-y-el-25-de-diciembre)"
+  "fuente": "[La Nación (SMN), 26 dic](https://www.lanacion.com.ar/sociedad/hay-alerta-roja-y-naranja-por-calor-extremo-y-tormentas-para-este-sabado-26-de-diciembre-las-nid26122026/) · [Política con Vos vía Examedia (SMN), 26 dic](https://www.examedia.com.ar/portada/post/88497438)"
  },
  "rutas": {
   "nota": "**No se encontró un parte oficial consolidado de rutas cortadas por la crecida.** Lista armada con notas de prensa; antes de viajar consultá a Vialidad Nacional, Vialidad provincial o la policía caminera.",
@@ -18274,7 +18432,7 @@
    "**Granizo en Misiones (22 y 23 de octubre):** municipios estiman pérdidas de 100% en tabaco, 50% en yerba y 80% en té en Salto Encantado, y al menos 180.000 plantas de tabaco perdidas en Picada Norte. [Noticias Misiones](https://www.noticiasmisiones.com.ar/2026/10/noticias-misiones-el-granizo-provoco.html)",
    "**Pérdidas económicas, hectáreas anegadas y animales muertos: no encontrados.** Ninguna entidad publicó todavía una estimación."
   ],
-  "vs": "Comparado con los escenarios: unas 9.900 personas desplazadas contra 5.000 a 20.000 del escenario manejable, y 9 muertes contra 0 a 15. El evento **está dentro del escenario manejable en evacuados y en muertes** (la baja respecto de ayer se debe a una estimación más ajustada de Formosa y a que en Misiones quedan pocas personas asistidas, no a una mejora en los ríos). Hay **11 puertos sobre la evacuación**, **Corrientes está a 26 cm de la marca de 1998** y el INA prevé 8,38 m allí el 29 de diciembre; el río Paraguay ya superó en Formosa los 9,50 m previstos."
+  "vs": "Comparado con los escenarios: unas 10.500 personas desplazadas en la reconstrucción propia (Cruz Roja habla de más de 16.500) contra 5.000 a 20.000 del escenario manejable, y 9 muertes contra 0 a 15. El evento **sigue dentro del escenario manejable en evacuados y en muertes**, pero el río Paraguay ya superó en Puerto Pilcomayo la marca de 1983 y el INA prevé más de 10,50 m en Formosa hacia fin de año. Hay **11 puertos sobre la evacuación**, **Corrientes está a 24 cm de la marca de 1998** y Santa Fe a 9 cm de la evacuación."
  },
  "salud_datos": {
   "items": [
@@ -19401,11 +19559,50 @@
    ],
    "muertes": 9,
    "evac": "~9.900"
+  },
+  {
+   "v": 76,
+   "fecha": "2026-12-26",
+   "resumen": "El río Paraguay sigue subiendo (9,35 m en Puerto Pilcomayo, 9,86 m en Formosa) y el INA prevé más de 10 m; Chaco eleva a 2.839 sus evacuados, Santa Fe queda a 9 cm de la evacuación y el SMN pone alerta roja por tormentas en el NOA; unos 10.500 desplazados.",
+   "prob": [
+    40,
+    45,
+    15
+   ],
+   "muertes": 9,
+   "evac": "~10.500"
   }
  ],
  "tormentas": {
   "tesis": "**El Niño no solo trae agua: en primavera y verano también aumenta el riesgo de tormentas severas, con granizo grande y ráfagas.** Son eventos cortos y locales que golpean cultivos, techos, autos y la red eléctrica. En las ciudades, el mayor riesgo para la vida sigue siendo el anegamiento súbito que dejan esas tormentas.",
   "eventos": [
+   {
+    "f": "2026-12-25",
+    "fecha": "25 dic",
+    "lugar": "Mina Clavero, Villa Cura Brochero, Panaholma y San Lorenzo (Traslasierra)",
+    "prov": "Córdoba",
+    "tipos": [
+     "viento",
+     "granizo"
+    ],
+    "texto": "Tormenta con ráfagas intensas y granizo desde las 19.30 de Navidad en el departamento San Alberto.",
+    "danos": "Árboles caídos en varias calles de Mina Clavero y postes caídos en Villa Cura Brochero y Panaholma; una mujer de 30 años herida al caerle una ventana. Sin cifra de ráfagas.",
+    "fuente": "[Cadena 3, 25 dic](https://www.cadena3.com/noticia/sociedad/fuerte-tormenta-en-traslasierra-cayeron-arboles-postes-y-una-mujer-resulto-herida_625032)"
+   },
+   {
+    "f": "2026-12-24",
+    "fecha": "24 dic",
+    "lugar": "Rosario de Lerma, Cafayate, La Merced, Salta capital y El Carril",
+    "prov": "Salta",
+    "tipos": [
+     "viento",
+     "granizo",
+     "lluvia"
+    ],
+    "texto": "Temporal en la noche de Nochebuena, con ráfagas de hasta 70 km/h en la capital y granizo intenso en La Merced.",
+    "danos": "Voladuras de techos, árboles y postes caídos y cortes de luz en Rosario de Lerma; agua en numerosas viviendas de Cafayate; calles anegadas y cortes en el sur de la capital; crecida del río Pulares en El Carril. Sin balance oficial.",
+    "fuente": "[Cadena 365, 25 dic](https://www.cadena365.com/index.php/el-temporal-de-nochebuena-dejo-viviendas-inundadas-arboles-caidos-y-graves-danos-en-distintas-localidades-de-salta/)"
+   },
    {
     "f": "2026-12-24",
     "fecha": "24 dic",
@@ -20501,6 +20698,7 @@
    "**Seguros:** el 86% de las pólizas agrícolas cubre solo granizo, así que este daño suele estar asegurado; el anegamiento casi nunca. [Bichos de Campo](https://bichosdecampo.com/otro-exito-argentino-los-productores-duplicaron-el-uso-de-seguros-agricolas-desde-2003-pero-las-polizas-multirriesgo-que-los-protegen-de-sequias-o-inundaciones-apenas-representan-el-001/)"
   ],
   "luz": [
+   "**24 y 25 de diciembre:** el temporal de Nochebuena cortó la luz en Rosario de Lerma y el sur de la capital salteña, y la tormenta de Navidad tiró postes en Villa Cura Brochero y Panaholma (Traslasierra); no hay cifras de usuarios. [Cadena 365, 25 dic](https://www.cadena365.com/index.php/el-temporal-de-nochebuena-dejo-viviendas-inundadas-arboles-caidos-y-graves-danos-en-distintas-localidades-de-salta/) · [Cadena 3, 25 dic](https://www.cadena3.com/noticia/sociedad/fuerte-tormenta-en-traslasierra-cayeron-arboles-postes-y-una-mujer-resulto-herida_625032)",
    "**24 de diciembre:** el tornado del norte de Córdoba tiró más de 30 postes y dejó localidades sin luz (Rayo Cortado y Villa de María del Río Seco), y el temporal de Nochebuena cortó la luz en San Miguel de Tucumán y Tafí Viejo; no hay cifras de usuarios. [Elonce, 24 dic](https://www.elonce.com/sociedad/un-tornado-arraso-campos-en-cordoba-y-dejo-graves-destrozos-miles-de-hectareas-fueron-afectadas.htm) · [Los Primeros TV, 24 dic](https://www.losprimeros.tv/actualidad/fuerte-temporal-en-tucuman-dejo-calles-anegadas--granizo-y-cortes-de-luz-en-tafi-viejo-y-otras-localidades_a6b2dc6c981a762021727db4e)",
    "**23 de diciembre:** Enersa repuso el servicio a unos 190.000 de los 200.000 usuarios que llegaron a quedar sin luz en Entre Ríos; quedaban unos 10.000, en zonas rurales, Gualeguay y sectores de Paraná. En Santa Fe, la tormenta de la madrugada dejó cortes de la EPE en Candioti, la zona norte, Santo Tomé y Rincón (sin cifra de usuarios). [El Ocho Digital, 23 dic](https://elochodigital.com/instituciones/enersa-restablecio-luz-190-mil-usuarios-temporal-entre-rios/) · [El Diario, 23 dic](https://www.eldiario.com.ar/2026/12/23/temporal-en-entre-rios-todavia-quedan-unos-10-mil-usuarios-sin-luz/) · [UNO Santa Fe, 23 dic](https://www.unosantafe.com.ar/santa-fe/tormenta-electrica-lluvia-granizo-y-cortes-luz-el-impacto-santa-fe-y-la-region-n10299103.html)",
    "**21 y 22 de diciembre, Entre Ríos:** el temporal llegó a dejar **unos 200.000 usuarios de Enersa sin luz** (160.000 el martes temprano y unos 7.000 a la mañana), con las subestaciones Paraná Este y Paraná Oeste fuera de servicio durante la noche. [Diario Río Uruguay (Enersa), 22 dic](https://diarioriouruguay.com/interes-general/unos-200000-domicilios-entrerrianos-llegaron-a-quedarse-sin-luz-por-la-tormenta.htm) · [Adn21 vía Examedia, 23 dic](https://www.examedia.com.ar/portada/post/88481398)",
@@ -21353,7 +21551,7 @@
  },
  "rubros": {
   "tesis": "**El agua de más ayuda a las represas y a los barcos, pero complica las obras, las redes eléctricas y la vía navegable cuando el río pasa la alerta.** Cuatro rubros fuera del campo, con su último dato.",
-  "actualizado": "2026-12-25",
+  "actualizado": "2026-12-26",
   "niveles": {
    "alto": [
     "Riesgo alto",
@@ -21490,7 +21688,7 @@
     "id": "fluvial",
     "rubro": "Transporte fluvial",
     "nivel": "medio",
-    "resumen": "El Paraná en Rosario subió a 4,95 m (24 dic), 5 cm debajo de la alerta; **el INA (22 dic) prevé 4,99 m para el 29 de diciembre y 5,15 m para el 5 de enero**. **Aguas arriba el río está sobre la evacuación en 11 puertos** (Goya 6,11 m, Reconquista 5,81 m) y **sigue cerrado el paso Clorinda–Puerto José Falcón**; en Misiones están cerrados los cruces por el Paraná. Los buques salen con 34,06 pies, el máximo habitual.",
+    "resumen": "El Paraná en Rosario está en 4,95 m (24 dic), 5 cm debajo de la alerta; **el INA (22 dic) prevé 4,99 m para el 29 de diciembre y 5,15 m para el 5 de enero**. **Aguas arriba el río está sobre la evacuación en 11 puertos** (Reconquista 6,08 m y Santa Fe a 9 cm de la evacuación) y **sigue cerrado el paso Clorinda–Puerto José Falcón**, con el río Paraguay en 9,86 m en Formosa. Los buques salen con 34,06 pies, el máximo habitual.",
     "principal": {
      "auto": "rio:Rosario",
      "nombre": "Paraná en Rosario"

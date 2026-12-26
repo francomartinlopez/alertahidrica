@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-25",
- "desde": "2026-09-26",
+ "actualizado": "2026-12-26",
+ "desde": "2026-09-27",
  "nota": "Fenómenos meteorológicos y climáticos anómalos con al menos un muerto, 1.000 afectados o evacuados, una emergencia declarada, una alerta naranja o roja de GDACS, un récord confirmado o una intensidad física muy inusual o extrema respecto de lo normal del lugar. No se asume relación con El Niño. Áreas y trayectorias aproximadas.",
  "comparacion": {
   "ventana": "22 de septiembre a 21 de diciembre",
@@ -142,7 +142,7 @@
     "90": "capas/anom_temp_90.png"
    }
   },
-  "hasta": "2026-12-23",
+  "hasta": "2026-12-24",
   "nota": "Datos: NOAA CPC (análisis diario con estaciones, grilla de 0,5°, solo sobre tierra). Normal: 1991-2020. En zonas con pocas estaciones, como gran parte de África, el dato es menos confiable."
  },
  "revisados": {
@@ -4246,72 +4246,6 @@
     "medida": "+147% de lluvia en septiembre (25,3 mm de promedio estatal)",
     "ref": "segundo septiembre más lluvioso registrado y el mayor desde 1904",
     "fuente": 1
-   }
-  },
-  {
-   "id": "sam-n02",
-   "tipo": "inundacion",
-   "titulo": "Desbordes de ríos en La Araucanía",
-   "lugar": "La Araucanía, Biobío y Los Ríos (Purén, Curarrehue, Pucón, Carahue, Arauco)",
-   "pais": "Chile",
-   "inicio": "2026-09-24",
-   "fin": "2026-09-26",
-   "geom": {
-    "t": "area",
-    "c": [
-     -72.4,
-     -38.6
-    ],
-    "r": 180
-   },
-   "impacto": null,
-   "muertes": null,
-   "afectados": 12303,
-   "evacuados": null,
-   "texto": "Un sistema frontal desbordó ríos en La Araucanía, Biobío y Los Ríos, con alerta roja por crecidas en las provincias de Cautín, Valdivia y Arauco y evacuaciones en Purén, Carahue, Pucón y otras comunas. Al 26 de septiembre había 643 damnificados y 12.303 personas aisladas, 7.828 de ellas en Curarrehue.",
-   "danos": {
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": 1,
-    "texto": "209 viviendas con daño mayor, 977 con daño menor y 1.736 en evaluación, según Senapred al 26 de septiembre."
-   },
-   "efectos": {
-    "corto": [
-     {
-      "cat": "transporte",
-      "t": "El desborde del río Trancura cortó la ruta CH-199 y dejó aisladas a 7.828 personas en Curarrehue."
-     },
-     {
-      "cat": "servicios",
-      "t": "800 personas en Pucón recibieron agua turbia del servicio sanitario rural de Villa San Pedro."
-     },
-     {
-      "cat": "vivienda",
-      "t": "643 damnificados y 209 viviendas con daño mayor."
-     }
-    ],
-    "mediano": [],
-    "largo": []
-   },
-   "criterio": "afectados",
-   "fuentes": [
-    {
-     "t": "Emol, 24 sep 2026",
-     "u": "https://www.emol.com/noticias/Nacional/2026/09/24/1212327/alerta-roja-intensas-lluvias-estragos.html"
-    },
-    {
-     "t": "Emol, 26 sep 2026",
-     "u": "https://www.emol.com/noticias/Nacional/2026/09/26/1212494/sistema-frontal-sur-reporte-senapred.html"
-    }
-   ],
-   "origen": "noticias",
-   "gdacs": [],
-   "intensidad": {
-    "nivel": null,
-    "medida": "",
-    "ref": "",
-    "fuente": null
    }
   },
   {
@@ -11142,12 +11076,12 @@
   },
   {
    "id": "afr-bd1",
-   "tipo": "deslizamiento",
-   "titulo": "Deslizamientos en Mont-Ngafula, Kinshasa: al menos 20 muertos",
-   "lugar": "Mont-Ngafula, Kinshasa",
+   "tipo": "inundacion",
+   "titulo": "Inundaciones y deslizamientos en Kinshasa: al menos 115 muertos",
+   "lugar": "Kinshasa (Mont-Ngafula y cuenca del río Ndjili)",
    "pais": "República Democrática del Congo",
    "inicio": "2026-12-20",
-   "fin": "2026-12-21",
+   "fin": null,
    "origen": "ambos",
    "gdacs": [
     {
@@ -11164,10 +11098,10 @@
     ]
    },
    "impacto": null,
-   "muertes": 20,
+   "muertes": 115,
    "afectados": null,
    "evacuados": null,
-   "texto": "Las lluvias de la noche del 20 al 21 de diciembre provocaron deslizamientos en siete barrios de la comuna de Mont-Ngafula, en el oeste de Kinshasa: al menos 20 muertos, entre ellos ocho chicos. El barrio más afectado fue Matadi-Kibala, donde 15 viviendas fueron arrastradas; los rescatistas seguían buscando entre los escombros el 21.",
+   "texto": "Las lluvias que empezaron el lunes 21 de diciembre desbordaron el río Ndjili y un afluente y provocaron deslizamientos y derrumbes de muros en Kinshasa. Al jueves 24 las autoridades sanitarias contaban al menos 115 muertos, 81 de ellos entre el miércoles y el jueves, 12 desaparecidos y al menos 5.600 hogares afectados; antes, la noche del 20 al 21, los deslizamientos de Mont-Ngafula habían dejado al menos 20 muertos.",
    "intensidad": {
     "nivel": null,
     "medida": "",
@@ -11179,13 +11113,17 @@
     "rango": null,
     "tipo": null,
     "fuente": null,
-    "texto": "15 viviendas arrastradas en Matadi-Kibala; GDACS registra 15 edificios dañados. Sin balance total."
+    "texto": "Viviendas arrastradas por deslizamientos y muros derrumbados; al menos 5.600 hogares afectados. Sin balance de daños."
    },
    "efectos": {
     "corto": [
      {
       "cat": "vivienda",
       "t": "15 viviendas arrastradas en Matadi-Kibala; búsqueda de víctimas entre los escombros."
+     },
+     {
+      "cat": "vivienda",
+      "t": "Al menos 5.600 hogares afectados y 12 desaparecidos al 24 de diciembre."
      }
     ],
     "mediano": [],
@@ -11200,6 +11138,10 @@
     {
      "t": "GDACS, alerta verde",
      "u": "https://www.gdacs.org/report.aspx?eventid=1104329&eventtype=FL"
+    },
+    {
+     "t": "AP (vía Anchorage Daily News), 24 dic",
+     "u": "https://www.adn.com/nation-world/2026/12/24/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa/"
     }
    ]
   },
@@ -11495,6 +11437,122 @@
     {
      "t": "China Daily HK (Xinhua), 21-dic-2026",
      "u": "https://www.chinadailyhk.com/article/644585"
+    }
+   ]
+  },
+  {
+   "id": "asi-bg1",
+   "tipo": "inundacion",
+   "titulo": "Inundaciones y deslizamientos en Riau, Sumatra Occidental y Yogyakarta",
+   "lugar": "Riau y Sumatra Occidental (Sumatra) y Kulon Progo (Yogyakarta)",
+   "pais": "Indonesia",
+   "inicio": "2026-12-18",
+   "fin": null,
+   "origen": "noticias",
+   "gdacs": [],
+   "geom": {
+    "t": "area",
+    "c": [
+     101.0,
+     -0.5
+    ],
+    "r": 350
+   },
+   "impacto": null,
+   "muertes": 8,
+   "afectados": null,
+   "evacuados": null,
+   "texto": "Lluvias intensas causaron inundaciones y deslizamientos en Sumatra y Java entre el 18 y el 20 de diciembre: al menos ocho muertos (tres en Riau, tres en Sumatra Occidental y dos en Kulon Progo, Yogyakarta). Hay más de 9.200 familias afectadas en diez distritos de Riau y 9.765 en 14 regencias y ciudades de Sumatra Occidental.",
+   "intensidad": {
+    "nivel": null,
+    "medida": "",
+    "ref": "",
+    "fuente": null
+   },
+   "danos": {
+    "usd": null,
+    "rango": null,
+    "tipo": null,
+    "fuente": null,
+    "texto": "Agua en viviendas, una clínica, cuatro mezquitas y 11 escuelas de Riau; 71 hectáreas de cultivos anegadas."
+   },
+   "efectos": {
+    "corto": [
+     {
+      "cat": "vivienda",
+      "t": "Más de 19.000 familias afectadas en Riau y Sumatra Occidental."
+     },
+     {
+      "cat": "agro",
+      "t": "71 hectáreas de cultivos anegadas en Riau."
+     }
+    ],
+    "mediano": [],
+    "largo": []
+   },
+   "criterio": "muertes",
+   "fuentes": [
+    {
+     "t": "Nature World News, 23 dic",
+     "u": "https://www.natureworldnews.com/articles/74668/20261223/indonesia-floods-landslides-kill-least-eight-riau-west-sumatra-yogyakarta.htm"
+    }
+   ]
+  },
+  {
+   "id": "nam-bg1",
+   "tipo": "lluvia",
+   "titulo": "Temporal de Navidad en EE.UU.: al menos cinco muertos",
+   "lugar": "Texas, Alabama, Iowa, Minnesota y la costa este",
+   "pais": "EE.UU.",
+   "inicio": "2026-12-22",
+   "fin": "2026-12-24",
+   "origen": "noticias",
+   "gdacs": [],
+   "geom": {
+    "t": "area",
+    "c": [
+     -88.0,
+     34.0
+    ],
+    "r": 900
+   },
+   "impacto": null,
+   "muertes": 5,
+   "afectados": null,
+   "evacuados": null,
+   "texto": "Un sistema de tormentas cruzó EE.UU. antes de Navidad: un tornado en el este de Texas (un muerto), el derrumbe de un depósito cerca de Laredo (tres muertos) y un accidente por nieve en Minnesota (un muerto). Cayeron más de 300 mm en 24 horas en el sur de Alabama, con emergencia por crecida repentina en el condado de Houston, y 28 cm de nieve en West Des Moines.",
+   "intensidad": {
+    "nivel": null,
+    "medida": "Más de 300 mm en 24 horas en el sur de Alabama",
+    "ref": "Sin comparación con lo normal publicada",
+    "fuente": 0
+   },
+   "danos": {
+    "usd": null,
+    "rango": null,
+    "tipo": null,
+    "fuente": null,
+    "texto": "Entre 100 y 150 viviendas dañadas en el condado de Jasper (relevamiento preliminar)."
+   },
+   "efectos": {
+    "corto": [
+     {
+      "cat": "transporte",
+      "t": "Casi 500 vuelos cancelados y más de 11.000 demorados el 23 de diciembre."
+     },
+     {
+      "cat": "vivienda",
+      "t": "Entre 100 y 150 viviendas dañadas en el condado de Jasper."
+     }
+    ],
+    "mediano": [],
+    "largo": []
+   },
+   "criterio": "muertes",
+   "fuentes": [
+    {
+     "t": "Anadolu Agency, 24 dic",
+     "u": "https://aa.com.tr/en/americas/deadly-winter-storm-disrupts-christmas-travel-across-us/4170427"
     }
    ]
   }
