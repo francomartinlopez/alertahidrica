@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-26",
- "desde": "2026-09-27",
+ "actualizado": "2026-12-27",
+ "desde": "2026-09-28",
  "nota": "Fenómenos meteorológicos y climáticos anómalos con al menos un muerto, 1.000 afectados o evacuados, una emergencia declarada, una alerta naranja o roja de GDACS, un récord confirmado o una intensidad física muy inusual o extrema respecto de lo normal del lugar. No se asume relación con El Niño. Áreas y trayectorias aproximadas.",
  "comparacion": {
   "ventana": "22 de septiembre a 21 de diciembre",
@@ -142,7 +142,7 @@
     "90": "capas/anom_temp_90.png"
    }
   },
-  "hasta": "2026-12-24",
+  "hasta": "2026-12-25",
   "nota": "Datos: NOAA CPC (análisis diario con estaciones, grilla de 0,5°, solo sobre tierra). Normal: 1991-2020. En zonas con pocas estaciones, como gran parte de África, el dato es menos confiable."
  },
  "revisados": {
@@ -1786,7 +1786,7 @@
   {
    "id": "sam-007",
    "tipo": "inundacion",
-   "titulo": "Crecida del Paraná y del río Paraguay en Paraguay",
+   "titulo": "Crecida récord del río Paraguay y del Paraná en Paraguay: 28 muertos",
    "lugar": "Asunción, Alto Paraná, Itapúa, Misiones y Ñeembucú",
    "pais": "Paraguay",
    "inicio": "2026-10-08",
@@ -1799,8 +1799,8 @@
     ],
     "r": 230
    },
-   "muertes": 26,
-   "texto": "Unas 4.200 familias evacuadas en cuatro departamentos en octubre según la Secretaría de Emergencia Nacional, y un muerto en Ciudad del Este. En diciembre crece el río Paraguay: el viernes 11 llegó a 6,08 m en Asunción, con subas de unos 20 cm por día; la Municipalidad cuenta unas 4.000 familias afectadas y 65 refugios, y la intendenta estima que podrían superar las 20.000 si el río sigue subiendo. Puerto Antequera había igualado el 6 su máximo histórico (6,30 m). El 19 de diciembre Paraguay declaró la emergencia climática; desde el 21 se cierra el paso Puerto José Falcón–Clorinda porque el agua cubrió el área de control. Al 19 de diciembre el río Paraguay marcaba 8,07 m en Asunción y se prevé 8,90 m hacia el 27; la prensa cuenta 21 muertos en Asunción desde el comienzo de los temporales y un puente caído entre Concepción y Amambay dejó sin conexión terrestre a Pedro Juan Caballero. Al 22 de diciembre el río marcaba 8,68 m en Asunción, la tercera marca registrada (récord: 9,01 m en 1983), y 9,30 m en Concepción, declarada zona de desastre; la Secretaría de Emergencia Nacional cuenta 25 muertos y unas 41.000 familias (unas 160.000 personas) afectadas. El 23 de diciembre el gobierno decretó la catástrofe climática por 120 días. El 23 de diciembre el río marcó 8,82 m en Asunción y superó la marca de 1905 (8,80 m), segunda del registro detrás de 1983 (9,01 m); la prensa cuenta al menos 26 muertos y unas 42.000 familias damnificadas, con 11.777 familias en 161 refugios de Asunción.",
+   "muertes": 28,
+   "texto": "Unas 4.200 familias evacuadas en cuatro departamentos en octubre según la Secretaría de Emergencia Nacional, y un muerto en Ciudad del Este. En diciembre crece el río Paraguay: el viernes 11 llegó a 6,08 m en Asunción, con subas de unos 20 cm por día; la Municipalidad cuenta unas 4.000 familias afectadas y 65 refugios, y la intendenta estima que podrían superar las 20.000 si el río sigue subiendo. Puerto Antequera había igualado el 6 su máximo histórico (6,30 m). El 19 de diciembre Paraguay declaró la emergencia climática; desde el 21 se cierra el paso Puerto José Falcón–Clorinda porque el agua cubrió el área de control. Al 19 de diciembre el río Paraguay marcaba 8,07 m en Asunción y se prevé 8,90 m hacia el 27; la prensa cuenta 21 muertos en Asunción desde el comienzo de los temporales y un puente caído entre Concepción y Amambay dejó sin conexión terrestre a Pedro Juan Caballero. Al 22 de diciembre el río marcaba 8,68 m en Asunción, la tercera marca registrada (récord: 9,01 m en 1983), y 9,30 m en Concepción, declarada zona de desastre; la Secretaría de Emergencia Nacional cuenta 25 muertos y unas 41.000 familias (unas 160.000 personas) afectadas. El 23 de diciembre el gobierno decretó la catástrofe climática por 120 días. El 23 de diciembre el río marcó 8,82 m en Asunción y superó la marca de 1905 (8,80 m), segunda del registro detrás de 1983 (9,01 m); la prensa cuenta al menos 26 muertos y unas 42.000 familias damnificadas, con 11.777 familias en 161 refugios de Asunción. El 25 de diciembre el río marcó 9,03 m en Asunción, nuevo récord sobre los 9,01 m de 1983; ABC Color cuenta 28 muertos desde el temporal del 8 de diciembre y el gobierno, 45.475 familias afectadas. En Alberdi se ordenó la evacuación preventiva de unas 1.300 personas.",
    "efectos": {
     "corto": [
      {
@@ -1868,6 +1868,14 @@
     {
      "t": "Conclusión, 23-dic-2026",
      "u": "https://www.conclusion.com.ar/internacionales/paraguay-declaro-catastrofe-climatica-en-todo-el-pais-hay-miles-de-familias-desplazadas-y-el-rio-paraguay-supero-un-record-historico-de-mas-de-120-anos/12/2026/"
+    },
+    {
+     "t": "Xinhua, 26-dic-2026",
+     "u": "https://english.news.cn/20261226/991977529fbb4ec6a7422dc4e7064820/c.html"
+    },
+    {
+     "t": "ThisDay (AFP), 26-dic-2026",
+     "u": "https://www.thisdaylive.com/2026/12/26/floods-push-paraguay-river-to-43-year-high-kill-28/"
     }
    ],
    "impacto": null,
@@ -1890,9 +1898,9 @@
    ],
    "intensidad": {
     "nivel": 3,
-    "medida": "8,82 m en Asunción (23 dic), segunda marca desde 1904",
-    "ref": "Récord de 9,01 m (1983) y 8,80 m (1905) en Asunción",
-    "fuente": 13
+    "medida": "9,03 m en Asunción (25 dic)",
+    "ref": "récord histórico: 9,01 m en mayo de 1983",
+    "fuente": 14
    }
   },
   {
@@ -1913,7 +1921,7 @@
    },
    "muertes": 3,
    "evacuados": 9900,
-   "texto": "El 19 de diciembre el Paraná llegó a 7,80 m en Corrientes (evacuación: 7,00 m), máximo del año, y a 8,80 m en Itatí; el INA prevé 8,38 m en Corrientes el 29. El río Paraguay pasó la evacuación en Formosa (8,56 m; cota 8,30 m) y marcó 8,39 m en Puerto Pilcomayo, 2,39 m sobre esa cota; el Iguazú llegó a 31,70 m en Puerto Iguazú. Nueve puertos están sobre la cota de evacuación. Hay unas 9.800 personas evacuadas o autoevacuadas, sobre todo en Formosa (más de 2.000 familias, unas 5.000 personas según la prensa), Chaco (1.956) y Corrientes (1.552). Entre el 18 y el 19 llovieron más de 200 mm en el norte de Formosa. Murieron tres trabajadores rurales que trasladaban hacienda. El 20 de diciembre Prefectura midió 7,95 m en Corrientes, 8,91 m en Itatí, 8,78 m en Formosa, 8,66 m en Puerto Pilcomayo y 32,80 m en Puerto Iguazú, todos sobre la evacuación; Chaco suma 1.947 evacuados (parte oficial). El 23 de diciembre Prefectura midió 9,54 m en Formosa, 9,13 m en Puerto Pilcomayo, 8,96 m en Itatí, 8,13 m en Corrientes (a 26 cm del récord de 1998) y 5,91 m en Goya; 11 puertos están sobre la evacuación y hay unas 11.200 personas desplazadas, sobre todo en Formosa, Corrientes y Chaco. El 24 de diciembre el río Paraguay llegó a 9,24 m en Puerto Pilcomayo, por encima de la máxima altura media diaria registrada por el INA (9,22 m, mayo de 1983), y a 9,76 m en Formosa; el Paraná se estacionó en 8,13 m en Corrientes. Siguen unas 9.900 personas desplazadas.",
+   "texto": "El 19 de diciembre el Paraná llegó a 7,80 m en Corrientes (evacuación: 7,00 m), máximo del año, y a 8,80 m en Itatí; el INA prevé 8,38 m en Corrientes el 29. El río Paraguay pasó la evacuación en Formosa (8,56 m; cota 8,30 m) y marcó 8,39 m en Puerto Pilcomayo, 2,39 m sobre esa cota; el Iguazú llegó a 31,70 m en Puerto Iguazú. Nueve puertos están sobre la cota de evacuación. Hay unas 9.800 personas evacuadas o autoevacuadas, sobre todo en Formosa (más de 2.000 familias, unas 5.000 personas según la prensa), Chaco (1.956) y Corrientes (1.552). Entre el 18 y el 19 llovieron más de 200 mm en el norte de Formosa. Murieron tres trabajadores rurales que trasladaban hacienda. El 20 de diciembre Prefectura midió 7,95 m en Corrientes, 8,91 m en Itatí, 8,78 m en Formosa, 8,66 m en Puerto Pilcomayo y 32,80 m en Puerto Iguazú, todos sobre la evacuación; Chaco suma 1.947 evacuados (parte oficial). El 23 de diciembre Prefectura midió 9,54 m en Formosa, 9,13 m en Puerto Pilcomayo, 8,96 m en Itatí, 8,13 m en Corrientes (a 26 cm del récord de 1998) y 5,91 m en Goya; 11 puertos están sobre la evacuación y hay unas 11.200 personas desplazadas, sobre todo en Formosa, Corrientes y Chaco. El 24 de diciembre el río Paraguay llegó a 9,24 m en Puerto Pilcomayo, por encima de la máxima altura media diaria registrada por el INA (9,22 m, mayo de 1983), y a 9,76 m en Formosa; el Paraná se estacionó en 8,13 m en Corrientes. Siguen unas 9.900 personas desplazadas. El 26 de diciembre el río Paraguay pasó los 10 m en Formosa (10,14 m) y llegó a 9,41 m en Puerto Pilcomayo; el Paraná entró en alerta en Rosario (5,01 m) y el Uruguay en Concordia (11,66 m). Chaco suma 4.500 evacuados, autoevacuados y aislados.",
    "danos": {
     "texto": "Sin estimación publicada. El Senasa registra unos 147.500 bovinos y bubalinos evacuados desde agosto en cinco provincias.",
     "usd": null,
@@ -2084,6 +2092,10 @@
     {
      "t": "Perfil, 24-dic-2026",
      "u": "https://www.perfil.com/sociedad/el-rio-paraguay-llego-a-los-923-metros-en-puerto-pilcomayo-y-alcanzo-una-marca-historica-despues-de-100-anos-aJ1wJ1r7egei"
+    },
+    {
+     "t": "El Comercial (Prefectura), 26-dic-2026",
+     "u": "https://www.elcomercial.com.ar/59661-el-rio-paraguay-llego-a-los-1014-metros-y-mantiene-en-alerta-a-numerosos-barrios-de-formosa"
     }
    ],
    "impacto": null,
@@ -2480,65 +2492,6 @@
     "nivel": 1,
     "medida": "'gran exceso' de lluvia en 74 de 75 distritos en tres días",
     "ref": "categoría del IMD: 60% o más sobre lo normal del período",
-    "fuente": null
-   }
-  },
-  {
-   "id": "asi-019",
-   "tipo": "inundacion",
-   "titulo": "Inundaciones de verano en el centro de China",
-   "lugar": "Henan, Sichuan, Shaanxi, Hunan y Jiangxi",
-   "pais": "China",
-   "inicio": "2026-07-31",
-   "fin": "2026-09-27",
-   "origen": "ambos",
-   "gdacs": [
-    {
-     "t": "FL",
-     "id": 1104081,
-     "a": "naranja"
-    }
-   ],
-   "geom": {
-    "t": "area",
-    "c": [
-     108.5,
-     31.3
-    ],
-    "r": 700
-   },
-   "muertes": 6,
-   "evacuados": 385756,
-   "texto": "GDACS mantuvo alerta naranja por inundaciones en el centro de China durante casi dos meses. Al 4 de agosto había casi 400.000 evacuados: 115.756 en Shaanxi y más de 270.000 en Sichuan, con alerta roja por crecidas repentinas en el centro de Chongqing. GDACS registra además al menos 6 muertos y 17 desaparecidos en Zhejiang, Hunan, Jiangxi y Sichuan.",
-   "danos": {
-    "texto": "Cifras de la recopilación automática de prensa de GDACS; pueden ser parciales.",
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null
-   },
-   "criterio": "alerta_gdacs",
-   "fuentes": [
-    {
-     "t": "Metro Puerto Rico (EFE), 4 ago",
-     "u": "https://www.metro.pr/noticias/2026/08/04/lluvias-intensas-obligan-a-evacuar-a-casi-400000-personas-en-el-centro-de-china/"
-    },
-    {
-     "t": "GDACS, alerta naranja",
-     "u": "https://www.gdacs.org/report.aspx?eventid=1104081&eventtype=FL"
-    }
-   ],
-   "impacto": null,
-   "afectados": null,
-   "efectos": {
-    "corto": [],
-    "mediano": [],
-    "largo": []
-   },
-   "intensidad": {
-    "nivel": null,
-    "medida": "",
-    "ref": "",
     "fuente": null
    }
   },
@@ -3111,68 +3064,6 @@
     "medida": "",
     "ref": "",
     "fuente": null
-   }
-  },
-  {
-   "id": "nam-006",
-   "tipo": "marejada",
-   "titulo": "Nordeste con marejada récord en Nueva York y Nueva Jersey",
-   "lugar": "Long Island y costa de Nueva Jersey",
-   "pais": "EE.UU.",
-   "inicio": "2026-09-25",
-   "fin": "2026-09-27",
-   "geom": {
-    "t": "area",
-    "c": [
-     -73.6,
-     40.4
-    ],
-    "r": 150
-   },
-   "muertes": 1,
-   "texto": "La marea llegó a 2,4 m (7,8 pies) en Freeport y a 1,7 m en el condado de Ocean, la tercera más alta registrada. Hubo olas de casi 5 m y ráfagas de 119 km/h en Surf City. Un muerto en Brooklyn. Nueva York y Nueva Jersey declararon estado de emergencia.",
-   "efectos": {
-    "corto": [
-     {
-      "cat": "servicios",
-      "t": "Unos 17.000 usuarios sin luz en Suffolk."
-     },
-     {
-      "cat": "vivienda",
-      "t": "Evacuación voluntaria en Point Pleasant."
-     }
-    ],
-    "mediano": [],
-    "largo": []
-   },
-   "criterio": "muertes",
-   "fuentes": [
-    {
-     "t": "ABC News",
-     "u": "https://abcnews.com/US/noreaster-brings-strong-winds-coastal-flooding-high-waves/story?id=136777903"
-    },
-    {
-     "t": "Northeast Regional Climate Center (NOAA), oct 2026",
-     "u": "https://w3-test.nrcc.cornell.edu/regional/narrative/narrative.html"
-    }
-   ],
-   "impacto": null,
-   "afectados": null,
-   "evacuados": null,
-   "danos": {
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null,
-    "texto": ""
-   },
-   "origen": "noticias",
-   "gdacs": [],
-   "intensidad": {
-    "nivel": 2,
-    "medida": "2,4 m en Freeport; 1,7 m en el condado de Ocean; ráfagas de hasta 129 km/h",
-    "ref": "tercera marea más alta registrada en el condado de Ocean; en algunos mareógrafos del Atlántico medio, la mayor en 10 a 15 años",
-    "fuente": 1
    }
   },
   {
@@ -5257,60 +5148,6 @@
     "medida": "28,8 °C en La Molina el 23 de agosto",
     "ref": "récord de temperatura diurna en Lima Metropolitana; entre 8 y 9 °C sobre lo normal según Asismet",
     "fuente": 0
-   }
-  },
-  {
-   "id": "eur-g01",
-   "tipo": "inundacion",
-   "titulo": "Inundaciones en Isola di Fondra",
-   "lugar": "Isola di Fondra, Bergamo; San Cassiano, Badia Autonomous Bolzano – South Tyrol; San Vigilio di Marebbe, Autonomous Bolzano – South Tyrol",
-   "pais": "Italia",
-   "inicio": "2026-07-26",
-   "fin": "2026-09-27",
-   "origen": "gdacs",
-   "gdacs": [
-    {
-     "t": "FL",
-     "id": 1104053,
-     "a": "verde"
-    }
-   ],
-   "geom": {
-    "t": "punto",
-    "c": [
-     14.95,
-     37.88
-    ]
-   },
-   "muertes": 1,
-   "afectados": 100,
-   "evacuados": 835,
-   "texto": "GDACS registra 1 muerto en Latisana, Udine; 10 personas con orden de evacuación en Reggello, Florence; 30 evacuados en Corciano, Perugia; 100 evacuados en San Vigilio di Marebbe, Autonomous Bolzano – South Tyrol; 40 evacuados en Rhêmes-Notre-Dame, Aosta Valley.",
-   "criterio": "muertes",
-   "impacto": null,
-   "danos": {
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null,
-    "texto": "Cifras de la recopilación automática de prensa de GDACS; pueden ser parciales."
-   },
-   "efectos": {
-    "corto": [],
-    "mediano": [],
-    "largo": []
-   },
-   "fuentes": [
-    {
-     "t": "GDACS, alerta verde",
-     "u": "https://www.gdacs.org/report.aspx?eventid=1104053&eventtype=FL"
-    }
-   ],
-   "intensidad": {
-    "nivel": null,
-    "medida": "",
-    "ref": "",
-    "fuente": null
    }
   },
   {
