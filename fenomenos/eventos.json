@@ -1,27 +1,27 @@
 {
- "actualizado": "2026-12-27",
- "desde": "2026-09-28",
+ "actualizado": "2026-12-28",
+ "desde": "2026-09-29",
  "nota": "Fenómenos meteorológicos y climáticos anómalos con al menos un muerto, 1.000 afectados o evacuados, una emergencia declarada, una alerta naranja o roja de GDACS, un récord confirmado o una intensidad física muy inusual o extrema respecto de lo normal del lugar. No se asume relación con El Niño. Áreas y trayectorias aproximadas.",
  "comparacion": {
-  "ventana": "22 de septiembre a 21 de diciembre",
+  "ventana": "29 de septiembre a 28 de diciembre",
   "fuente": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH",
   "nota": "Alertas naranja y roja de GDACS que se superponen con la ventana de cada año. GDACS cubre ciclones e inundaciones desde antes de 2012, sequías desde 2018 con cambios de método e incendios desde 2021, así que las barras no son del todo comparables entre años. Las alertas de GDACS combinan la fuerza del fenómeno con la población expuesta y su vulnerabilidad, así que también miden impacto posible, no solo intensidad.",
   "anios": [
    {
     "a": 2012,
     "TC": 5,
-    "FL": 5,
+    "FL": 4,
     "DR": 0,
     "WF": 0,
     "rojas": 4
    },
    {
     "a": 2013,
-    "TC": 9,
+    "TC": 8,
     "FL": 7,
     "DR": 0,
     "WF": 0,
-    "rojas": 6
+    "rojas": 5
    },
    {
     "a": 2014,
@@ -41,11 +41,11 @@
    },
    {
     "a": 2016,
-    "TC": 10,
-    "FL": 6,
+    "TC": 9,
+    "FL": 3,
     "DR": 0,
     "WF": 0,
-    "rojas": 6
+    "rojas": 5
    },
    {
     "a": 2017,
@@ -58,16 +58,16 @@
    {
     "a": 2018,
     "TC": 8,
-    "FL": 2,
+    "FL": 0,
     "DR": 16,
     "WF": 0,
     "rojas": 7
    },
    {
     "a": 2019,
-    "TC": 7,
+    "TC": 5,
     "FL": 7,
-    "DR": 8,
+    "DR": 7,
     "WF": 0,
     "rojas": 4
    },
@@ -89,41 +89,41 @@
    },
    {
     "a": 2022,
-    "TC": 10,
+    "TC": 8,
     "FL": 6,
-    "DR": 1,
+    "DR": 0,
     "WF": 0,
-    "rojas": 5
+    "rojas": 3
    },
    {
     "a": 2023,
     "TC": 8,
     "FL": 5,
-    "DR": 3,
+    "DR": 2,
     "WF": 1,
     "rojas": 7
    },
    {
     "a": 2024,
-    "TC": 16,
-    "FL": 6,
-    "DR": 2,
+    "TC": 14,
+    "FL": 5,
+    "DR": 1,
     "WF": 1,
-    "rojas": 8
+    "rojas": 7
    },
    {
     "a": 2025,
-    "TC": 10,
-    "FL": 11,
-    "DR": 4,
+    "TC": 8,
+    "FL": 10,
+    "DR": 2,
     "WF": 0,
-    "rojas": 8
+    "rojas": 5
    },
    {
     "a": 2026,
-    "TC": 7,
-    "FL": 2,
-    "DR": 6,
+    "TC": 6,
+    "FL": 1,
+    "DR": 5,
     "WF": 0,
     "rojas": 4
    }
@@ -142,7 +142,7 @@
     "90": "capas/anom_temp_90.png"
    }
   },
-  "hasta": "2026-12-25",
+  "hasta": "2026-12-26",
   "nota": "Datos: NOAA CPC (análisis diario con estaciones, grilla de 0,5°, solo sobre tierra). Normal: 1991-2020. En zonas con pocas estaciones, como gran parte de África, el dato es menos confiable."
  },
  "revisados": {
@@ -798,58 +798,6 @@
      "a": "verde"
     }
    ],
-   "intensidad": {
-    "nivel": null,
-    "medida": "",
-    "ref": "",
-    "fuente": null
-   }
-  },
-  {
-   "id": "asi-011",
-   "tipo": "deslizamiento",
-   "titulo": "Alud e inundaciones en Tanintharyi",
-   "lugar": "Launglon, Tanintharyi",
-   "pais": "Myanmar",
-   "inicio": "2026-09-24",
-   "fin": "2026-09-28",
-   "geom": {
-    "t": "punto",
-    "c": [
-     98.1,
-     13.95
-    ]
-   },
-   "muertes": 8,
-   "texto": "Al menos 8 muertos y entre 20 y 30 desaparecidos en Launglon. Un alud sepultó 18 edificios. La ayuda llega con dificultad por el conflicto armado. Al 29 de septiembre había unas 19.000 personas afectadas en seis municipios de Tanintharyi.",
-   "criterio": "muertes",
-   "fuentes": [
-    {
-     "t": "The Star, 28 sep",
-     "u": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/09/28/tolls-mount-in-thailand-myanmar-floods-millions-affected-by-natural-disasters"
-    },
-    {
-     "t": "AHA Centre, informe semanal 28 sep-4 oct",
-     "u": "https://ahacentre.org/weekly-disaster-update/weekly-disaster-update-28-september-4-october-2026/"
-    }
-   ],
-   "impacto": null,
-   "afectados": 19000,
-   "evacuados": null,
-   "danos": {
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null,
-    "texto": ""
-   },
-   "efectos": {
-    "corto": [],
-    "mediano": [],
-    "largo": []
-   },
-   "origen": "noticias",
-   "gdacs": [],
    "intensidad": {
     "nivel": null,
     "medida": "",
@@ -1800,7 +1748,7 @@
     "r": 230
    },
    "muertes": 28,
-   "texto": "Unas 4.200 familias evacuadas en cuatro departamentos en octubre según la Secretaría de Emergencia Nacional, y un muerto en Ciudad del Este. En diciembre crece el río Paraguay: el viernes 11 llegó a 6,08 m en Asunción, con subas de unos 20 cm por día; la Municipalidad cuenta unas 4.000 familias afectadas y 65 refugios, y la intendenta estima que podrían superar las 20.000 si el río sigue subiendo. Puerto Antequera había igualado el 6 su máximo histórico (6,30 m). El 19 de diciembre Paraguay declaró la emergencia climática; desde el 21 se cierra el paso Puerto José Falcón–Clorinda porque el agua cubrió el área de control. Al 19 de diciembre el río Paraguay marcaba 8,07 m en Asunción y se prevé 8,90 m hacia el 27; la prensa cuenta 21 muertos en Asunción desde el comienzo de los temporales y un puente caído entre Concepción y Amambay dejó sin conexión terrestre a Pedro Juan Caballero. Al 22 de diciembre el río marcaba 8,68 m en Asunción, la tercera marca registrada (récord: 9,01 m en 1983), y 9,30 m en Concepción, declarada zona de desastre; la Secretaría de Emergencia Nacional cuenta 25 muertos y unas 41.000 familias (unas 160.000 personas) afectadas. El 23 de diciembre el gobierno decretó la catástrofe climática por 120 días. El 23 de diciembre el río marcó 8,82 m en Asunción y superó la marca de 1905 (8,80 m), segunda del registro detrás de 1983 (9,01 m); la prensa cuenta al menos 26 muertos y unas 42.000 familias damnificadas, con 11.777 familias en 161 refugios de Asunción. El 25 de diciembre el río marcó 9,03 m en Asunción, nuevo récord sobre los 9,01 m de 1983; ABC Color cuenta 28 muertos desde el temporal del 8 de diciembre y el gobierno, 45.475 familias afectadas. En Alberdi se ordenó la evacuación preventiva de unas 1.300 personas.",
+   "texto": "Unas 4.200 familias evacuadas en cuatro departamentos en octubre según la Secretaría de Emergencia Nacional, y un muerto en Ciudad del Este. En diciembre crece el río Paraguay: el viernes 11 llegó a 6,08 m en Asunción, con subas de unos 20 cm por día; la Municipalidad cuenta unas 4.000 familias afectadas y 65 refugios, y la intendenta estima que podrían superar las 20.000 si el río sigue subiendo. Puerto Antequera había igualado el 6 su máximo histórico (6,30 m). El 19 de diciembre Paraguay declaró la emergencia climática; desde el 21 se cierra el paso Puerto José Falcón–Clorinda porque el agua cubrió el área de control. Al 19 de diciembre el río Paraguay marcaba 8,07 m en Asunción y se prevé 8,90 m hacia el 27; la prensa cuenta 21 muertos en Asunción desde el comienzo de los temporales y un puente caído entre Concepción y Amambay dejó sin conexión terrestre a Pedro Juan Caballero. Al 22 de diciembre el río marcaba 8,68 m en Asunción, la tercera marca registrada (récord: 9,01 m en 1983), y 9,30 m en Concepción, declarada zona de desastre; la Secretaría de Emergencia Nacional cuenta 25 muertos y unas 41.000 familias (unas 160.000 personas) afectadas. El 23 de diciembre el gobierno decretó la catástrofe climática por 120 días. El 23 de diciembre el río marcó 8,82 m en Asunción y superó la marca de 1905 (8,80 m), segunda del registro detrás de 1983 (9,01 m); la prensa cuenta al menos 26 muertos y unas 42.000 familias damnificadas, con 11.777 familias en 161 refugios de Asunción. El 25 de diciembre el río marcó 9,03 m en Asunción, nuevo récord sobre los 9,01 m de 1983; ABC Color cuenta 28 muertos desde el temporal del 8 de diciembre y el gobierno, 45.475 familias afectadas. En Alberdi se ordenó la evacuación preventiva de unas 1.300 personas. El 27 de diciembre el río marcó 9,20 m en Asunción (ANNP), nueva marca histórica; el reporte oficial de la emergencia cuenta 49.895 familias (249.475 personas) afectadas, más de 51.000 evacuados y 260 refugios. En Alberdi se amplió la evacuación preventiva a unas 7.500 personas.",
    "efectos": {
     "corto": [
      {
@@ -1876,11 +1824,23 @@
     {
      "t": "ThisDay (AFP), 26-dic-2026",
      "u": "https://www.thisdaylive.com/2026/12/26/floods-push-paraguay-river-to-43-year-high-kill-28/"
+    },
+    {
+     "t": "Hoy, 27-dic-2026",
+     "u": "https://www.hoy.com.py/nacionales/2026/12/27/casi-250000-familias-afectadas-y-mas-de-51000-evacuados-por-la-crecida"
+    },
+    {
+     "t": "Hoy (ANNP), 27-dic-2026",
+     "u": "https://www.hoy.com.py/nacionales/2026/12/27/rio-paraguay-subio-3-cm-y-ya-alcanzo-los-920-metros-en-asuncion"
+    },
+    {
+     "t": "La Nación de Paraguay (AFP), 27-dic-2026",
+     "u": "https://www.lanacion.com.py/mundo/2026/12/27/el-nino-deja-muertos-por-calor-e-inundaciones-y-obliga-a-evacuar-ciudades-en-varios-paises/"
     }
    ],
    "impacto": null,
-   "afectados": 160000,
-   "evacuados": null,
+   "afectados": 249475,
+   "evacuados": 51000,
    "danos": {
     "usd": null,
     "rango": null,
@@ -1921,7 +1881,7 @@
    },
    "muertes": 3,
    "evacuados": 9900,
-   "texto": "El 19 de diciembre el Paraná llegó a 7,80 m en Corrientes (evacuación: 7,00 m), máximo del año, y a 8,80 m en Itatí; el INA prevé 8,38 m en Corrientes el 29. El río Paraguay pasó la evacuación en Formosa (8,56 m; cota 8,30 m) y marcó 8,39 m en Puerto Pilcomayo, 2,39 m sobre esa cota; el Iguazú llegó a 31,70 m en Puerto Iguazú. Nueve puertos están sobre la cota de evacuación. Hay unas 9.800 personas evacuadas o autoevacuadas, sobre todo en Formosa (más de 2.000 familias, unas 5.000 personas según la prensa), Chaco (1.956) y Corrientes (1.552). Entre el 18 y el 19 llovieron más de 200 mm en el norte de Formosa. Murieron tres trabajadores rurales que trasladaban hacienda. El 20 de diciembre Prefectura midió 7,95 m en Corrientes, 8,91 m en Itatí, 8,78 m en Formosa, 8,66 m en Puerto Pilcomayo y 32,80 m en Puerto Iguazú, todos sobre la evacuación; Chaco suma 1.947 evacuados (parte oficial). El 23 de diciembre Prefectura midió 9,54 m en Formosa, 9,13 m en Puerto Pilcomayo, 8,96 m en Itatí, 8,13 m en Corrientes (a 26 cm del récord de 1998) y 5,91 m en Goya; 11 puertos están sobre la evacuación y hay unas 11.200 personas desplazadas, sobre todo en Formosa, Corrientes y Chaco. El 24 de diciembre el río Paraguay llegó a 9,24 m en Puerto Pilcomayo, por encima de la máxima altura media diaria registrada por el INA (9,22 m, mayo de 1983), y a 9,76 m en Formosa; el Paraná se estacionó en 8,13 m en Corrientes. Siguen unas 9.900 personas desplazadas. El 26 de diciembre el río Paraguay pasó los 10 m en Formosa (10,14 m) y llegó a 9,41 m en Puerto Pilcomayo; el Paraná entró en alerta en Rosario (5,01 m) y el Uruguay en Concordia (11,66 m). Chaco suma 4.500 evacuados, autoevacuados y aislados.",
+   "texto": "El 19 de diciembre el Paraná llegó a 7,80 m en Corrientes (evacuación: 7,00 m), máximo del año, y a 8,80 m en Itatí; el INA prevé 8,38 m en Corrientes el 29. El río Paraguay pasó la evacuación en Formosa (8,56 m; cota 8,30 m) y marcó 8,39 m en Puerto Pilcomayo, 2,39 m sobre esa cota; el Iguazú llegó a 31,70 m en Puerto Iguazú. Nueve puertos están sobre la cota de evacuación. Hay unas 9.800 personas evacuadas o autoevacuadas, sobre todo en Formosa (más de 2.000 familias, unas 5.000 personas según la prensa), Chaco (1.956) y Corrientes (1.552). Entre el 18 y el 19 llovieron más de 200 mm en el norte de Formosa. Murieron tres trabajadores rurales que trasladaban hacienda. El 20 de diciembre Prefectura midió 7,95 m en Corrientes, 8,91 m en Itatí, 8,78 m en Formosa, 8,66 m en Puerto Pilcomayo y 32,80 m en Puerto Iguazú, todos sobre la evacuación; Chaco suma 1.947 evacuados (parte oficial). El 23 de diciembre Prefectura midió 9,54 m en Formosa, 9,13 m en Puerto Pilcomayo, 8,96 m en Itatí, 8,13 m en Corrientes (a 26 cm del récord de 1998) y 5,91 m en Goya; 11 puertos están sobre la evacuación y hay unas 11.200 personas desplazadas, sobre todo en Formosa, Corrientes y Chaco. El 24 de diciembre el río Paraguay llegó a 9,24 m en Puerto Pilcomayo, por encima de la máxima altura media diaria registrada por el INA (9,22 m, mayo de 1983), y a 9,76 m en Formosa; el Paraná se estacionó en 8,13 m en Corrientes. Siguen unas 9.900 personas desplazadas. El 26 de diciembre el río Paraguay pasó los 10 m en Formosa (10,14 m) y llegó a 9,41 m en Puerto Pilcomayo; el Paraná entró en alerta en Rosario (5,01 m) y el Uruguay en Concordia (11,66 m). Chaco suma 4.500 evacuados, autoevacuados y aislados. El 27 de diciembre el Paraná superó la evacuación en Santa Fe y La Paz y el Uruguay en Concepción del Uruguay; el río Paraguay llegó a 10,28 m en Formosa y Chaco cuenta 4.664 evacuados, autoevacuados y aislados.",
    "danos": {
     "texto": "Sin estimación publicada. El Senasa registra unos 147.500 bovinos y bubalinos evacuados desde agosto en cinco provincias.",
     "usd": null,
@@ -2096,6 +2056,10 @@
     {
      "t": "El Comercial (Prefectura), 26-dic-2026",
      "u": "https://www.elcomercial.com.ar/59661-el-rio-paraguay-llego-a-los-1014-metros-y-mantiene-en-alerta-a-numerosos-barrios-de-formosa"
+    },
+    {
+     "t": "Diario Norte (parte oficial del Chaco), 27-dic-2026",
+     "u": "https://www.diarionorte.com/338977-la-creciente-sigue-sumando-afectados-ya-son-4664-los-evacuados-autoevacuados-y-aislados-en-el-chaco"
     }
    ],
    "impacto": null,
@@ -2424,74 +2388,6 @@
     "nivel": null,
     "medida": "",
     "ref": "",
-    "fuente": null
-   }
-  },
-  {
-   "id": "asi-017",
-   "tipo": "lluvia",
-   "titulo": "Lluvias extremas en Uttar Pradesh: 81 muertos",
-   "lugar": "Lucknow, Kanpur y casi todo el estado",
-   "pais": "India",
-   "inicio": "2026-09-24",
-   "fin": "2026-09-28",
-   "origen": "ambos",
-   "gdacs": [
-    {
-     "t": "FL",
-     "id": 1104121,
-     "a": "naranja"
-    }
-   ],
-   "geom": {
-    "t": "area",
-    "c": [
-     80.9,
-     26.8
-    ],
-    "r": 300
-   },
-   "muertes": 81,
-   "texto": "Tres días de lluvia excepcional dejaron \"gran exceso\" de lluvia en 74 de los 75 distritos. El balance oficial llegó a 81 muertos el 27 de septiembre.",
-   "danos": {
-    "texto": "Más de 2.200 casas dañadas y 154 animales muertos, según el comisionado de ayuda.",
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null
-   },
-   "efectos": {
-    "corto": [
-     {
-      "cat": "servicios",
-      "t": "Escuelas cerradas en Lucknow."
-     }
-    ],
-    "mediano": [],
-    "largo": []
-   },
-   "criterio": "muertes",
-   "fuentes": [
-    {
-     "t": "Oman Observer, 28 sep",
-     "u": "https://www.omanobserver.om/ampArticle/1196894"
-    },
-    {
-     "t": "NY1 (AP), 28 sep",
-     "u": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/09/28/heavy-rain-and-flooding-kill-at-least-62-in-northern-india"
-    },
-    {
-     "t": "GDACS, alerta naranja",
-     "u": "https://www.gdacs.org/report.aspx?eventid=1104121&eventtype=FL"
-    }
-   ],
-   "impacto": null,
-   "afectados": null,
-   "evacuados": null,
-   "intensidad": {
-    "nivel": 1,
-    "medida": "'gran exceso' de lluvia en 74 de 75 distritos en tres días",
-    "ref": "categoría del IMD: 60% o más sobre lo normal del período",
     "fuente": null
    }
   },
@@ -2845,60 +2741,6 @@
     "medida": "",
     "ref": "",
     "fuente": 1
-   }
-  },
-  {
-   "id": "afr-006",
-   "tipo": "inundacion",
-   "titulo": "Inundaciones en Luiza (Kasái Central)",
-   "lugar": "Luiza, Kasái Central",
-   "pais": "RD Congo",
-   "inicio": "2026-09-15",
-   "fin": "2026-09-28",
-   "origen": "gdacs",
-   "gdacs": [
-    {
-     "t": "FL",
-     "id": 1104166,
-     "a": "verde"
-    }
-   ],
-   "geom": {
-    "t": "punto",
-    "c": [
-     22.4,
-     -7.2
-    ]
-   },
-   "evacuados": 12000,
-   "texto": "GDACS registra 12.000 evacuados y 1.500 edificios destruidos en Luiza.",
-   "danos": {
-    "texto": "Cifras de la recopilación automática de prensa de GDACS; pueden ser parciales.",
-    "usd": null,
-    "rango": null,
-    "tipo": null,
-    "fuente": null
-   },
-   "criterio": "afectados",
-   "fuentes": [
-    {
-     "t": "GDACS, alerta verde",
-     "u": "https://www.gdacs.org/report.aspx?eventid=1104166&eventtype=FL"
-    }
-   ],
-   "impacto": null,
-   "muertes": null,
-   "afectados": null,
-   "efectos": {
-    "corto": [],
-    "mediano": [],
-    "largo": []
-   },
-   "intensidad": {
-    "nivel": null,
-    "medida": "",
-    "ref": "",
-    "fuente": null
    }
   },
   {
@@ -11084,7 +10926,7 @@
      -13.43
     ]
    },
-   "texto": "Un huaico sepultó la noche del 21 de diciembre un tramo de unos 2,4 km de la carretera Interoceánica Sur en Thiuni (San Gabán, Puno), con ómnibus atrapados. El ministro de Transportes confirmó 23 muertos (18 adultos y 5 menores); las cifras de heridos difieren según la fuente.",
+   "texto": "Un huaico sepultó la noche del 21 de diciembre un tramo de unos 2,4 km de la carretera Interoceánica Sur en Thiuni (San Gabán, Puno), con ómnibus atrapados. El ministro de Transportes confirmó 23 muertos (18 adultos y 5 menores); las cifras de heridos difieren según la fuente. Según AFP, el alcalde elevó el viernes 25 el balance a al menos 73 muertos y unos 60 desaparecidos; la cifra oficial del ministerio seguía en 23.",
    "criterio": "muertes",
    "fuentes": [
     {
@@ -11094,6 +10936,10 @@
     {
      "t": "El Litoral, 22-dic-2026",
      "u": "https://www.ellitoral.com/internacionales/peru-sangaban-puno-huaico-elnino-carreterainteroceanicadelsur-coen-thiuni-deslizamiento-huancavelica_0_4xKRu3GnAV.html"
+    },
+    {
+     "t": "La Nación de Paraguay (AFP), 27-dic-2026",
+     "u": "https://www.lanacion.com.py/mundo/2026/12/27/el-nino-deja-muertos-por-calor-e-inundaciones-y-obliga-a-evacuar-ciudades-en-varios-paises/"
     }
    ]
   },
@@ -11390,6 +11236,118 @@
     {
      "t": "Anadolu Agency, 24 dic",
      "u": "https://aa.com.tr/en/americas/deadly-winter-storm-disrupts-christmas-travel-across-us/4170427"
+    }
+   ]
+  },
+  {
+   "origen": "noticias",
+   "gdacs": [],
+   "impacto": null,
+   "danos": {
+    "usd": null,
+    "rango": null,
+    "tipo": null,
+    "fuente": null,
+    "texto": ""
+   },
+   "fin": null,
+   "id": "sam-bh1",
+   "tipo": "calor",
+   "titulo": "Calor extremo en Tarija: 13 muertos",
+   "lugar": "Bermejo y Villa Montes (Tarija)",
+   "pais": "Bolivia",
+   "inicio": "2026-12-21",
+   "geom": {
+    "t": "area",
+    "c": [
+     -63.9,
+     -22.2
+    ],
+    "r": 150
+   },
+   "muertes": 13,
+   "afectados": null,
+   "evacuados": null,
+   "texto": "El calor dejó 13 muertos en tres días en Tarija, ocho en Bermejo y cinco en Villa Montes, según los servicios sanitarios. El Senamhi había previsto entre 36 y 42 °C para el departamento entre el 21 y el 25 de diciembre.",
+   "intensidad": {
+    "nivel": 1,
+    "medida": "36 a 42 °C previstos",
+    "ref": "Aviso del Senamhi de Bolivia",
+    "fuente": 0
+   },
+   "efectos": {
+    "corto": [
+     {
+      "cat": "salud",
+      "t": "13 muertes atribuidas al calor por los servicios sanitarios."
+     }
+    ],
+    "mediano": [],
+    "largo": []
+   },
+   "criterio": "muertes",
+   "fuentes": [
+    {
+     "t": "La Nación de Paraguay (AFP), 27-dic-2026",
+     "u": "https://www.lanacion.com.py/mundo/2026/12/27/el-nino-deja-muertos-por-calor-e-inundaciones-y-obliga-a-evacuar-ciudades-en-varios-paises/"
+    }
+   ]
+  },
+  {
+   "origen": "noticias",
+   "gdacs": [],
+   "impacto": null,
+   "danos": {
+    "usd": null,
+    "rango": null,
+    "tipo": null,
+    "fuente": null,
+    "texto": ""
+   },
+   "fin": null,
+   "id": "sam-bh2",
+   "tipo": "viento",
+   "titulo": "Temporales de Navidad en Rio Grande do Sul: dos muertos",
+   "lugar": "Rosário do Sul, Passo Fundo, Manoel Viana y otros 68 municipios",
+   "pais": "Brasil",
+   "inicio": "2026-12-24",
+   "geom": {
+    "t": "area",
+    "c": [
+     -54.5,
+     -29.5
+    ],
+    "r": 300
+   },
+   "muertes": 2,
+   "afectados": 34800,
+   "evacuados": 511,
+   "texto": "Lluvias intensas y vendavales en Rio Grande do Sul entre el 24 y el 26 de diciembre: una mujer murió arrastrada por el agua en Rosário do Sul, que registró 125,2 mm en 24 horas, y otra por la caída de un árbol en Passo Fundo. La Defensa Civil estadual suma unas 34.800 personas afectadas en 71 municipios, 60 desabrigados, 451 desalojados y 2.611 casas dañadas.",
+   "intensidad": {
+    "nivel": null,
+    "medida": "125,2 mm en 24 horas en Rosário do Sul",
+    "ref": "",
+    "fuente": null
+   },
+   "efectos": {
+    "corto": [
+     {
+      "cat": "vivienda",
+      "t": "2.611 casas dañadas según la Defensa Civil de Rio Grande do Sul."
+     }
+    ],
+    "mediano": [],
+    "largo": []
+   },
+   "criterio": "muertes",
+   "fuentes": [
+    {
+     "t": "Voz Gaúcha (Defesa Civil RS), 26-dic-2026",
+     "u": "https://vozgaucha.com.br/cidades/temporais-ja-afetaram-14-754-pessoas-no-rs-e-deixaram-uma-morte-em-rosario-do-su"
+    },
+    {
+     "t": "TV Sim Brasil (Defesa Civil RS), 26-dic-2026",
+     "u": "https://tvsimbrasil.com.br/rs/passo-fundo/infra/noticia/2026/12/26/vendaval-mata-mulher-62-anos-temporal-rio-grande-sul"
     }
    ]
   }
